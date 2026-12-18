@@ -1,0 +1,161 @@
+[
+  {
+    "index": 0,
+    "command": [
+      "python3",
+      "transfer_bounds.py"
+    ],
+    "output": "stage2-00.out",
+    "start_unix": 1797512082.82061,
+    "status": "passed",
+    "pid": 74047,
+    "exit_code": 0,
+    "end_unix": 1797512127.078547
+  },
+  {
+    "index": 1,
+    "command": [
+      "python3",
+      "independent_extra_caps.py"
+    ],
+    "output": "stage2-01.out",
+    "start_unix": 1797512127.0819168,
+    "status": "passed",
+    "pid": 74311,
+    "exit_code": 0,
+    "end_unix": 1797512136.6247602
+  },
+  {
+    "index": 2,
+    "command": [
+      "python3",
+      "V82-chi8-rank-21-input-preflight.py"
+    ],
+    "output": "stage2-02.out",
+    "start_unix": 1797512136.732358,
+    "status": "passed",
+    "pid": 74359,
+    "exit_code": 0,
+    "end_unix": 1797512151.198581
+  },
+  {
+    "index": 3,
+    "command": [
+      "python3",
+      "V82B-chi8-22-to-25-input-preflight.py"
+    ],
+    "output": "stage2-03.out",
+    "start_unix": 1797512151.241956,
+    "status": "passed",
+    "pid": 74413,
+    "exit_code": 0,
+    "end_unix": 1797512231.953349
+  },
+  {
+    "index": 4,
+    "command": [
+      "python3",
+      "G108-chi8-exact-aperture-preflight.py"
+    ],
+    "output": "stage2-04.out",
+    "start_unix": 1797512232.018534,
+    "status": "passed",
+    "pid": 74836,
+    "exit_code": 0,
+    "end_unix": 1797512233.937688
+  },
+  {
+    "index": 5,
+    "command": [
+      "python3",
+      "G109-chi8-exact-aperture-preflight.py"
+    ],
+    "output": "stage2-05.out",
+    "start_unix": 1797512233.957011,
+    "status": "passed",
+    "pid": 74839,
+    "exit_code": 0,
+    "end_unix": 1797512235.528286
+  },
+  {
+    "index": 6,
+    "command": [
+      "python3",
+      "G110-chi8-rank-34-input-preflight.py"
+    ],
+    "output": "stage2-06.out",
+    "start_unix": 1797512235.535168,
+    "status": "passed",
+    "pid": 74843,
+    "exit_code": 0,
+    "end_unix": 1797512236.964051
+  },
+  {
+    "index": 7,
+    "command": [
+      "python3",
+      "G113-chi8-rank-33-input-preflight.py"
+    ],
+    "output": "stage2-07.out",
+    "start_unix": 1797512236.970473,
+    "status": "passed",
+    "pid": 74850,
+    "exit_code": 0,
+    "end_unix": 1797512238.646594
+  },
+  {
+    "index": 8,
+    "command": [
+      "python3",
+      "G115-chi8-26-32-upper-preflight.py"
+    ],
+    "output": "stage2-08.out",
+    "start_unix": 1797512238.653632,
+    "status": "passed",
+    "pid": 74854,
+    "exit_code": 0,
+    "end_unix": 1797512241.959092
+  },
+  {
+    "index": 9,
+    "command": [
+      "python3",
+      "G116-chi8-ranks-26-32-lower-preflight.py",
+      "A",
+      "B",
+      "C"
+    ],
+    "output": "stage2-09.out",
+    "start_unix": 1797512242.010022,
+    "status": "passed",
+    "pid": 74861,
+    "exit_code": 0,
+    "end_unix": 1797512251.872611
+  },
+  {
+    "index": 10,
+    "command": [
+      "node",
+      "V078-strict.js"
+    ],
+    "output": "stage2-10.out",
+    "start_unix": 1797512252.2093399,
+    "status": "failed",
+    "pid": 74893,
+    "exit_code": 1,
+    "end_unix": 1797512255.5369291
+  },
+  {
+    "index": 11,
+    "command": [
+      "node",
+      "S097-strict.js"
+    ],
+    "output": "stage2-11.out",
+    "start_unix": 1797512255.539186,
+    "status": "failed",
+    "pid": 74903,
+    "exit_code": 1,
+    "end_unix": 1797512256.832255
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "reference_commit": "base-edition",
+  "scope": "Conditional positive 16/17 contact apertures for effective n=17..27; R192-194 integrated inputs; no global exclusion claim",
+  "report": "reports/16-aperture.md",
+  "report_sha256": "abc609fb41bf107eb393bce1477554552f383109803c1f69aee8b09005a94ef0",
+  "entries": [
+    {
+      "name": "S98zzt-exact",
+      "script": "replays/mid13/S98zzt-exact.js",
+      "sha256": "ce6e27df746b6b542d30ddb86acea95a2c43beeb2f4353c8893dd68b706f7d02",
+      "log": "replays/mid13/S98zzt-exact.log",
+      "log_sha256": "890393773dc9aad895697afcf9b3e6ef5613cbbb1029284bf1e9e3e8aee5dbdc",
+      "status": "PASS",
+      "decision_arithmetic": "exact BigInt",
+      "replay": "fresh final replay; polys15 reused for identical covariance formulas"
+    },
+    {
+      "name": "R185",
+      "script": "replays/mid13/R185.py",
+      "sha256": "147c2fa36cc5bf785ec6d5a8fe3aefe68bbc0d418837c34833c7f964a6b2a47a",
+      "log": "replays/mid13/R185-replay.log",
+      "log_sha256": "d08521a0115d424dd2c4450af5f2734eb03ef5acf263875e9fa9e205a5cb101a",
+      "status": "PASS",
+      "decision_arithmetic": "exact rational with directed integer-root bounds where used",
+      "replay": "fresh final replay; polys15 reused for identical covariance formulas"
+    },
+    {
+      "name": "width16",
+      "script": "replays/mid13/width16.py",
+      "sha256": "705896ddfe99f17ae225ee5edc0de323a332709deabfab7b649b5d6dd7f89e6c",
+      "log": "replays/mid13/width16.log",
+      "log_sha256": "e98b937e219b7b1cfc098140924b7133d0c385c2b31adf5cbe068ae715cdc7ef",
+      "status": "PASS",
+      "decision_arithmetic": "exact rational with directed integer-root bounds where used",
+      "replay": "fresh final replay; polys15 reused for identical covariance formulas"
+    },
+    {
+      "name": "aperture16",
+      "script": "replays/mid13/aperture16.py",
+      "sha256": "fd906476f9d3a1a1826aba23fcb3cdad44b48995d732c94473552ad903537581",
+      "log": "replays/mid13/aperture16.log",
+      "log_sha256": "2d6826e2cfa3ce1473a5a6e5ecdbb603aa95dbc5889cb44d36cbf63e3227789f",
+      "status": "PASS",
+      "decision_arithmetic": "exact rational with directed integer-root bounds where used",
+      "replay": "fresh final replay; polys15 reused for identical covariance formulas"
+    },
+    {
+      "name": "feedback16",
+      "script": "replays/mid13/feedback16.py",
+      "sha256": "219c44a8913cec241df1245f82e10fc420addd54f97eb6c28a1b59e3bf0089e5",
+      "log": "replays/mid13/feedback16.log",
+      "log_sha256": "f6beddc3a6bd07c7bee344bdc575a4e7e474ba6843fc88f75af49bb07e15078c",
+      "status": "PASS",
+      "decision_arithmetic": "exact rational with directed integer-root bounds where used",
+      "replay": "fresh final replay; polys15 reused for identical covariance formulas"
+    },
+    {
+      "name": "clocks16",
+      "script": "replays/mid13/clocks16.py",
+      "sha256": "98ee247ebe192307258d6a221734a4f0da79b3fd6f8ada799e1218d282c8a9e1",
+      "log": "replays/mid13/clocks16.log",
+      "log_sha256": "7a124b25a4d349fd35811f30523388dc9a5a3fa81ef43e5cf86b86b10bd8d080",
+      "status": "PASS",
+      "decision_arithmetic": "exact rational with directed integer-root bounds where used",
+      "replay": "fresh final replay; polys15 reused for identical covariance formulas"
+    },
+    {
+      "name": "low16",
+      "script": "replays/mid13/low16.py",
+      "sha256": "f2b49a2991ed6ef410f8c0f9ce6454ac423ccdac82d075f8792b729a25d31d36",
+      "log": "replays/mid13/low16.log",
+      "log_sha256": "20b3836574595ac1a9ec3b29f4daf6875a1153cf2d373ae01706635817afc591",
+      "status": "PASS",
+      "decision_arithmetic": "exact rational with directed integer-root bounds where used",
+      "replay": "fresh final replay; polys15 reused for identical covariance formulas"
+    },
+    {
+      "name": "integrated16",
+      "script": "replays/mid13/integrated16.py",
+      "sha256": "271b66d873f5a90c087ec2837a999b7ff2ed300a3c3ec5c4ddcf718d18ffa905",
+      "log": "replays/mid13/integrated16.log",
+      "log_sha256": "53fb3570e075884949ea4b8cee9e63e175ea49aacfc29723fdaef07813e98d44",
+      "status": "PASS",
+      "decision_arithmetic": "exact rational with directed integer-root bounds where used",
+      "replay": "fresh final replay; polys15 reused for identical covariance formulas"
+    },
+    {
+      "name": "endpoints16",
+      "script": "replays/mid13/endpoints16.py",
+      "sha256": "622392f3ceacbe6654a13d1ee70303f354e08522e1ae5ce7e423108075f33d9a",
+      "log": "replays/mid13/endpoints16.log",
+      "log_sha256": "09a283f66caca39218565fc3552059df7aa2d27886e97dd676a7c2c8144a72c9",
+      "status": "PASS",
+      "decision_arithmetic": "exact rational with directed integer-root bounds where used",
+      "replay": "fresh final replay; polys15 reused for identical covariance formulas"
+    },
+    {
+      "name": "polys15",
+      "script": "replays/mid13/polys15.py",
+      "sha256": "520857a875ac66786fb3b0a7c3f426f31cc473c52272db6c5ca6b3c5a61fdd92",
+      "log": "replays/mid13/polys15.log",
+      "log_sha256": "d5123a283b2dc0116fcc67987f50727ba5f1f23ff05e4a0d0f3cb6db5f4e5ee0",
+      "status": "PASS",
+      "decision_arithmetic": "exact rational with directed integer-root bounds where used",
+      "replay": "fresh final replay; polys15 reused for identical covariance formulas"
+    }
+  ],
+  "original_R185_files": {
+    "R185-source.md": "c0959292899781ea8dbb846f9029720243c420943d5c70b580ac4c9e0a745b4e",
+    "R185.py": "147c2fa36cc5bf785ec6d5a8fe3aefe68bbc0d418837c34833c7f964a6b2a47a",
+    "R185.out": "f28e0e14ddb46719268046ba9d339ada3eb0733a9e2162891ebd2d9fb87fa094"
+  },
+  "source_corrections": [
+    "R185 Case II second chord margin .02276480822903346, not >.0240; positive so conclusion unchanged",
+    "Use corrected R193.md with Sym(N M0^-1), not older alias with Sym(N F^-1)",
+    "R192-exact-replay.py is unrelated to current R192.md"
+  ],
+  "separate_dependencies": [
+    "common contact and smooth core reduction",
+    "shape and angular inputs and cap d<=47",
+    "16-odd.md spectral proofs and repairs",
+    "tie16.md and frame-analysis.md final coverage"
+  ]
+}

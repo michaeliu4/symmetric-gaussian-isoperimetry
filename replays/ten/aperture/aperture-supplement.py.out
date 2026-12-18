@@ -1,0 +1,11 @@
+tight knots, G076 P cap, V061 floor and S081/G084 branch inputs PASS
+upper-knot floors 3 7 minimum strict gap 6.97871133565895e-06
+upper-knot floors 4 12 minimum strict gap 4.079453664593475e-07
+S081 convex majorant endpoints and positive second derivative lower bound PASS
+G076 maximum, tail and total Taylor reserve PASS 1.960959129333496e-07
+all 44 long-support rows match source tables; low-U R081 monotonicity PASS
+additional pressure floors at .638 PASS
+additional pressure floors at .630 PASS
+additional pressure floors at .6176348 PASS
+additional pressure floors at .628 PASS
+additional chi3 pressure ceilings PASS

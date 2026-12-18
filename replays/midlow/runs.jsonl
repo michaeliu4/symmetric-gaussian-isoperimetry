@@ -1,0 +1,13 @@
+{"script": "S99v", "exit": 0, "seconds": 70.48}
+{"script": "T238", "exit": 0, "seconds": 9.51}
+{"script": "G285", "exit": 0, "seconds": 296.42}
+{"script": "R232", "exit": 1, "seconds": 7.67}
+{"script": "R233", "exit": 1, "seconds": 7.75}
+{"script": "V245a", "exit": 0, "seconds": 97.89}
+{"script": "V245", "exit": -15, "seconds": 447.44}
+{"script": "independent_checks", "exit": 0, "seconds": 0.39}
+{"script": "v244_symbolic", "exit": 0, "seconds": 15.91}
+{"script": "V245a-exact", "exit": 0, "seconds": 64.92}
+{"script": "V245-exact", "exit": 0, "seconds": 823.93}
+{"script": "R232-portable", "exit": 0, "seconds": 26.24}
+{"script": "R233-portable", "exit": 0, "seconds": 26.67}

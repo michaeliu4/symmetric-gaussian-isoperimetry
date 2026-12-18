@@ -1,0 +1,17 @@
+{
+  "machine": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "compiler": "Apple clang version 16.0.0 (clang-1600.0.26.6)",
+  "flags": [
+    "-std=c++20",
+    "-O2",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-ftrapping-math",
+    "-frounding-math",
+    "-fsanitize=signed-integer-overflow,float-cast-overflow",
+    "-fno-sanitize-recover=all"
+  ],
+  "monitor_sha256": "4660f64725477919f39671df659bd88370d6e8e75f080516f485028a3891d7a8",
+  "environment_sha256": "5a0dac7fc76ccf3dea818da64ccb07439e53cc7e2936eae17d9f280c434a5228",
+  "shim_sha256": "ea9eadbb9aa0e3c81120dd3d23b9af6d6e3ac1aa4f09021329f4e0298efa2b60"
+}

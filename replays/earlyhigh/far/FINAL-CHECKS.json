@@ -1,0 +1,56 @@
+{
+  "B197": {
+    "radial_intervals": 13,
+    "left_min": 0.07147924169144579,
+    "right_min": 2.0009533379296367
+  },
+  "B199-low50": {
+    "radial_intervals": 13,
+    "left_min": 0.05890595126501281,
+    "right_min": 25.47300126235331
+  },
+  "B197-dual-corrected": {
+    "signs": 28,
+    "minimum": 0.1728210332197531
+  },
+  "B199-dual-corrected": {
+    "signs": 28,
+    "minimum": 0.08423578108730079
+  },
+  "B190-tail": {
+    "tensor_boxes": 32,
+    "t_ge2_minimum": 2.5060300368139223e-05
+  },
+  "B197-uplift-40": {
+    "tensor_boxes": 20,
+    "t_ge2_minimum": 2.267069967369478e-05
+  },
+  "B193-shoulder-flint": {
+    "reported_spatial_minimum": 0.13134502517848157,
+    "low_angle_width_upper": 2.214679005828854,
+    "four_node_width_upper": 2.1260178358836272
+  },
+  "B194-shoulder-flint": {
+    "reported_spatial_minimum": 0.02040479041928705,
+    "low_angle_width_upper": 2.2893489520943957,
+    "four_node_width_upper": 2.1869714454363147
+  },
+  "carrier": {
+    "rows": 8,
+    "minimum": 0.038465983473444945
+  },
+  "interfaces": {
+    "exact_comparisons": 88,
+    "all_pass": true
+  },
+  "inherited_uplift24_25": "Byte-identical scripts; full_cap independently passed both; outputs under replays/cap/large.",
+  "verdict": "conditional pass with corrected duals",
+  "required_corrections": [
+    "B197-dual-corrected.py",
+    "B199-dual-corrected.py"
+  ],
+  "owned_pending_controls": [],
+  "active_jobs": 0,
+  "inherited_R292K": "full_cap: all32 passed, minimum 2128e-7",
+  "inherited_R293c_d": "full_cap: 8 narrow corrected and 4 wide rows passed"
+}

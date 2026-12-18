@@ -1,0 +1,20 @@
+R257 size numerator margin 0.000886027674698752 depth 0
+R257 translated numerator margin 0.00197379616 depth 0
+R257 K numerator margin 0.001900770144 depth 0
+R257 top 7/10 numerator margin 4.689518856912e-05 depth 0
+R257 top 1 numerator margin 0.000286934172128 depth 0
+R257 L1 numerator margin 1.2096e-05 depth 0
+R257 L2 numerator margin 5.5170144e-05 depth 0
+R257 similarity numerator margin 0.00095169 depth 0
+R257 norm low1 numerator margin 0.013441599849905455 depth 0
+R257 norm low2 numerator margin 0.0005801852464872727 depth 0
+R257 norm high numerator margin 0.0005558861661672728 depth 0
+R257 lower symmetric numerator margin 0.0005089954046302873 depth 0
+R257 normal norm numerator margin 3.17388670272e-05 depth 0
+R257 fourth spectral numerator margin 2.0807257567362918e-05 depth 0
+R257 L pressure numerator margin 0.00015538926034605382 depth 0
+R257 gamma face numerator margin 0.0006500005904557714 depth 0
+R257 lambda face numerator margin 0.0057140241698843425 depth 0
+R257 angular face numerator margin 0.0020643337052506728 depth 0
+R256 normal face numerator margin 0.013739153569354547 depth 0
+All reconstructed R256/R257 continuous-ray inequalities passed exact arithmetic.

@@ -1,0 +1,5 @@
+122 10 rows 2100000 exact tensor coefficients, lower bound 115343 /10^7
+129a 6 rows 1260000 exact tensor coefficients, lower bound 50861 /10^7
+129b 11 rows 2310000 exact tensor coefficients, lower bound 7650 /10^7
+129c 11 rows 2310000 exact tensor coefficients, lower bound 4957 /10^7
+129d 5 rows 1680000 exact tensor coefficients, lower bound 1434 /10^7

@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "replays/outer56/V072-chi6-rank-7-replay.py", line 3, in <module>
+    knot(Path(__file__).resolve().parent/'originals/V072-chi6-rank-7-replay.py')
+  File "replays/outer56/flint_adapter.py", line 77, in knot
+    g=globals().copy();exec(compile(s,str(path),'exec'),g)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "replays/outer56/originals/V072-chi6-rank-7-replay.py", line 68, in <module>
+    a=num(0);y=num(0)
+     ^^^^^
+  File "replays/outer56/originals/V072-chi6-rank-7-replay.py", line 66, in mat
+    return r*f,W+I
+           ^^^^^^^^
+  File "replays/outer56/originals/V072-chi6-rank-7-replay.py", line 66, in <genexpr>
+    return r*f,W+I
+               ~^~~
+AttributeError: 'list' object has no attribute 'denominator'

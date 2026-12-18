@@ -1,0 +1,15 @@
+# B068. Cold audit of R144 uppermost-knot rigidity
+
+## Scope
+
+R144 proves centered-ball rigidity for an ordinarily even volume-stable, smooth compact centrally symmetric convex chamber, stationary with \(H=u-b\), under the three explicit small-parameter and mean-square hypotheses (144.0). Combined with B058, B064/S98s and T132 §1, this eliminates a positive-gap maximum at the *uppermost* crossing \(k\leftrightarrow k+1\) in its own ambient dimension \(k+1\) for \(k\ge10^8\). It does not settle that crossing in larger ambient dimensions or the entire profile in those dimensions: lower adjacent crossings remain, and the intermediate uppermost crossings starting with 10/11 are not settled by this argument. It does not rely on the independent dimension-ten scalar certificate.
+
+## Checks
+
+- Stability after subtracting the mean multiple of support: \((-\mathscr D+1-q)u=b\). Hence \(\mathcal P(f)=\mathcal Q(f-(Ef)u/U)+2E(f-(Ef)u/U)^2\). The odd scalar projection has rank correction \(b v^\top T^{-1}v\) because \(\mathscr D x=-x+b\nu\); testing \(x_i\nu_j-T_{ij}\) and summing (j) gives the stated lower bound on (T).
+- For \(K=M-bZ\) and \(E_*=Z-aM\), expanding \((1-ab)Z=E_*+aK\) eliminates the trace terms using \(\operatorname{tr}M=U-b\) and \(\operatorname{tr}Z=Q\). Curvature price is exactly \(1-Q-2ab+a^2bU\le b\operatorname{tr}(E_*K^{-1}E_*)\). Frobenius Cauchy and the stated positive lower bound on (K) give \(<8.2a^2D\).
+- Norm clipping gives the required intrinsic energy without \(E q^2\). At \(a=10^{-4}\), upper scalar quadratic RHS at \(s_1=1.75a\epsilon\) is \(3.01102a^2D<3.0625a^2D\); after retention at \(1.43a\epsilon\) RHS \(<2.01094a^2D<2.0449a^2D\). The extrinsic derivative adds the stated two normal terms; \(\sqrt{(2.02+8.05)/2}<3.18\). Radial fourth-moment bound for (X) follows from \(\operatorname{Var}(|x|^2)=2E|X|^2+b\operatorname{Cov}(|x|^2,u)\); no joint Gaussian law is assumed.
+- In support covariance the factor \(\operatorname{sym}\) is averaging, not a sum. The localized norm fluctuation \(l^2\) is treated with a weighted 24th coordinate moment, not a curvature fourth moment. The cubic residual factor is (<.054) at the worst allowed (a), below the (>.079) eigenvalue separation. The near-half eigenvalue therefore exists even when (D) is arbitrarily small.
+- Finally \(\mathsf H_4\) paired with (u-U) removes the unknown quartic covariance; the adverse centered-square sign is \(12m_0(1-m_0)-2-.14>.79\) on \([.499,.57]\). This is a contradiction to ordinary even stability, not a candidate-shape search. Stability also independently cold-read the inverse price, clipping, covariance, residual, Hermite loss and final margin; no external referee or literature priority is claimed.
+
+For the application, the pressure bracket and exterior sign imply \(R\in(\sqrt{k},\sqrt{k}+1/\sqrt{k})\) and \(U>r_k>\sqrt{k}\). Substitution into (W) gives \(W\le1+1/k\). The only admissible full-rank body would be the round ball, contradicting the positive gap. Values and rigidity from dimension ten are separately in S114.

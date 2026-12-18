@@ -1,0 +1,4 @@
+PASS: R, tau, c, d, physical supports, positive bracket, positive reciprocal differences, and exact C-hat/p scaling
+R_lower = 288233776903/3295898437500
+tau_lower = 597/2816
+small-support r-p lower = 33297/400000

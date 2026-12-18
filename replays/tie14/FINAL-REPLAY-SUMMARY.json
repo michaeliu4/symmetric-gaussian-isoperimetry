@@ -1,0 +1,162 @@
+{
+  "source_snapshot": "base-edition",
+  "scope": {
+    "tie_k": 14,
+    "effective_n": [
+      15,
+      48
+    ],
+    "tangent_d": [
+      14,
+      47
+    ]
+  },
+  "verdict": "conditional local pass after certificate exactness and parser repairs; no geometric gap found within audited chain",
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:22:19) [Clang 14.0.6 ]",
+  "sympy": "1.14.0",
+  "python_flint": "0.9.0",
+  "successful_programs": {
+    "V242-exact.py": {
+      "file": "V242-exact.py",
+      "sha256": "7482f4b96b2a70c82017e5808cae5115a7b27cdf0fc3162c6f9372ebcb8d5dca",
+      "exit": 0,
+      "seconds": 614.0473749637604,
+      "evidence_class": "completed replay; interpret original parser failures separately"
+    },
+    "independent_checks.py": {
+      "file": "independent_checks.py",
+      "sha256": "a2d337a097cfdfcaba1d74a98389e34b6e4af88bf7ed21a35b7bd195cac31d14",
+      "exit": 0,
+      "seconds": 16.96147871017456
+    },
+    "S99d-independent-endpoints.js": {
+      "file": "S99d-independent-endpoints.js",
+      "sha256": "37b96d411e2f0bd08968ac73e9cee84e290aeb2ca586c681d13af95c59a9dc58",
+      "exit": 0,
+      "seconds": 1.9489550590515137,
+      "evidence_class": "completed replay; interpret original parser failures separately"
+    },
+    "G269-independent-endpoints.js": {
+      "file": "G269-independent-endpoints.js",
+      "sha256": "fd3483c7eb9ae14ecdb4c9d4586b6c285bdf6883c8cae9f5caf2430050896462",
+      "exit": 0,
+      "seconds": 0.5542409420013428,
+      "evidence_class": "completed replay; interpret original parser failures separately"
+    },
+    "G273.py": {
+      "file": "G273.py",
+      "sha256": "e384197bfec65a593f51c967110767a81ec37afe5a33242e769a6d75767ca3c2",
+      "exit": 0,
+      "seconds": 209.18092799186707,
+      "evidence_class": "completed replay; interpret original parser failures separately"
+    },
+    "G274.py": {
+      "file": "G274.py",
+      "sha256": "3f0ec069d66a2fff8609492f1e4bb8ae89b65d938732227271415abd5dcf9393",
+      "exit": 0,
+      "seconds": 0.29155397415161133,
+      "evidence_class": "completed replay; interpret original parser failures separately"
+    },
+    "G275.py": {
+      "file": "G275.py",
+      "sha256": "7d4390798735e3b9cc1aa1d33e6ea60f70967f91266a7ded0fd6753ac7b5d8b7",
+      "exit": 0,
+      "seconds": 0.19609284400939941,
+      "evidence_class": "completed replay; interpret original parser failures separately"
+    },
+    "G276-radial.py": {
+      "file": "G276-radial.py",
+      "sha256": "51178fda900dc53810f69060a7cf7bcb1e1368e8f15478477eed4bc3ee70dad7",
+      "exit": 0,
+      "seconds": 0.3884401321411133,
+      "evidence_class": "completed replay; interpret original parser failures separately"
+    },
+    "G277-radial.py": {
+      "file": "G277-radial.py",
+      "sha256": "5392b231f66d30c5947cbeffa43c11db2c5dd9ad2843c0a7b83f74dbd67422bf",
+      "exit": 0,
+      "seconds": 0.7871189117431641,
+      "evidence_class": "completed replay; interpret original parser failures separately"
+    },
+    "G276.py": {
+      "file": "G276.py",
+      "sha256": "b781741483b67cd3fa4e69fb8c377c295381cab4600da4d1e57c948bc1e211b3",
+      "exit": 0,
+      "seconds": 7.901010036468506,
+      "evidence_class": "completed replay; interpret original parser failures separately"
+    },
+    "T232.py": {
+      "file": "T232.py",
+      "sha256": "a4605ffa82856f86e09a0a4d99363b63cfe000ec119f1bb70aa713e969a64a28",
+      "exit": 0,
+      "seconds": 12.2867751121521,
+      "evidence_class": "completed replay; interpret original parser failures separately"
+    },
+    "T230.py": {
+      "file": "T230.py",
+      "sha256": "acb54e1726b8fa8f62208dbbb16ea1c2bc20d5e5c2bafbca7075269b7a421fd7",
+      "exit": 0,
+      "seconds": 9.711807012557983,
+      "evidence_class": "completed replay; interpret original parser failures separately"
+    },
+    "R224.py": {
+      "file": "R224.py",
+      "sha256": "de6142ab30da09c196608790613bae4bd758769a46fe4b2da85fe7ed517be25c",
+      "exit": 0,
+      "seconds": 9.852299213409424,
+      "evidence_class": "completed replay; interpret original parser failures separately"
+    },
+    "V236.py": {
+      "file": "V236.py",
+      "sha256": "2a18bf26eeee49c38a848f31dfb39150ec14a5213ba6d5c6b565aafac0c33c2a",
+      "exit": 0,
+      "seconds": 6.046083927154541,
+      "evidence_class": "completed replay; interpret original parser failures separately"
+    },
+    "R223.py": {
+      "file": "R223.py",
+      "sha256": "6c8bf64afe05a826e25cc5b45bde1e7beecdfda443a701e80d4b39fdbf4c2bda",
+      "exit": 0,
+      "seconds": 5.5538489818573,
+      "evidence_class": "completed replay; interpret original parser failures separately"
+    },
+    "V235.py": {
+      "file": "V235.py",
+      "sha256": "14c9907fc54ce14cde1e94e25f238ed5bf0dd31989e99d47a78a768e8a276dd2",
+      "exit": 0,
+      "seconds": 6.59228515625,
+      "evidence_class": "completed replay; interpret original parser failures separately"
+    },
+    "G277.py": {
+      "file": "G277-compat.py",
+      "sha256": "cc36e3f65c634e01c39e4c5df2db85efb4de8f9c27b5ed623e49fedbe719b16d",
+      "exit": 0,
+      "seconds": 7.334398031234741
+    },
+    "T234.py": {
+      "file": "T234-compat.py",
+      "sha256": "24579b58e4012cfe1ae3a14bd9897298c91e8fb17d65707b44ab6a653ca5bf7c",
+      "exit": 0,
+      "seconds": 11.13441777229309
+    },
+    "V239.py": {
+      "file": "V239-compat.py",
+      "sha256": "518d75ed679732b723d35c34a0d3964a112f79f26f99611287e62ad92b9397fc",
+      "exit": 0,
+      "seconds": 6.53161883354187
+    },
+    "S99r.py": {
+      "file": "S99r.py",
+      "sha256": "4761c89eeb17625623042148f2a6d63b51af8fa0ae3c93d6c7100ab5df196ba5",
+      "exit": 0,
+      "log": "S99r-replay.out"
+    }
+  },
+  "original_V242_exactness": "rejected: max integer zero / 2 creates float; use V242-exact.py",
+  "original_parser_failures": [
+    "G277.py",
+    "T234.py",
+    "V239.py"
+  ],
+  "remaining_active_owned_jobs": false
+}

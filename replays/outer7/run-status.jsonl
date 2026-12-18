@@ -1,0 +1,13 @@
+{"file": "G104-chi7-input-check.py", "exit": 0, "seconds": 1.7703871726989746}
+{"file": "G106-chi7-exact-aperture-preflight.py", "exit": 0, "seconds": 38.747665882110596}
+{"file": "R117-118-chi7-support-replay.js", "exit": 0, "seconds": 107.54413104057312}
+{"file": "R119a-chi7-lower-pressure-replay.py", "exit": 0, "seconds": 2.89153790473938}
+{"file": "independent-r119.py", "exit": 0, "evidence": "Separate completed execution, see current.out"}
+{"file": "V074-direct-knot.py", "exit": 0, "evidence": "Separate completed execution, see current.out"}
+{"file": "auxiliary-inputs.py", "exit": 0, "evidence": "Separate completed execution, see current.out"}
+{"file": "R119-chi7-hazard-caps-replay.py", "status": "stopped after equivalent independent-r119.py passed all 197 rows; not counted as a completed original replay"}
+{"file": "gmp-V074-chi7-rank-8-replay.py", "exit": 0, "evidence": "both complete final assertions; own supervisor stopped for backend switch"}
+{"file": "V075-chi7-rank-9-independent.js", "exit": 0, "seconds": 213.39678835868835, "cpu": 24.822457}
+{"file": "gmp-V076-chi7-rank-10-replay.py", "exit": 0, "seconds": 648.0202491283417, "cpu": 93.446551}
+{"file": "gmp-S094-chi7-ranks-11-13-replay.py", "exit": 0, "seconds": 200.14545392990112, "cpu": 160.17479399999996}
+{"file": "fast96.py", "exit": 0, "seconds": 190.73138523101807, "cpu": 180.286671}

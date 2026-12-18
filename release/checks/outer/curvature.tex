@@ -1,0 +1,48 @@
+A direct version of the curvature calculation suffices for all the
+eighth-phase rows. Set \(a_*=1.2804034\), \(r=r_n(b_1)\) at
+the \emph{upper} pressure bound, \(q_0=d/r^2\),
+\(\Delta=q_0-\E q\), and
+\[
+ \mathcal I(f)=\int_0^\infty f(t)e^{-rt-t^2/2}\,\diff t,\qquad
+ D(t)=1+t/r .
+\]
+Then R130 gives
+\begin{equation}\label{out-curvature-tangent}
+ J_*\Delta+X_*(\Delta_+)^2
+ \le a_*^{-1}-\mathcal I(D^d),\qquad
+ \begin{aligned}
+ J_*&=\tfrac12\mathcal I(t^2D^{d-1}),\\
+ X_*&=\tfrac18\mathcal I((t^4+rt^3/d)D^{d-2}).
+ \end{aligned}
+\end{equation}
+Indeed the exterior tube formula has integrand
+\(e^{-bt-t^2/2}\E\prod_i(1+t\kappa_i)e^{-t\kappa_i}\),
+with \(\kappa_i\) the principal curvatures.
+Replace \(b\) by \(b_1\). The logarithm of each factor is convex
+as a function of \(\kappa_i^2\), with derivative
+\(-t^2/(2(1+t\kappa_i))\). Twice applying Jensen gives a lower
+bound by setting each \(\kappa_i=\sqrt{\E q/d}\).
+As a function of \(\E q\), this integrand has positive decreasing
+second derivative. Taylor expansion at \(q_0\), using the tangent
+alone to its right, proves \eqref{out-curvature-tangent}.
+
+For a proposed ceiling \(C_*>3-q_0\), evaluate the left side at
+\(\Delta=C_*-3+q_0\). Strict excess gives \(3-\E q<C_*\).
+This certifies 164 of the 215 rows. For the other 51 use R123a at
+a tabulated pressure no larger than the \emph{lower} endpoint.
+With \(m_i\) the eigenvalues of \(N\), \(y=\min_i m_i\) and
+\(f(z)=z^2/(1+2z)\), its bound is
+\[
+ 3-\E q\le\frac2{1-\sum_i f(m_i)}
+ \le\frac2{1-df(y)-f(1-dy)} .
+\]
+The first inequality follows from the reciprocal trace constraint
+and the matrix lower bound for \(T\), the second from convexity.
+The right side decreases on \([0,1/n]\). The directional covariance
+inequality at an eigenvector for \(y\) forces
+\[
+ (2+y-ndy^2)^2-(3-2dy)^2\{y^2+4y(1-y)/b_0^2\}\le0 .
+\]
+Indeed \(b(1+2y)/(3-\E q)\le T_{ee}\) and
+\(T_{ee}^2\le y(1-y+bT_{ee})\). The R123a quartics are strictly
+positive up to the tabulated lower bounds on \(y\).

@@ -1,0 +1,3 @@
+141 rows, 67082 Bernstein ordinates; all exact comparisons passed.
+Diagnostic minima: 0.00018344068410938, 4.3483641607753e-06, 0.0035931666666667, 1.9160389496803e-05
+GMP exact backend: all six original G092 output rows byte-identical.

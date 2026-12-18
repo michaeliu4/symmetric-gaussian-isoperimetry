@@ -1,0 +1,7 @@
+{
+  "completed_rows": 162,
+  "total_rows": 667,
+  "prefix": "V225a.py.replay.out",
+  "suffix": "V225a.py.repaired.out",
+  "exact_acceptance": "unchanged fmpq after q(0) repair"
+}

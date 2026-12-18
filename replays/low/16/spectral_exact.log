@@ -1,0 +1,17 @@
+R273 d16-26 and R275 d17-26 spectral/compression signs: PASS
+R278/R281 pointwise polynomials d= 18 PASS
+R278/R281 pointwise polynomials d= 19 PASS
+R278/R281 pointwise polynomials d= 20 PASS
+R274/R278/R281 spectral closures: PASS
+R282 Y_corrected 8 20 minimum transformed coefficient 2.402256478980927
+R282 Y_corrected 20 47 minimum transformed coefficient 5.9349875405730685
+R282 P_corrected 8 20 minimum transformed coefficient 1.264671088389867
+R282 P_corrected 20 47 minimum transformed coefficient 13.51159965069488
+R282 corrected debit: PASS
+R282 spectral closure unchanged: PASS
+R283/R288 d= 21 pointwise and spectral PASS; discriminant margin 0.00021392382689711106
+R283/R288 d= 22 pointwise and spectral PASS; discriminant margin 0.00015133535153460565
+R283/R288 d= 23 pointwise and spectral PASS; discriminant margin 0.00010016241371555116
+R283/R288 d= 24 pointwise and spectral PASS; discriminant margin 6.035689707050402e-05
+R283/R288 d= 25 pointwise and spectral PASS; discriminant margin 3.163542088071584e-05
+R283/R288 d= 26 pointwise and spectral PASS; discriminant margin 1.349930056668763e-05

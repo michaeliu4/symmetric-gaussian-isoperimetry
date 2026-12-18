@@ -1,0 +1,77 @@
+from fractions import Fraction as Q
+def f(x): return Q(str(x))
+def mono(L0,L1,p0,p1):
+    if p0**2>f(1.082)+L1: return ('empty',)
+    l,u=max(0,L0),max(0,L1); om,op=1-u**3,1-l**3
+    r=1+min(L0,f(1.081)*L0)/4; R=1+max(L1,f(1.081)*L1)/4
+    p,P=p0,min(p1,f(1.258))
+    D=f(1.082)+L1-p*p
+    j=f(.25) if p>=f(1.12) else f(.17)
+    A0=f(.17)-j*P**4*D/r**6
+    if A0<=0: return (A0,)
+    c=f(1.169)/(4*A0)
+    d=f(.01759)/(f(.27654)+f(.055)/P-f(.01759)/j)
+    E,F=2*(f(.88)-1/r**2),2*(f(.88)-1/R**2)
+    a=f(1.15)+min(E*p**2,E*P**2)-c*max(E**2,F**2)*P**4-d*f(.88)**2*P**6*f(2.26)**2
+    if a<=0:return (a,)
+    Z=(1+R/p)/(2*r*r); z=(1+r/P)/(2*R**2)
+    T=2/p+2*P/r/(P+r); t=2/P+2*p/R/(p+R)
+    X=D/(4*a)
+    c0=max(abs(f(.68)*om*r**3-f(.22)*f(1.081)**2*(1+R+R**2)),abs(f(.68)*op*R**3-f(.22)*(1+r+r**2)))
+    bh=f(34.22)-f(1.081)/p; bl=8+f(.1773)/p
+    def W(l): return l*(l*(bh*l-bl)-f(1.312))
+    def Wp(l): return 3*bh*l*l-2*bl*l-f(1.312)
+    W0=min(W(l),W(u),W(l)+(u-l)*Wp(l)/3,W(u)-(u-l)*Wp(u)/3)
+    G=f(.17)*p*om*f(.49671)-f(.018)+f(.17)*min(p*p*W0,P*P*W0)
+    y=f(.85)*(f(33.22)-f(1.081)/p)-D*T*T*(c+d*P**2*f(2.49)**2+f(.85)*f(1.169)/4)
+    H=max(abs(-f(.34)*f(1.081)*P*op/z+f(5.44)*p**3*r**2*l*l),abs(-f(.34)*p*om/Z+f(5.44)*P**3*R**2*u*u))
+    Emin=f(.88)-f(.68)*max(L1*om,L1*op)
+    Emax=f(.95128)-f(.68)*min(L0*om,L0*op)
+    Z0=-f(2.162)/p+f(.85)*t-Emax*(P*P+P*R+R*R)/z-2*c*max(0,F)*T*P**2-2*d*f(.88)*P**4*T
+    Z1=-2/P+f(.91885)*T-Emin*(p*p+p*r+r*r)/Z-2*c*min(0,E)*T*P**2
+    c1=max(abs(Z0),abs(Z1))
+    v=y-X*c1**2;g=G-X*c0**2;det=4*g*v-(H+2*X*c0*c1)**2
+    return a,g,v,det
+def rec(a,b,c,d,depth=0):
+    vals=mono(a,b,c,d)
+    if vals[0]=='empty':return
+    if len(vals)==4 and min(vals)>0:
+        good.append((a,b,c,d,*vals))
+        return
+    assert depth < 16, tuple(map(float,(a,b,c,d,*vals)))
+    if b-a>2*(d-c):
+        rec(a,(a+b)/2,c,d,depth+1);rec((a+b)/2,b,c,d,depth+1)
+    else:
+        rec(a,b,c,(c+d)/2,depth+1);rec(a,b,(c+d)/2,d,depth+1)
+for a,b in [(-.41,0),(0,.38),(.38,.5)]:
+    good=[];rec(f(a),f(b),f(.91 if a==.38 else .82),f(1.258));print(len(good))
+    if good: print([float(min(v[j] for v in good)) for j in range(4,8)])
+from fractions import Fraction as Q
+def f(x):return Q(str(x))
+# Exact bivariate Bernstein check on the tail L >= 1, p <= 1.
+# At (s,p) the cleared polynomial has degrees <=14,9.
+from math import comb
+def value(s,p):
+    r=s+f(.25);r1=s+f(.27025);m=f(3.243)-f(2.42)*s**2/r1**2
+    d=1+s*(f(1.082)-p*p);rt=(d+C*C*s)/(2*C)
+    t=f(.2325)*p+f(.055)
+    val=f(6.17)*(s*(1-p*p*s*s/r**2))**2 + p**4*(f(4.82)-f(.68)*s*d) - f(.018)*p*p
+    val-=f(1.309)*s*rt+f(.1091)*p*d*s/t
+    val-=(f(1.169)*p**4*d*s**7/r**6 + f(2.487)*p*p*m*s*rt+p**6*m*m*s*s)/f(4.6)
+    return val*t*r**6*r1**4
+def mat(n):
+    # Evaluation inverse of Bernstein basis at i/n
+    a=[[Q(comb(n,j)*i**j*(n-i)**(n-j),n**n) for j in range(n+1)]+[Q(i==j) for j in range(n+1)] for i in range(n+1)]
+    for i in range(n+1):
+        c=a[i][i];assert c!=0
+        a[i]=[v/c for v in a[i]]
+        for k in range(n+1):
+            if k!=i:
+                m=a[k][i]
+                a[k]=[x-m*y for x,y in zip(a[k],a[i])]
+    return [r[n+1:] for r in a]
+def mm(A,B):
+    return [[sum(x*y for x,y in zip(r,s)) for s in B] for r in A]
+for a,b,C in [(0,f(.15),3),(f(.15),1,2)]:
+ m=min(map(min,mm(mm(mat(9),[[value(a+(b-a)*Q(i,14),f(.26)+f(.74)*Q(j,9)) for j in range(10)] for i in range(15)]),mat(14))))
+ print(m, float(m)); assert m>Q(31,10**10)

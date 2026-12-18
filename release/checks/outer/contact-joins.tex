@@ -1,0 +1,124 @@
+\subsection{How the contact exclusions join}\label{out-joins}
+
+\begin{lemma}[Coverage of the outer contacts]
+Assume the stationary reduction and exterior comparison above and the
+individual inequalities of the indicated finite certificates on their
+stated domains. They give \eqref{out-contact-contract} for all eight
+phases, including every lower endpoint.
+\end{lemma}
+
+\begin{proof}
+Write \(H_k(m)=j_k(m)/(1-m)\). On a mass interval \([s,t]\)
+the pressure window needed at rank \(n>k\) is contained in
+\[
+ \{b>0:A_n(b)\ge H_k(s),\
+           b\le\min(b_k(t),2/\sqrt{n+1})\}.
+\]
+Omit \(b_k(t)\) if \(t=1\). Both endpoint choices follow by
+monotonicity. The respective first omitted ranks are
+\(5,11,17,23,29,35,41,48\). At each such \(n\),
+\(H_k(\tau_k)-A_n(2/\sqrt{n+1})\) exceeds, in order,
+\[
+ .0085,\quad .0094,\quad .0057,\quad .0032,\quad
+ .0017,\quad .0007,\quad .000038,\quad .0011 .
+\]
+Edge monotonicity therefore removes the infinite tails. In the finite
+ranges, the first pressure endpoint \(l\) in a row group satisfies
+\(A_n(l)<H_k(s)\), or is the exact adjacent-sphere pressure with
+equality. The last endpoint meets or exceeds the upper bound. We detail
+the subdivisions because an omitted seam could affect the induction.
+
+\smallskip
+\noindent\emph{Slab and disk.}
+For \(k=1\) the plane gives the disk exception. In dimension three
+G054, G054a and S056 use the slab hazard through \(b=.896\).
+The pressure exclusions R061, R060, R058 and Reflections R055
+then join at \(.913,.932,.95\) and reach \(1\).
+In dimension four the hazard suffices below \(.848\).
+Use T072, T071, T070 and Rank R053 successively, changing at
+\(.860,.870,.884\) and ending at \(2/\sqrt5\).
+The exclusions starting at \(.896\) and \(.848\), respectively,
+also apply on the disk arc. In either phase \(P\le j_2(m)\), so the
+corrected cost \(P+b(m-1/2)\) is bounded by the maximum of
+\(j_2(v)+b(v-1/2)\) over \(0<v<1\).
+
+For \(k=2\), in dimension three G073, S078 and S066 take us
+through \(.712,.78,.896\) in order. In dimension four use V057
+through \(.774\), V056 IV through \(.803\), V055 IV through
+\(.831\), then T085 II through \(.848\).
+The last three mass hypotheses hold because \(b\le b_2(m)\) and
+the disk masses at pressures \(.774,.803,.831\) exceed
+\(.655,.665,.67438\), respectively. T090 covers dimensions
+five to seven with T089 V above \(.774\) in dimension five.
+S076 covers dimensions eight to ten.
+
+\smallskip
+\noindent\emph{Third arc.}
+In dimension four V060--V061 apply through \(m=.628\) for
+\(b\le .638\). For \(b\ge .638\) the second row of V059 still
+applies below that mass. Its pressure envelope is the maximum of
+\(j_3(v)-b(1-v)\) over \emph{all} \(v\), and R085 and S081
+supply the radius and support bounds there. Above \(m=.628\)
+use both rows of V059. In dimension five use V063, V062 and T093
+in mass order, changing at \(.628,.638\). For dimensions six
+and seven use T095, T094 and T093, changing at \(.630,.638\).
+In dimensions eight and nine change from V064 to S089 at \(.630\).
+Use S083 in dimensions ten to fourteen, inserting G077 for
+\(.530\le b\le .560\) in dimension ten, then G076 in fifteen
+and sixteen.
+
+\smallskip
+\noindent\emph{Fourth through eighth arcs.}
+The following rows give the remaining pressure partitions.
+Within each group take the union of the closed strips for the same
+dimension. Subscripts on repeated identifiers denote the branch.
+\[
+\begin{array}{cl}
+ k & \text{effective dimension and comparison}\\
+ 4 & 5:\mathrm{V066},\quad 6:\mathrm{V069},\quad
+       7\text{--}9:\mathrm{S097}_4,\\
+   & 10\text{--}16:\mathrm{V067},\mathrm{G087}\text{--}\mathrm{G090},
+       \quad17\text{--}22:\mathrm{G085}\\
+ 5 & 6:\mathrm{V070},\quad 7\text{--}9:\mathrm{S101},\quad
+       10\text{--}28:\mathrm{G096},\ldots,\mathrm{G092}\\
+ 6 & 7:\mathrm{V072},\quad8\text{--}12:\mathrm{S105},\mathrm{S106},
+       \quad13\text{--}20:\mathrm{G102},\mathrm{V073},\\
+   & 21\text{--}34:\mathrm{G100},\mathrm{G099},\mathrm{G098}\\
+ 7 & 8\text{--}10:\mathrm{V074}\text{--}\mathrm{V076},\quad
+       11\text{--}13:\mathrm{S094}_7,\quad
+       14\text{--}40:\mathrm{G103}\text{--}\mathrm{G106}\\
+ 8 & 9\text{--}47:\text{Table~\ref{out-eighth-tests}}
+\end{array}
+\]
+The totals are \(96,126,139,113,215\) strips. In the fourth arc,
+G088 joins V067 at \(.470\) in dimension ten and fills
+\([.455,.470]\) between the G087 strips in dimension fifteen.
+G089 supplies \([.455,.490]\) between the G088 strips in
+dimension thirteen. In the sixth arc V073 supplies
+\([.410,.430]\) between the G102 strips in that same dimension.
+In the seventh arc G105 treats dimensions fourteen and sixteen,
+G106 treats fifteen and seventeen through twenty-eight.
+
+\smallskip
+\noindent\emph{The permitted sphere.}
+Only the adjacent rank needs a non-strict test at the lower knot.
+In G073 the diagonal numerator has a double zero at the true radius
+\(R\), since \(Y(R)=0\) and the comparison pressure is
+\(\beta+(b-\beta)Y'(R)/j_3(\tau_2)\), with \(\beta=R-2/R\).
+The sign check retains this factor before enclosing \(R\).
+V061 uses a translation to its rational center, V066 uses a dilation
+about the support floor, and V070, V072, V074 and V077 use the
+dilation with the density normalization varied as well.
+The respective radius brackets have widths
+\(10^{-21},10^{-30},10^{-30},10^{-47},10^{-52},10^{-52},10^{-60}\).
+In V061 the rational center is the \emph{upper} endpoint, so the
+inverse translation increases both physical coordinates and the
+certificate extends the upper radius by \(10^{-5}\).
+The other dilations send physical points back towards the support
+floor. In each case the positive remainder controls the square of the
+radial deviation and the support defect \(r-u\) (or \(r^2-u^2\)).
+The argument below gives the last such transfer explicitly.
+Integration forces \(r=u=R\), hence the higher sphere and exactly
+the lower-knot mass. The ordered profiles exclude any other round
+rank. The same-rank argument above now completes the contact assertion.
+\end{proof}

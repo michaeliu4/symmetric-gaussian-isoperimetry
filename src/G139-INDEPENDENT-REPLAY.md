@@ -1,0 +1,5 @@
+# G139 independent replay and scope
+
+Rebuilt independently from the displayed formulas in G139, in JavaScript using BigInt and positive common denominators. For each of 12 row/endpoint/sign combinations, converted the 23 coefficients of J0 and 720 coefficients of P, for **8,916 coefficient checks**. Every coefficient is strictly positive; division by y is exactly polynomial. Outward truncated minima across all cases: .003045 and .0000107279, respectively. Run `node G139-independent-replay.js` to reproduce the listed output. No decomposition of the curvature box or enumeration of shapes.
+
+Cold-read the normalized Codazzi block, both endpoint reductions (affinity in 1/M before the optimization and in a for the underlying block), the constraint shift, and the ordinary centered stability estimate. This validates the spatial control in (139.1), at a T133 maximizing knot in the stated pressure and x≤.20 aperture. It is not yet an integrated exclusion. The radial comparison plus exact tilt normalization have separate dependencies. High-angle x>.20 or mixed crossings are not covered.

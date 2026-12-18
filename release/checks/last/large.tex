@@ -1,0 +1,1417 @@
+\section{A common comparison at the \texorpdfstring{$16/17$}{16/17} contact}
+\label{lg-section}
+
+For the last 21 effective dimensions at the $16/17$ crossing, the same
+calibration must control variation in both position and curvature.
+Two integrated inequalities are available as alternatives. We prove
+both pointwise estimates before using the global choice.
+
+We work at the positive maximizing contact of the main paper, Section~7,
+on the $16/17$ cylinder chord. The cap of Section~\ref{cp-section}
+and the lower-dimensional comparisons of Section~\ref{hk-sixteen}
+leave the effective dimension
+$28\le n\le48$, with boundary dimension $d=n-1$.
+The smooth compact convex factor has ordinary even stability and the
+additional variations supplied by dimension-free minimization. Write
+$\E$ for Gaussian surface probability and $\nu_\Sigma$ for the outward
+normal. With $A=d\nu_\Sigma$ and $u=x_{\rm pos}\cdot\nu_\Sigma$, put
+\begin{gather}
+ \tr A=u-b,\qquad .25083<b<.25342,\qquad
+ a=(\E u)^{-1},\qquad B=ab,\qquad .14<a\le.22039,\label{lg-aperture}\\
+ s=|A|,\quad q=s^2,\quad \alpha=A/s,\quad
+ x=\tr\alpha^3,\quad z=a\tr\alpha,\quad p=au=sz+B,
+ \quad \Lambda=1-\E q-B.\label{lg-variables}
+\end{gather}
+Row 16 of \nolinkurl{B158-CYLINDER-TIE-BRACKETS.md} gives the sharper bound
+\begin{equation}\label{lg-sharp-pressure}
+ .25083684<b<.25341739.
+\end{equation}
+We use \eqref{lg-sharp-pressure} when invoking the V176 lift. Other tests use the wider interval in \eqref{lg-aperture}.
+The moment bounds in \eqref{lg-aperture} are proved before the local tests. The scalar $x$ is an angular moment, not position.
+Similarly, $B=ab$ here differs from the reciprocal ratio used in some
+moving-frame comparisons.
+
+There is no missing stratum at $s=0$. Indeed $H=\tr A\ge0$ satisfies
+$\mathcal D H-H=-q(H+b)\le0$, where
+$\mathcal D=\Delta_\Sigma-x_{\rm pos}^{\top}\cdot\nabla_\Sigma$.
+The strong minimum principle gives $H>0$, since a compact boundary cannot
+have $H\equiv0$. Hence $s\ge H/\sqrt d>0$.
+
+\subsection{Bounds before choosing the test functions}\label{lg-moments}
+
+Let $\Pi_\Sigma=I-\nu_\Sigma\nu_\Sigma^\top$ and extend $A$ by zero on
+the normal when forming ambient moments. All derivatives of $A$ and
+$\alpha$ are intrinsic covariant derivatives. Put
+\begin{align*}
+ M&=\E A,\quad Z=\E A^2=\E q\nu_\Sigma\nu_\Sigma^\top,\quad
+ S=\E\nu_\Sigma\nu_\Sigma^\top,\quad F_N=M+bS,\quad P_N=I-S,\\
+ y&=a/b,\quad \lambda=b^2,\quad q_0=1-B,\quad
+ Q=\E q=q_0-\lambda L,\quad L=\Lambda/\lambda,\\
+ D_*&=da^2-q_0,\quad V_A=\E|A-a\Pi_\Sigma|^2=D_*-\lambda L,\quad
+ T=b^{-1}\E\tr[A(A-a\Pi_\Sigma)^2].
+\end{align*}
+We use $T$ for a global moment.
+The local lift below is $T_\ell$. Write
+\begin{gather*}
+ K=|\nabla A|^2-|\nabla s|^2=q|\nabla\alpha|^2,\quad
+ \theta=sx,\quad\Gamma=A^2-\theta A,\quad
+ G=|\Gamma|^2=s^4 V,\quad V=\tr\alpha^4-x^2,\\
+ H_s=(1+s)(s-1)^2,\qquad
+ S_x>0,\quad S_x^2+bxS_x=1,\qquad
+ \mathcal D_x=(1+s)(s-S_x)^2 .
+\end{gather*}
+
+\begin{lemma}[Moment bounds]\label{lg-inputs}
+At the contact of this section,
+\begin{align*}
+ &.477bI\preceq M\preceq I/(2+b),\quad M\succeq .486 bP_N,
+ \quad Z\preceq.73M,\quad S\preceq.73 F_N,\quad S\preceq.356 I,\\
+ &Q>.926,\quad \E\theta^2<1.98\lambda,\quad
+ .5\le y\le .98614-L/1.723,\qquad 0\le\ell:=L/T<.870,\\
+ &.006325<T<.88D_*,\quad da^2<1.302,\qquad
+ da^2\le
+ \begin{cases}
+ 1.298&.79\le y\le.805,\\
+ 1.294&.805\le y\le.84,\\
+ 1.291-.95(y-.84)&.84\le y\le.87 .
+ \end{cases}
+\end{align*}
+In particular \eqref{lg-aperture} holds and $x>.14$.
+\end{lemma}
+
+\begin{proof}
+We specify the moment inputs from the accompanying proofs. The files
+in this section are relative to \nolinkurl{src} unless a directory
+is shown. Use \nolinkurl{S98zzo.md}, \nolinkurl{R184.md} with
+\nolinkurl{R184a.md} and \nolinkurl{S98zzt.md}. The trace estimate used
+there is $da^2\le 2y-B(2y-L)$, obtained by multiplying
+$(n+1)B\le2+b^2L$ by $y$. These give the bounds on $Q,\theta,y,Z,S$
+and the first lower bound on $M$. The second follows from \eqref{r27} and the Gram inequality below.
+Indeed $S\succeq M^2\succeq .014I$, so
+$M/b\succeq(I-.074S)/2.074\succeq .486P_N$.
+The position--normal Gram inequality gives
+$MS^{-1}M+bM\preceq P_N$.
+Indeed the position second moment is $P_N+bF_N$ and its cross
+moment with the normal is $F_N$, by integration by parts. Expanding
+$(S-M)S^{-1}(S-M)\succeq0$ now gives the asserted upper bound on $M$.
+
+A ball would have perimeter at least $J(v)>I(v)$ at this
+positive maximum. If $T=0$, every principal curvature would equal $a$
+and the connected boundary would be a sphere.
+Here all principal curvatures are positive, so $T>0$. Use the
+preliminary estimate $L<.900T$ of \nolinkurl{R266.md} and
+Case II of \nolinkurl{replays/mid13/R185-source.md} for
+$da^2<1.318$ and \nolinkurl{R192.md}, (192.1)--(192.3), for $T$.
+In the last line of that file the rank identity is
+$a^2(n-r)=D_*+(c-a)(1+a/c-ab)/c$ for $r=1+c^{-1}(c^{-1}-b)$,
+where $c$ is the reciprocal comparison radius.
+The coefficient of $c-a$ increases up to $a=c$.
+In particular $T>.115(n-r)a^2$ with $r<17$ suffices here, since
+$da^2>1-B>.935$.
+
+For the ratio use the corrected \nolinkurl{R193.md}, \S\S1--2.
+Here and below set
+$\mathcal R=Z-S+bSF_N^{-1}S$, $R=\tr\mathcal R$,
+$\mathcal U=Z-MP_N^{-1}M$. The odd spectral estimate
+\nolinkurl{R275-DISCOUNTED-LIFT-N18-48.md} with
+\nolinkurl{S98zzv.md}, (V.2), gives
+$0\preceq\mathcal U\preceq(1.75+d/16)\mathcal R$.
+For clarity, the tangent in (193.3) at $Z-\mathcal R$
+of $b^{-1}\{M(M-bZ)^{-1}M-M\}$ is
+\[
+ (I+bSM^{-1})\mathcal R(I+bM^{-1}S).
+\]
+The first-coordinate estimate of \nolinkurl{R245-HERMITIAN-SQUARE.md}
+applies by $.73/[(1-.73b)(.477b)]<9$ and gives
+$\operatorname{Sym}(SM^{-1})\succeq.477bI$.
+This yields the lower trace factor $(1+.465\lambda)^2$ used there
+(see \nolinkurl{R193a.md} and \nolinkurl{R300.md}).
+If $\ell\ge.870$, the four ranges of \nolinkurl{R266.md} with
+the constants of \nolinkurl{R193.md}, \S2, give
+$R/\Lambda>.52956-.01160-.13024>.386$.
+Then (193.5), decreasing in $R/(\lambda T)$ after the indicated
+relaxations, gives $V_A/T<1.059$. This contradicts
+$D_*/T>1/.88$ since the preliminary bound is $\ell<.90$.
+The estimates in this paragraph use only the contact moments.
+
+Finally use \nolinkurl{R195-CODAZZI-WEAK-AXIS-RANK-APERTURE.md}
+and its eight rows on $[.64,.84]$, the trace estimate below $.64$,
+and the affine bounds of \nolinkurl{R184.md} above $.84$.
+The worst of the eight rank bounds is $1.302$.
+Since $27\le d\le47$, $0<D_*$ and $da^2<1.302$ imply
+$.14<a<.22039$, while $\sum\alpha_i^2=1$ gives
+$x\ge1/\sqrt d>.14$.
+\end{proof}
+
+\subsection{The calibration and its two prices}\label{lg-calibration}
+
+We now specify a single even test field on the entire boundary. Its
+radial functions are those of \nolinkurl{T168.md} and
+\nolinkurl{T175.md}, with the following complete choice of coefficients.
+Write $t_H=\min(s,2.65)$, $E_H=t_H-.125t_H^2$ and put
+\begin{align*}
+ f_H&=.390+.67s+.065(s-1.18)_+,\qquad h_H=1.28-.35 E_H,\\
+ P_H&=.67^2s+(.735^2-.67^2)(s-1.18)_++ .35^2 E_H,\\
+ f_L&=.27+.22s+.12(1-s/.70)_++ .35(s-1.015)_++ .08(s-1.18)_+,\\
+ h_L&=\begin{cases}1.28-.155s-.235s^2 & s\le1,\\
+ .89s^{-.70} &s\ge1\end{cases} -10^{-3}U_0 .
+\end{align*}
+Use $P_0=s(.128-.024s+.1039s^2)$ up to one, continued continuously
+by $P_0'+.82P_0/s=(f_L')^2+1.06(h_L')^2+.0065$.
+The functions $U_0,V_0$ are linear between the following knots of
+\nolinkurl{V161.md} and zero thereafter.
+{\scriptsize\[
+\begin{array}{c|rrrrrrrrrrrrr}
+ s &0&.20&.33&.50&.60&.70&.73&.76&.80&.84&.87&.90&.94\\
+ U_0&0&10&10&10&6.45&5.30&5.32&4.87&3.21&1.49&.30&.09&0\\
+ V_0&0&5.31&5.09&6.16&4.07&3.46&4.08&4.04&2.74&1.11&.03&-.02&0
+\end{array}
+\]}
+Similarly $\Omega$ joins $(0,0),(.33,.001),(.70,-.0023),(.76,-.00090),
+(.84,-.00006),(.90,0)$ and vanishes to the right. The spectral
+function $g$ and radial coefficient $\nu$ are
+\[
+ g(t)=\begin{cases}
+ .33(.73)^2[(t-.18)_+/.55]^3 &t\le.73,\\
+ t^2\min(.36,.33+.30(t-.73))&t\ge.73 ,
+ \end{cases}
+\]
+{\small\[
+\begin{array}{c|rrrrrrrrrr}
+ s&0&.60&1&1.06&1.11&1.18&1.23&1.29&1.36&1.44\\
+ \nu&0&.444&.984&1.032&1.054&1.079&1.130&1.175&1.208&1.225
+\end{array}
+\]}
+with linear interpolation and constant continuation for $\nu$.
+
+At the two stationary angles $i=l=1/4$ and $i=u_*=1/\sqrt{15}$
+write $S_i^2+biS_i=1$ and $v_i=bi$. Write $Y_i(s)$ for
+the paired tube integral of the main paper with $i^{-2}$ equal
+curvatures $si$ and the actual chord weights $C\pm\gamma/2$.
+Set $e=.27+.22\sqrt{1-B}$ and $f_i=.27+.22 S_i$. Define
+\begin{align*}
+ d_i^*&=-4Y_i'(S_i)/(2S_i+v_i),\qquad
+ D_i=\{d_i^*-1-D_0\}/S_i^2,\\
+ D_0&=h_L(S_i)^2/S_i^2+S_i P_0(S_i)-1+
+ \frac{2S_i(e^2-f_i^2)-.44Be+.44v_i S_i f_i}{2S_i+v_i}.
+\end{align*}
+Write $D_u=D_{u_*}$. These values make the radial linear term
+vanish at each endpoint before blending.
+
+Set $\chi=\operatorname{proj}_{[.25,u_*]}x$, and
+\begin{gather}
+ \xi=\operatorname{clip}_{[0,1]}
+       \frac{x-.25820}{.12180},\qquad
+ \tau=\xi(1.35-.35\xi),\qquad z_0=.93+.03\tau,\nonumber\\
+ \beta=\operatorname{clip}_{[0,1]}
+       \frac{z-.25}{z_0-.25},\qquad
+ r=\beta^2\{1+(.18+.40\beta+.30\beta^4)(1-\beta)\},
+ \qquad \eta=.20r(1-r)(1-.4r^5).\label{lg-blend}
+\end{gather}
+Thus the support origin is $.25$, whereas the moving angular shoulder
+starts at $.25820>u_*$. The actual chord offset is
+\begin{equation}\label{lg-offset}
+ D_f=D_u+.08(u_*-\min(x,u_*))
+          -.035\min\{.30-u_*,(x-u_*)_+\}.
+\end{equation}
+In particular the offset already has slope $-.035$ on the nonempty
+interval $(u_*,.25820)$, where the threshold $z_0$ is still constant.
+In these coordinates the remaining pressure shoulders are
+\[
+ \phi_b=\min\{s,4(.90-s)_+\},\quad
+ X_b=.22(1-\beta)[(\beta-.84)_+/.16]^4,\quad
+ Y_b=.10\tau(\beta-.94-.05\tau)_+,
+\]
+and the unlifted pressure is
+\[
+ P=r[P_0+\Omega+D_f\min(s,1/s)+10^{-3}V_0]
+       +(1-r)P_H-\eta\min(s,1)+\phi_b[Y_b-(1-\tau^2)X_b].
+\]
+Before the lift take $(f,h)=r(f_L,h_L)+(1-r)(f_H,h_H)$.
+We use precisely the amendments of \nolinkurl{T207.md},
+\S\S1,4,5. In particular the following lift replaces all earlier
+lifts and is applied once.
+
+The support and trace multipliers are
+\begin{align}
+ F&=-(z_0-z)_+
+       \{2.4-(1-\tau)(.65-3(z_0-z)_+)_+\},\nonumber\\
+ U&=.027\min\{(s-1.18)_+,.37\}
+       \operatorname{clip}_{[0,1]}\frac{z-.40}{.20}.\label{lg-FU}
+\end{align}
+
+On $x\le u_*$, $.77\le s\le1.32$, apply V176 once to the
+unlifted $h,P$. For precision, let
+\[
+ c_\ell=(\sigma-.08)(u_*-\chi),\quad
+ U_\ell=[s(1-bs\chi)]^{-1},\quad
+ g_\ell=\min\{1,(s-.77)/.196,(1.32-s)/.32\}_+,
+\]
+where $\sigma=(D_l-D_u)/(u_*-1/4)$ is the V174 actual secant slope.
+With $W_\ell=1.06[rj_L+(1-r)h_H']+.040$ and
+$j_L=-.155-.468s$ below $1$, $j_L=-.623s^{-1.70}$ above $1$, set
+\[
+ T_\ell=\frac{c_\ell r\min(s,1/s)g_\ell}{2(U_\ell h+W_\ell)},\qquad
+ (h,P)\longmapsto(h+T_\ell,P+2W_\ell T_\ell-U_\ell T_\ell^2).
+\]
+Off this strip set $T_\ell=0$. Include an angular primitive $U_*$ of slope
+$.38(\chi-u_*)$.
+The primitive remains present outside the radial support of the lift.
+Use the skew
+\begin{equation}\label{lg-skew}
+ c=[C(s)-(.30+.20\min(s,1)^8)(z_0-z)_+]_+
+   -\min\{.90(z-z_0)_+,.23\min((1-s)_+,.06)\},
+\end{equation}
+where $C=.053$ below $.94$, $C=.053+.10(s-.94)$ on $[.94,1]$,
+and $C=.059(1.14-s)_+/.14$ above $1$.
+On the disjoint right-hand patch replace $h$ by $h-k$, where
+\[
+ k=\bigl[\min\{.16(z_0-z),.18(x-.25820),.017(.38-x),
+ .025(.08-z_0+z),.031(s-1),.014(1.14-s)\}\bigr]_+,
+\]
+and, where $k>0$, add $k(2h-k)/[s(1-bs x)]$ to $P$. Finally add both terms
+\begin{align}
+ \psi&=.0024\min\{(s-.892)_+,.2(.94-s)_+\}
+       \operatorname{clip}_{[0,1]}
+        \frac{\min(x-.30,.38-x)}{.015},\label{lg-tent}\\
+ \Pi&=.000245\min(s,2.65)^2
+       \operatorname{clip}_{[0,1]}\frac{x-.80}{.12}\label{lg-plateau}
+\end{align}
+to $P$. These are different corrections. In particular \eqref{lg-plateau}
+has a constant plateau after $s=2.65$.
+
+\begin{lemma}[Calibration]\label{lg-cal-lemma}
+Under \eqref{lg-sharp-pressure} and $.5\le y\le1$, the actual
+weights and offsets satisfy
+\begin{align*}
+ &.25212748<\gamma<.25212797,\quad .57020639<C<.57020668,\\
+ &.325836<\sigma<.330232,\quad
+ -.055641<D_u+.08u_*<-.048384.
+\end{align*}
+The field is locally Lipschitz for $s>0$ and has $f,h>0$.
+On the lift strip $U_\ell h+W_\ell>.2094$ before the change and
+$0\le T_\ell\le.003278r$. Writing hats for the lifted values, we have
+\[
+ \widehat P+U_\ell\widehat h^2
+ =P+U_\ell h^2+c_\ell r\min(s,1/s)g_\ell .
+\]
+Thus on $[l,u_*]$ with $.966\le s\le1$ the combined expression
+uses the secant through the two actual offsets.
+\end{lemma}
+
+\begin{proof}
+For $n=i^{-2}$ set $R=\sqrt n/S_i$, so $R(R-b)=n$. Denote the
+density and upper tail of a $\chi_{n+1}$ variable $X$ at $R$ by
+$\rho_n,p_n$. In the stationary tube the substitution $r'=R+t$
+gives its density divided by $\rho_n$, hence
+$C+\gamma(p_n-1/2)=\rho_n$. Use differences in the order $15-16$.
+Since $\rho_n'=b p_n'$ in the pressure variable,
+\[
+ \gamma=\Delta\rho/\Delta p,\quad
+ \gamma'=q_c(\gamma-b),\quad
+ C'=[-p_{16}'+q_c(1/2-p_{16})](\gamma-b),
+ \qquad q_c=-\Delta p'/\Delta p.
+\]
+At $b=.252$, \nolinkurl{V174.py} gives $\gamma\in (.2521279503,.2521279504)$ and $C$ in $(.5702066725,.5702066727)$.
+It uses the chi tail series with 80 terms after the initial term,
+bounding subsequent term ratios by $1/4$, and exponential truncations
+of degrees 127 and 128. On \eqref{lg-sharp-pressure}, the derivative
+factors above lie in $(.50,.53)$ and $(.30,.32)$ respectively
+by \nolinkurl{V174.md}, \S1. While $.252126<\gamma<.252130$,
+the decreases from the central values are bounded by the respective
+upper factors times $.001294^2/2$, and increases by the same factors
+times $.000130^2/2$. Integration therefore proves the first line and
+closes the provisional bounds by continuity.
+
+To evaluate the slopes, write $m_n=\E X$ and
+$W_n=\E[(X-m_n)\1_{\{X>R\}}]/\rho_n$, using the chi law here.
+The tilted probability has mean $m_n+\gamma W_n$. Integrating
+its logarithmic derivative $n/r'-r'$ on each side of $R$, including
+the jump $\gamma$, gives $\E_{\rm tilt}(r'-n/r')=\gamma$.
+Differentiation of the tube in $s$ now yields
+\[
+ d_i^*=\frac{4S_i}{2S_i+bi}\E_{\rm tilt}\frac{t^2}{1+t/R}
+ =4R\left(m_n+\gamma W_n-\frac{2nR+\gamma R^2}{n+R^2}\right).
+\]
+At fixed $b$ the offsets are affine in $\gamma$, and
+\[
+ \partial_B D_i=\frac{.44}{1+S_i^2}
+ \left[\frac{e}{\sqrt{1-B}}+
+       \frac{e-.11 B/\sqrt{1-B}}{S_i}\right].
+\]
+This is positive and increases as $S_i$ decreases, so $\sigma$
+decreases with $y$. It suffices to check four endpoint pairs
+$(\gamma,y)$. For each, \nolinkurl{V174.py} bounds the quadratic
+Taylor polynomial in $b$ about $.252$ and the third-order remainder
+over the full interval, taking the slope difference before evaluation.
+The recursion uses $\partial_R W_n=bW_n+m_n-R$ and
+$|W_n-W_n(.252)|<.0001$ from $|\partial_b W_n|<.05$ on this enclosure.
+Its bounds give the second line, hence $0\le c_\ell<.002052$.
+
+On the lift strip $r$ depends only on $z$ and $1-bs\chi>.913$.
+In \nolinkurl{V176.py} split the strip at
+$.80,.84,.87,.90,.94,.966,1,1.06,1.14$.
+Each of the ten intervals and $0\le r\le1$ is divided into eighths.
+The two choices $\chi'=0,1$ give $1,280$ boxes,
+with $.062709\le b\chi\le.065433$. Here and in the slot tests
+$t=\alpha_i<.575$ on the strip, by
+$x\ge t^3+.125(1-t^2)^{3/2}$ and monotonicity beyond $.575$.
+For $1\le d_t\le(1-.575bs)^{-1}$ the final three bounds in
+\nolinkurl{replays/calibration/V176.out} give
+\[
+ .38-d_t(\partial_xT_\ell/s)^2\ge.190105,\quad
+ T_\ell\le.003278r,\quad U_\ell h+W_\ell\ge.209477 .
+\]
+The first bound permits the completion of the angular square in
+\nolinkurl{V176.md}, \S2, wherever used. The other two control the
+height and justify division. The identity follows by multiplication
+by $2(U_\ell h+W_\ell)$, and $D_f+c_\ell$ is the stated secant.
+Both cutoffs vanish at their outer boundaries. On the support of
+$k$, $1-bs x>.890$ and
+$k\le .14(.031)(.014)/(.031+.014)<.001351$.
+There $h-k\ge.89(1.14)^{-.70}-.001351>.81$. Both original heights
+are positive, and all joins agree in value. This proves the claims.
+\end{proof}
+
+\subsection{One mean on the whole boundary}
+
+\begin{lemma}[Mean of the calibrated test]\label{lg-means}
+At the contact of Lemma~\ref{lg-inputs}, the function $f$ of
+\eqref{lg-blend} satisfies
+\begin{equation}\label{lg-mean}
+ m:=\E f\le.515,\qquad
+ .201\le a\le.21820\ \Longrightarrow\ m\le.511 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+We give the covariance argument because replacing the separate means
+and variances by unrelated extrema would lose the required precision.
+For even $v,w$ put $v_c=v-p\E v$ and define
+\[
+ \mathfrak J(v,w)=\mathcal Q(v_c,w_c)+2\E(v_c w_c)
+   =\E[\nabla v\cdot\nabla w+(1-q)vw]-B\E v\E w .
+\]
+Here $\mathcal Q$ is the ordinary stability form. The second equality
+uses $(\mathcal D+1+q)p=2p-B$ and $\E p=1$. Both summands in the
+first expression are nonnegative forms. Write
+\begin{align*}
+ m_s&=\E s,\quad v_s=\Var(s)/\lambda,\quad
+ \omega_p=\Var(p)/\lambda,\quad h_c=\E(s_c^2)/\lambda,\quad
+ U_c=\E[s_c(p-1)]/\lambda,\\
+ k_a&=\E K/\lambda,\quad z_G=\E G/\lambda,\quad
+ r_s=\mathfrak J(s,s)/\lambda,\quad
+ Z_c=\sqrt{(r_s-2h_c)(L-2\omega_p)} .
+\end{align*}
+In particular $\omega_p\le L/2$. The drift of $s$ gives
+$r_s=T-k_a+B(v_s-L)$, and $v_s=h_c+2m_s U_c+m_s^2\omega_p$.
+Put $t=\sqrt{q_0}$ and $H_*=\E[(s-t)^2(s+t)]/\lambda$.
+By Cauchy in $\mathcal Q$,
+\begin{align*}
+ H_*&=t L-\mathfrak J(s,1)/\lambda\le L+Z_c+2U_c,\\
+ \E[s(q-p+B)]/\lambda
+ &=-\mathfrak J(s,1)/\lambda-\Cov(s,p)/\lambda
+ \le Z_c+U_c-m_s\omega_p .
+\end{align*}
+For general even $v$, the same second identity, before division
+by $\lambda$, equals
+$-\mathcal Q(v_c,1-p)+\E[v_c(p-1)]-\lambda\omega_p\E v$.
+Cauchy in the direct sum defining $\mathfrak J$ bounds the first two
+terms by $\sqrt{\Lambda\mathfrak J(v,v)}$.
+
+Write $\mu=\E(qx)/Q$, $P_b=.254$, $D_G=.62 k_a-z_G\ge0$.
+The angular estimate (173.1) of
+\nolinkurl{G173-DIRECTIONAL-CODAZZI-CONTRACTION.md} with weight $7$
+gives $\E(q|\nabla x|^2)/\lambda\le .14k_a+7D_G$.
+For any scalar $v$, integration of the drift of $s$ gives
+\[
+ \mathcal Q(sv,sv)=\E[q|\nabla v|^2+(bs^3x-2q-K)v^2].
+\]
+Use stability first with $v=x-\E(sx)/m_s$, then minimize
+$\E(qv^2)$ over constant shifts of $x$.
+Since $s^3\le1.25q+(s-t)^2(s+t)$ and $|v|\le1$, this gives
+$(2-1.25P_b)\E[q(x-\mu)^2]/\lambda\le .14k_a+7D_G+P_b H_*$.
+Applying the same identity to $v=x-\mu$ and dropping the nonpositive
+term $-B(\E sv)^2$ gives
+\[
+ j_c:=\mathfrak J(sv,sv)/\lambda
+ \le\frac{2}{2-1.25P_b}(.14k_a+7D_G+P_b H_*).
+\]
+Expand $bT=\E[\Gamma:(A-a\Pi_\Sigma)]+\E[(\theta-a)(q-p+B)]$,
+splitting $\theta=s(x-\mu)+\mu s$ in the second term. The preceding
+bounds imply
+\[
+ T\le\sqrt{V_A z_G}+BL+b\sqrt{Lj_c}
+       +b\mu(Z_c+U_c)-b\omega_p\E\theta .
+\]
+Set $\omega=P_b/4.48$, $q_c=2(1.12)P_b^2/(2-1.25P_b)$,
+$\gamma_c=2\omega+b\mu$, $\delta_c=1-B/2$ and
+$\mathcal C=.16V_A+[q_c+\omega+(\omega+b\mu)^2/4]L$.
+Bound the two radicals by
+\[
+ .16V_A+z_G/.64+q_c L+(.14k_a+7D_G+P_bH_*)/4.48 .
+\]
+The $D_G$ terms cancel and the coefficient of $k_a$ is one.
+Since $Hx\ge s$, Cauchy gives $Bm_s^2\le b\E\theta$.
+Using $(\omega+b\mu)Z_c\le r_s-2h_c+
+(\omega+b\mu)^2(L-2\omega_p)/4$ now gives
+\[
+ 2\delta_c h_c\le \mathcal C+(2Bm_s+\gamma_c)U_c,\qquad
+ h_c\le\frac{2m_s\mathcal C+(2Bm_s+\gamma_c)(v_s-m_s^2\omega_p)}
+                  {4m_s+\gamma_c}.
+\]
+The last step eliminates $U_c$ by the variance identity.
+
+Lemma~\ref{lg-inputs} gives $L<.32,\ V_A<.39$ and
+$\mu\le b\sqrt{1.98/Q}<.40$. Thus $\mathcal C<.11004$,
+$(2Bm_s+\gamma_c)/\delta_c<.356$. Solving the first inequality
+with $|U_c|\le\sqrt{h_c L/2}$ gives $h_c<.077$.
+Hence $v_s\le(\sqrt{.077}+\sqrt{L/2})^2$ and $m_s>.93$.
+Also $qx\ge s^3/H$, so H\"older gives $\mu\ge a m_s^3/Q$
+using $\E H\le1/a$.
+
+For the final scalar calculation let $M_0=1.03$, $w_0=sz-.975$,
+$d'=s-M_0(1+w_0)$. Each of the three rows of
+\nolinkurl{B155-QUARTER-SUPPORT-MEAN.md} gives a quadratic majorant
+\[
+ f\le C_0+A_0(q-1)+J_0 w_0+F_0 w_0^2+I_0d'+D_0(d')^2 .
+\]
+Indeed $f_H\ge f_L$ by their slopes and $r'(\beta)\ge1.12\beta$.
+Replacing the shoulder by $.96$ increases the blend.
+In $.25\le z\le.96$ each arm is the maximum of its affine extensions.
+For each of the eight pairs the difference has positive leading
+coefficient $A_0+F_0z^2+D_0(1-M_0z)^2$ in $s$.
+\nolinkurl{B155-majorant.py} verifies the negative discriminant by
+subdivision in $z$. Below $.25$ the majorant has nonpositive
+$z$-derivative at $.25$ and is convex. Above $.96$ the check instead
+minimizes the quadratic in $z$ for each low affine piece, cancelling
+$s^2$ for $s>0$. Thus all three rows are valid for all supports.
+
+Put $c_0=1.025-B$. Direct expansion gives
+\[
+ \Var(d')/\lambda
+ =M_0 h_c/m_s+(1-M_0/m_s)v_s+M_0(M_0-m_s)\omega_p .
+\]
+Insert the bound on $h_c$ and use $\E w_0^2\le(.025-B)^2+\lambda L/2$.
+At fixed $m_s$ the resulting bound is affine in $\omega_p$.
+For fixed $\omega_p$ its only nonconstant dependence on $\mu$ is
+through the upper bound on $h_c$, a positive multiple of which occurs.
+Division gives $a_0+(m_s L/2)\gamma_c+a_{-1}/(4m_s+\gamma_c)$,
+which is convex if $a_{-1}\ge0$ and increasing otherwise.
+We may therefore take the endpoints in both variables
+\emph{before} optimizing over $m_s$.
+
+Using $\lambda v_s=Q-m_s^2$ gives
+$m\le C_*+\alpha_*m_s-K_* /(4m_s+\gamma_c)$, where
+\begin{align*}
+ C_*={}&C_0+A_0(Q-1)+J_0(.025-B)+F_0[(.025-B)^2+\lambda L/2]-I_0M_0c_0\\
+       &+D_0[Q+M_0^2(c_0^2+\lambda\omega_p)
+                   -M_0\delta_c(1+\lambda\omega_p)\gamma_c/4],\\
+ \alpha_*={}&I_0+D_0M_0[\delta_c(1+\lambda\omega_p)-2(c_0+\lambda\omega_p)],\\
+ K_*={}&D_0 M_0[4\delta_c Q-2\lambda\mathcal C
+                -\delta_c(1+\lambda\omega_p)\gamma_c^2/4].
+\end{align*}
+In all rows $\alpha_*<0$ since the bracket is at most $-1.05+1.5B$.
+A sufficient polynomial test for $m<c_*$ is
+\[
+ -\alpha_*K_*-(C_*-\alpha_*\gamma_c/4-c_*)^2>0.
+\]
+Indeed this proves $K_*>0$, and arithmetic--geometric means give
+$m\le C_*-\alpha_*\gamma_c/4-\sqrt{-\alpha_*K_*}$.
+
+In \nolinkurl{B189-mean.py} take $V_A=.39$, $0\le L\le.32$,
+$\omega_p=0,L/2$, and the three rows respectively on $y$-intervals
+cut at $.50,.84,.90,1$. Use $\mu\in[.09,.40]$ with lower endpoint
+$.17$ in the last interval. The twelve tensor Bernstein tests for
+$c_*=.515$ have least coefficient $>.0124458$.
+For $.79\le y\le.87$, use row two and the piecewise bound
+$M_{\rm up}$ for $da^2$ in Lemma~\ref{lg-inputs}. Then
+\[
+ V_A\le M_{\rm up}-1+B-\lambda L,\qquad
+ L\le.7656(M_{\rm up}-1+B)<.271 .
+\]
+This improves $m_s$ to $>.948$ by the same variance bound.
+Use $\mu\in[.948^3by(1+B),.372]$ and divide the middle interval again
+at $.83$. For $c_*=.511$ all sixteen tests of
+\nolinkurl{B204-high2.py} have least coefficient $>.0078580$
+(see the $.511$ rows in \nolinkurl{replays/tie16/B204-high2.replay.out}).
+The lower endpoint follows from $Q\le1-B$, and the upper one
+from $Q>.926$ and the bound on $\E\theta^2$.
+Both calculations use the whole pressure interval of
+\eqref{lg-aperture} and parametrize $L$ from zero to the stated
+upper bound. Since $.201/.25342>.79$ and $.21820/.25083<.87$,
+this proves \eqref{lg-mean}.
+\end{proof}
+
+\subsection{Two estimates for the same global deficit}
+The reset uses the actual angle $x$. Only the longitudinal term below
+uses the anchor $\chi$. The two scalar prices are
+\begin{align}
+ W_0&=\frac{G}{2q+7H_s+31.46G/(da^2-z^2)},\label{lg-W0}\\
+ W_1&=\sup_{0\le v\le.040}(2v\sqrt G-wv^2)-.120G
+       +\frac{q(x-\chi)^2}
+       {28+8.8(s-4)_+-(1/15)/[.00288(1+s)]},\label{lg-W1}\\
+ w&=1.61+2.38(q-1)+3.8H_s.\nonumber
+\end{align}
+Use $W_0=0$ when $G=0$ or $da^2=z^2$. 
+
+\begin{lemma}[A global choice of comparison]\label{lg-choice}
+At the contact of Lemma~\ref{lg-inputs}, at least one of the following
+inequalities holds on the entire boundary.
+\begin{equation}\label{lg-selector}
+ \E W_0\ge.2401\Lambda
+ \quad\hbox{or}\quad
+ \E(W_1+.006K+.003\mathcal D_x)\ge.2401\Lambda.
+\end{equation}
+\end{lemma}
+\begin{proof}
+We give the reduction to the six-variable calculation, including the
+point at which a choice is made. Set
+\[
+ V_T=V_A/T,\qquad \gamma_G=\E G/(\lambda T),\qquad
+ r_0=\sqrt{1-k_a/T},\qquad h_0=\ell+r_0\sqrt{\ell/.935},
+ \qquad j=\mathfrak J(\theta,\theta)/(\lambda T).
+\]
+Here $k_a,r_s,H_*$ and $\mathfrak J$ have the meanings fixed in
+the proof of Lemma~\ref{lg-means}. The number $r_0$ is independent
+of the spatial blend.
+By \nolinkurl{R192.md}, (192.2), $k_a\le T-.935r_s$,
+$H_*\le Th_0$, and
+\begin{align*}
+ j&\le J_\rho(\gamma_G):=
+ \frac{2(1+\rho)}{1.6825}
+ [1.915(1-r_0^2)-3.2\gamma_G+.222h_0]
+ +(1+1/\rho)\frac{.38^2}{.935}r_0^2,\quad \rho>0,\\
+ 1-B\ell&\le\sqrt{V_T\gamma_G}+b\sqrt{\ell j}.
+\end{align*}
+The first line uses Young's inequality on the two terms bounding
+$\sqrt j$. The last line follows from the expansion of $bT$ in the
+previous proof, now using $\theta$ as one function.
+Here $0\le\gamma_G\le.62$ by \eqref{lg-gauss}, which is geometric
+and proved below independently of the selector.
+
+\smallskip\noindent
+\emph{What failure of the first inequality implies.}
+Write $Y=z\alpha-a\Pi_\Sigma$. Then
+$|Y|^2=da^2-z^2$, $\Gamma:Y=\Gamma:(A-a\Pi_\Sigma)$, and
+$\E|Y|^2\le V_A$ by orthogonal projection.
+Moreover $\E(q|Y|^2)\le QV_A$ since
+$\E[(sz)^2]\ge q_0^2$. For $t=\sqrt{1-B}$,
+\[
+ H_s\le(1.20/.967)(s-t)^2(s+t)+12(1-t)^2 .
+\]
+This follows by a quadratic expansion or Young's inequality with
+$1+s\le(s+t)/t$ when $s\le1$ and by $s-t\ge s-1$ otherwise.
+Thus the expectation of the denominator in \eqref{lg-W0} times
+$|Y|^2/T$ is bounded by
+$C_1=1.963 V_T+.740h_0+2.033\gamma_G$.
+Indeed $2q_0+84(1-t)^2<1.963$ at both endpoints of
+$.03125\le B\le.0646$ and is convex, while
+$8.4(.0646)(1.318)/.967<.740$.
+Where $Y=0$ the pairing vanishes. If the first inequality fails,
+weighted and unweighted Cauchy therefore bound
+$(\E[\Gamma:Y]/(bT))^2$ by both $.2401\ell C_1$ and $V_T\gamma_G$.
+For all $\beta_1>0$, $0\le\zeta\le1$, this implies
+\[
+ (1-B\ell)^2\le (1+\beta_1)
+ \left[\zeta\, .2401\ell C_1+(1-\zeta)V_T\gamma_G
+                      +\lambda\ell j/\beta_1\right].             \tag{A}
+\]
+Here the other term, after subtracting $BL$, is bounded from above
+by $b\sqrt{\ell j}$, as in the preceding proof.
+
+To bound $V_T$, use the eigenvalues $bv_i$ of $M^{-1/2}ZM^{-1/2}$
+with masses $bM_{ii}$ in this basis. Write $\mathcal I$ for summation with
+these masses and $h_i=(1-\lambda v_i)^{-1}$. Put
+\[
+ \phi=\mathcal I((v-y)^2 h)/T,\qquad
+ \eta_0=q_0^2(1+.465\lambda)^2 .
+\]
+The inverse tangent in Lemma~\ref{lg-inputs} gives
+$\ell+\eta_0R/(\lambda T)\le\phi\le1/(1-.73b)<1.228$.
+Indeed $\mathcal I(v-y)=-\Lambda$ and $\mathcal I((v-y)^2)\le T$ by the Gram
+inequality $\E A^3\succeq ZM^{-1}Z$.
+With $C_N=MP_N^{-1}$, expand that same Gram inequality using
+$Z=MP_N^{-1}M+\mathcal U$. It gives
+\begin{align*}
+ bT&\ge\tr[(C_N-aI)M(C_N-aI)^\top]+2\tr[(C_N-aI)\mathcal U]\\
+    &\ge .477bV_A-(2a-.477b)\tr\mathcal U .
+\end{align*}
+For the second line use $M\succeq.477 bP_N$ and
+$\operatorname{Sym} C_N\succeq.477bI$.
+For the latter, put $g=.477b$, $B'=M-gI$, $D'=P_N^{-1}-I$.
+Then $0\preceq B'\preceq4gI$, $0\preceq D'\preceq I$, and the
+cross term $v^\top B'D'v$ is bounded below by
+$-2\sqrt{g\,v^\top B'v}\,|D'v|$. Complete the square.
+Consequently
+\[
+ V_T\le 1/.477+.740(1.228-\ell)
+\]
+by $\tr\mathcal U\le(2+d/16)R$, $\eta_0>.929$ and
+$(2y/.477-1)(2+1.318/y^2)<10.60$.
+
+For $\ell\le.390$ use $(\rho,\beta_1,\zeta)=(.116,.287,.929)$ in
+(A), with $j\le J_\rho$. Its right side after the last substitution
+for $V_T$ increases up to $\ell=.390$. Indeed $J_\rho$ is nonnegative
+and increasing from the actual $\ell$, and the gain from
+$.929(.2401)(1.963)\ell V_T$ exceeds the possible derivative loss
+$.071(.740)(.62)$ inside the brackets.
+At $.390$, use $V_T\le2.717$ and $h_0\le.390+.646r_0$.
+The left side minus the right side is at least
+$.0208-.0751r_0+.1191r_0^2+.0037\gamma_G>0$ by substitution
+and the quadratic minimum. This proves the first inequality in this case.
+
+\smallskip\noindent
+\emph{A sufficient test for the second inequality.}
+For $\ell>.390$ use
+\nolinkurl{R194-K16-COUPLED-SELECTOR-REDUCTION.md}, (194.1)--(194.3),
+with
+\[
+ D=M-bZ,\quad L_1=(Z-aM)D^{-1},\quad
+ U_1=L_1-eaI,\quad Y_1=L_1:A,\quad
+ g_0=\E Y_1=\lambda T(\phi-\ell)/q_0 .
+\]
+Here $e\ge0$ is constant. Also fix $0\le\epsilon\le1$.
+Write $s_1=|L_1|^2/T$, $s_U\ge|U_1|^2/T$,
+$z_U=\tr(U_1 ZU_1^\top)/T$ and $R_1\ge\Var(Y_1)/T$.
+For $\tau_0=\E(s\chi S_x)/m_s$, expand the pairing
+\[
+ \mathcal A=\E[\Gamma:U_1]+\epsilon\E[(\theta-\tau_0)Y_1].
+\]
+The identity $\tr(L_1 Z)/T=b(\phi-B\ell)/q_0$ follows from the same
+eigenvalue sum. Thus $\mathcal A/(bT)$ is at least
+\[
+ O-\frac{(1-\epsilon)\Cov(\theta,Y_1)+e\E[\theta(q-p+B)]}{bT},
+\quad O=\phi+e(1-B\ell)
+ -[(1-\epsilon)b\sqrt{1.98}+\epsilon(.259)-a]\,b(\phi-\ell)/q_0 ,
+\]
+using $\tau_0\le u_*$ and $\E\theta\le b\sqrt{1.98}$.
+Put $D_1=(1-\epsilon)\sqrt{R_1}$, $z_*=\sqrt{\lambda\ell/2}$ and
+\begin{align*}
+ H_1&=e^2\lambda\ell+D_1^2/2+
+   \max_{0\le z'\le z_*}(eD_1z'-1.5e^2(z')^2),\\
+ H_2&=\sqrt{1.98}\max_{0\le z'\le z_*}(D_1z'-e(z')^2).
+\end{align*}
+The fraction is at most $\sqrt{jH_1}+H_2$.
+Indeed take $v=(1-\epsilon)(Y_1-g_0)$ and
+$z'=\sqrt{\Var(p)/T}$. Its numerator equals
+\[
+ -e\mathcal Q(\theta_c,1-p)
+ +\E[\theta_c(v+e(p-1))]
+ +\E\theta\, [\Cov(v,p)-e\Var(p)] .
+\]
+Cauchy in the direct sum defining $\mathfrak J$, with
+$\Cov(v,p)/T\le D_1z'$, gives precisely the two maxima.
+
+To estimate $\mathcal A$ from above, first note that
+\[
+ \E[q(\chi S_x-\tau_0)^2]\le
+ 2.65\E[.006K+.00012\mathcal D_x].
+\]
+In fact $\operatorname{osc}(\chi S_x)<.032$ by checking the endpoints
+and the two knots. Its derivative has absolute value at most one on
+$[l,u_*]$ and $.0328$ outside. The normalized Simons identity below,
+with primitive slope $\chi-u_*$, gives
+$\E(q|\nabla\chi|^2)\le3(.0082)(1.017)\E K$
+since $2x^{1/3}-x<1.017$ for $x\le u_*$.
+Elsewhere use $q|\nabla x|^2\le9VK\le(4/3)K$.
+Hence $\E(q|\nabla(\chi S_x)|^2)\le .0266\E K$.
+Apply the ground-state identity from Lemma~\ref{lg-means} to
+$v=\chi S_x-\tau_0$ with $s^3\le1.25q+\mathcal D_x$ to obtain the claim.
+
+Let $\bar H\ge\E H_s$, $W=1.61+2.38(Q-1)+3.8\bar H$ and
+$I_w=1/1.61+.77(1-Q)/1.61^2+.17\bar H$.
+Row 1 of \nolinkurl{T169.md} gives $w\ge1.50q$ and $\E(q/w)\le I_w$
+by the two polynomial inequalities in $s$ alone. Define
+\[
+ \mathfrak C=W s_U-1.50 z_U-\frac{(g_0-e q_0)^2}{T I_w}
+  +\epsilon^2[31.04(R_1+g_0^2/T)+12.4\bar Hs_1].
+\]
+For any $t_0\ge0$ with $bt_0\sqrt{Ts_U}\le.040$, one has
+\[
+ \E[W_1+.006K+.003\mathcal D_x]/(\lambda T)
+ \ge 2t_0(O-H_2-\sqrt{jH_1})-t_0^2\mathfrak C-.120\gamma_G .     \tag{B}
+\]
+To see this, project $U_1$ orthogonally onto symmetric tangential
+matrices perpendicular to $\alpha$ and use $bt_0$ times the norm
+of this projection in \eqref{lg-W1}. The squared norm is at most
+$|U_1|^2-|U_1\nu_\Sigma|^2-(U_1:\alpha)^2$.
+The last two terms, weighted by $w$, save at least
+$1.50 Tz_U$ and $(g_0-e q_0)^2/I_w$ by $Z=\E q\nu_\Sigma\nu_\Sigma^\top$
+and weighted Cauchy.
+For the other pairing use
+\[
+ \theta-\tau_0=s(x-\chi)+\chi(s-S_x)+(\chi S_x-\tau_0).
+\]
+Complete the first two squares against the longitudinal term of
+\eqref{lg-W1} and $.00288\mathcal D_x$. Since $\chi^2\le1/15$,
+their combined coefficient on $(bt_0\epsilon\,L_1:\alpha)^2$ is at most
+$[28+8.8(s-4)_+]q$. The last square uses the preceding bound
+for $\chi S_x-\tau_0$ and adds $2.65$ to this coefficient.
+The sum is bounded by $31.04q+12.4 H_s$ since
+$1\le1.14q+4.65H_s$ and $q(s-4)_+\le H_s$.
+Taking expectations gives (B).
+
+\smallskip\noindent
+\emph{Finite decision.}
+The six coordinates in \nolinkurl{R194a.cpp} are
+\[
+ X=T\phi,\quad p_1=\ell/\phi,\quad\phi,\quad y,\quad
+ \xi_1=(n_1-.477s_1)/\phi,\quad r_0,\qquad
+ n_1=\mathcal I((v-y)^2h^2)/T .
+\]
+Here $\phi$ and $p_1$ are the program's $f,p$. They are global
+moments, distinct from the functions used for centering.
+By (194.1)--(194.2) and the reflection estimate of
+\nolinkurl{R194-K16-COUPLED-SELECTOR-REDUCTION.md}, \S1,
+\[
+ R/(\lambda T)>\min(.386\ell,.3993\ell-.0101)>.373\ell,\qquad
+ \phi>(1+.373\cdot.929)\ell>.525 .
+\]
+Here $\eta_0>.929$ uses $y\le.98614$.
+Together with $\phi<1.228$, $T<.88(.318+.0643)$ and
+$b n_1/.445\le s_1\le n_1/.477$, this gives the initial box
+\[
+ [.003,.414]\times[.317,.745]\times[.5,1.229]\times
+ [.5,.98614]\times[0,.92]\times[0,1].
+\]
+The second coordinate is split at $.38,.50,.62,.70,.73$.
+
+For specificity we describe how the endpoint bounds enter the
+two sign tests. The full formulas are in
+\nolinkurl{R194a-K16-GLOBAL-INTEGRATED-SELECTOR.md}, \S\S1--2.
+The two identities for the moment width are
+$\tr(L_1 M L_1^\top)/(bT)=n_1$ and
+$\tr(L_1 Z L_1^\top)/T=n_1-\phi$. They follow by similarity with
+$(M^{-1/2}ZM^{-1/2}-aI)(I-bM^{-1/2}ZM^{-1/2})^{-1}$.
+Thus Cauchy and the chord of the square on
+$[.477b,.445]$ bound $|L_1M|^2/T$ from below and above.
+Substitution into
+\[
+ n_1-\phi=|L_1MP_N^{-1/2}|^2/T+
+               \tr(L_1\mathcal U L_1^\top)/T
+\]
+gives (194.2). Together with the two reciprocal chords of (194.1)
+these bound $V_T/\phi$, $n_1/\phi$ and $s_1/\phi$.
+For $\|S\|_{\op}$ use the minimum of $.356$ and the five bounds at
+$.08,.105,.125,.15,.18$ in (276.4) of
+\nolinkurl{R276-HEAVY-NORMAL-COMPLEMENT-ENVELOPE.md}.
+
+Use $J_{.13}\le J_0-J_z\gamma_G$, maximizing the concave quadratic
+in $r_0$ above its lower endpoint, with $J_z=3.2(2.26)/1.6825$.
+The last inequality for $1-B\ell$ bounds $\gamma_G$ below by
+the smaller feasible root, or zero. Explicitly, for lower $o$ on
+$(1-B\ell)^2$, upper $V_+$ on $V_T$ and upper $u$ on $\lambda\ell$,
+put $D_1'=V_++uJ_z$, $\delta'=D_1'J_0-J_z o$.
+A feasible point has $\delta'\ge0$ by Cauchy and
+\[
+ \gamma_G\ge\gamma_l=
+ \left[(\sqrt{oV_+}-\sqrt{u\delta'})_+/D_1'\right]^2 .
+\]
+This follows by solving $\sqrt o\le\sqrt{V_+\gamma_G}
++\sqrt{u(J_0-J_z\gamma_G)}$.
+Test (A) with $\beta_1$ in $\{.20,.25,.28,.31,.35,.40\}$
+and $\zeta$ chosen to cancel the linear coefficient, clipped to $[0,1]$.
+The remaining upper bound is affine in $\gamma_G$, so strict failure
+at $\gamma_l$ and $.62$ proves the first alternative.
+
+For the second test bound $s_U,z_U$ by (194.3).
+Use \nolinkurl{R277-PROJECTED-NORMAL-VARIANCE.md}, (277.1), on
+$L_1^\top$ to bound $R_1$. This transpose ensures the fitted
+matrix in the preceding Cauchy estimate is $L_1MP_N^{-1}$.
+In detail, after scaling by $\sqrt{s_1/\phi}$ the projection bound
+for $\sqrt{\Var(Y_1)/(T\phi)}$ has the form
+$\sqrt h+\sqrt{u_0(\sigma_1-J_h h)}$.
+Here $u_0$ bounds $\tr\mathcal U$, $\sigma_1$ bounds $s_1/\phi$,
+and $J_h$ is a lower bound for $J_0$ of (277.1).
+The first squared term $h$ is bounded by
+\[
+ \frac{\|S\|_{\op}}{1-\|S\|_{\op}}
+ \min\{(n_1-\phi)/\phi,\ |L_1M|^2/[T\phi(1-\|S\|_{\op})]\}
+\]
+by the fitted part of (194.2). Use the lesser of this upper bound
+and $\sigma_1/[J_h(1+J_hu_0)]$, the unconstrained maximizer.
+This gives a valid $R_1/\phi$ after squaring.
+For $\bar H$ use
+$\E H_s=\lambda L-\mathfrak J(s,1)+B(1-m_s)$,
+$|\mathfrak J(s,1)|\le\lambda\sqrt{Lr_s}$ and
+$1-m_s=(1-Q+\lambda v_s)/(1+m_s)$ with $m_s>.92$.
+The variance bound $2v_s\le(\sqrt L+\sqrt{r_s})^2$ follows by
+the triangle inequality in $\mathfrak J$ applied to $s-m_s$.
+
+The program tries the lists of $e,\epsilon,t_0$ in \S2 of
+\nolinkurl{R194a-K16-GLOBAL-INTEGRATED-SELECTOR.md}, each satisfying
+the amplitude bound. Divide (B) and the target by $\phi$. Maximize
+the two quadratics in $H_1,H_2$ at their capped vertices.
+With $k_1$ the lower endpoint of $\phi$ and $H_{1s}$ an upper bound
+for $H_1/\phi$, the remaining loss is bounded by the maximum of
+\[
+ 2t_0\sqrt{H_{1s}/k_1}\,v+
+ .120(J_0-v^2)/(J_z k_1),\qquad
+ 0\le v\le\sqrt{J_0-J_z\gamma_l}.
+\]
+Indeed take $v=\sqrt{J_0-J_z\gamma_G}$. Completing this square
+explains the positive endpoint correction in the program.
+
+All endpoint substitutions and discard tests are detailed in
+\nolinkurl{reports/selector-check.md}. With outward rounding at
+$10^{-10}$ and integer-corrected square roots, the six rows of
+\nolinkurl{replays/tie16/R194a.replay.out} have, in increasing $p_1$
+order, the following counts.
+\[
+\begin{array}{l|rrrrrr}
+ \text{infeasible}&5&22&167&1665&2046&2424\\
+ \text{failure of (A)}&5&34&199&526&464&560\\
+ \text{(B) sufficient}&29&261&2080&9780&10698&13167
+\end{array}
+\]
+These exhaust $44,132$ terminal boxes. In every box using (B) its
+normalized lower bound exceeds $.2401p_1$ by more than $10^{-6}$
+(the least recorded lower margin is $11155\cdot10^{-10}$).
+Thus at least one alternative holds on the whole boundary.
+\end{proof}
+
+\subsection{Regression and centering}\label{lg-regression}
+
+\begin{lemma}[One regression with variable clipping]\label{lg-clip}
+Under Lemma~\ref{lg-inputs} and for the amended height of
+Lemma~\ref{lg-cal-lemma}, let
+\[
+ D=M-bZ,\qquad H_h=\E(qh\nu_\Sigma\nu_\Sigma^\top),\qquad R_h=H_hD^{-1}.
+\]
+Then $D\succ0$, $b^2\|R_h\|_{\op}^2<.072$ and
+\begin{equation}\label{lg-block-input}
+ \E[(1-q)h^2]\le\E|\nabla h|^2+b\tr[H_hD^{-1}H_h] .
+\end{equation}
+For every measurable $0<L_c\le2.10$ put
+$d_i=1-b\min(L_c,\kappa_i)$ and $S_c=\sum_i\kappa_i(\kappa_i-L_c)_+$.
+One has
+\begin{equation}\label{lg-reg-square}
+ b\tr[R_h D R_h^\top]\le
+ b\E\sum_i\frac{h^2\kappa_i^3+\kappa_i|\partial_i h|^2}{d_i}
+       +.072\E S_c .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Positivity follows from $Z\preceq .73 M$. We recall the
+pressure-independent block argument in the last section of
+\nolinkurl{T124-125-INVERSE-NORMAL-REGRESSION.md}.
+For odd $\varphi$ center it by subtracting
+$x_{\rm pos}^\top F_N^{-1}\E(\varphi\nu_\Sigma)$.
+Multiplication by each normal component gives even centered tests.
+Sum their ordinary stability inequalities and expand, using
+$(\mathcal D+1)x_{\rm pos}=b\nu_\Sigma$. This gives
+\[
+ \E(|\nabla\varphi|^2-\varphi^2)
+       +b\,\E(\varphi\nu_\Sigma)^\top F_N^{-1}\E(\varphi\nu_\Sigma)\ge0.
+\]
+Put $V=\binom{\nu_\Sigma}{h\nu_\Sigma}$ in block notation,
+$\mathcal F=\E VV^\top$, $\mathcal D_0=\E\nabla V(\nabla V)^\top$
+and $W=\sqrt b M^{-1/2}(I\ \ 0)$.
+Using all linear combinations of $V$ gives
+$\mathcal F-\mathcal F W^\top(I+W\mathcal F W^\top)^{-1}
+ W\mathcal F\preceq\mathcal D_0$.
+The inverse map $Y\mapsto Y+YW^\top(I-WYW^\top)^{-1}WY$
+preserves order here, as it is $(Y^{-1}-W^\top W)^{-1}$ on
+positive definite arguments and extends by continuity since
+$W\mathcal D_0W^\top\prec I$.
+The off-diagonal block of $\mathcal D_0$ is $H_h$, by
+$\mathcal D\nu_\Sigma=-q\nu_\Sigma$ and integration by parts.
+Its lower block has trace $\E(qh^2+|\nabla h|^2)$.
+Taking the lower trace after inversion proves \eqref{lg-block-input}.
+
+For the norm bound first verify
+\[
+ q(h-.90)\le.085,\qquad q(h-.60)\ge-.110 H_s .
+\]
+Since $T_\ell\le.003278r$, only the low arm needs enlargement
+for the first inequality. On $[0,1]$ its upper polynomial is
+$s^2(.383278-.155s-.235s^2)$, with maximum at
+$.688<s<.689$ and value $<.07859$. Above one the raised arm
+is below $.90$. The high arm has maximum of $q(h_H-.90)$
+below $.08492$, by differentiation up to $2.65$ and constancy
+of $h_H$ afterwards. The decrement can only help.
+For the second inequality the high arm exceeds $.659$ and the low
+arm is at least $.88$ up to one. Above one use
+$.89s^{-.70}\ge.432(1.7-.25s)$ by the tangent at $2.8$.
+The residual $.002s^3+.0244s^2-.11s+.11$ is positive for
+$s\ge1$ by expansion at $1.84$ and
+$(s-1.84)^3\ge-.84(s-1.84)^2$. On the support of the decrement
+use the direct lower bound $.81$ from Lemma~\ref{lg-cal-lemma}.
+
+Here $\E H_s/\lambda<.660$ follows already from
+$L+\sqrt{Lr_s}+y(1-m_s)$ as an upper bound.
+Indeed $T<.323$, $L<.281$, $r_s\le T/.935$ and
+$m_s>.946$ by $Q>.926$ and the variance bound in
+Lemma~\ref{lg-means}. Also $Z\succeq S-bSF_N^{-1}S\succeq(1-.73b)S$.
+Thus $H_h\preceq .90 Z+.085 S\preceq1.005 Z$.
+Put $J_D=D^{-1}$, $C_D=D^{-1/2}ZD^{-1/2}$,
+$K_D=D^{-1/2}H_hD^{-1/2}$. On $0<t<.897$ define
+\begin{align*}
+ L_D(t)&=.4(1+.25t)^2/t+.6(2.25)(1+.25t),&
+ U_D(t)&=(1+bt)/(.477b),\\
+ l_D(t)&=.59t-.04,& u_D(t)&=1.005t .
+\end{align*}
+The spectrum of $C_D$ lies in this interval by $Z\preceq.73M$.
+Then $L_D(C_D)\preceq J_D\preceq U_D(C_D)$ by $Z\succeq M^2$
+and the bounds on $M$, since $D^{-1/2}MD^{-1/2}=I+bC_D$.
+Further $l_D(C_D)\preceq K_D\preceq u_D(C_D)$,
+using $K_D\succeq .60C_D-.110(.660)\lambda J_D$.
+
+In a basis diagonalizing $C_D$ let $z=K_Dv$. With
+$l=l_D(t)$, $u=u_D(t)$, one has
+$\sum_t(uv_t-z_t)(z_t-lv_t)/(u-l)\ge0$.
+Indeed the congruence of $K_D-l_D(C_D)$ by
+$(u_D(C_D)-l_D(C_D))^{-1/2}$ is a positive contraction and hence
+dominates its square.
+For $w=.072$, $\rho=.69$ use the identity
+\[
+ (w-b^2\rho^2)(w|v|_{J_D}^2-b^2|z|_{J_D}^2)
+ =|wv-b^2\rho z|_{J_D}^2-wb^2|z-\rho v|_{J_D}^2.
+\]
+Bound the two metrics on the right by $L_D,U_D$, respectively,
+and subtract $.028$ times the nonnegative sum. In each coordinate
+the remaining quadratic, multiplied by $t(u-l)$, is
+\[
+ t(u-l)\{L_D(t)(wv_t-b^2\rho z_t)^2
+        -wb^2U_D(t)(z_t-\rho v_t)^2\}
+ -.028t(uv_t-z_t)(z_t-lv_t).
+\]
+Write this as $A z_t^2+2B_1 v_tz_t+C v_t^2$.
+At $t=0$ only one square survives, so $t$ divides the determinant.
+For $.25\le b\le.254$, the degree-$(6,8)$ Bernstein coefficients
+of $A,C,(AC-B_1^2)/t$ have respective lower bounds
+\[
+\begin{array}{c|rrr}
+{[0,.4]}&.00002975&.00005620&.000000129\\
+{[.4,.897]}&.00815990&.00037676&.000000803 .
+\end{array}
+\]
+These are the last two rows of \nolinkurl{replays/cap/large/S98zzu.out}
+from \nolinkurl{S98zzu-replay.js}. Thus $b^2 K_DJ_D K_D\prec wJ_D$.
+Congruence by $D^{1/2}$ proves the claimed operator bound without
+any commutation assumption.
+
+Finally $H_h=\E[hA^2+\nu_\Sigma\otimes A\nabla h]$.
+In $2b\langle R_h,H_h\rangle-b\tr(R_h D R_h^\top)$ replace $D$ by
+$\E[A(I-b\min(A,L_c))]$, returning the difference
+$b^2\E\sum_i\kappa_i(\kappa_i-L_c)_+|R_he_i|^2\le.072\E S_c$.
+Complete the square in $R_h e_i$ against
+$\kappa_i(h\kappa_i e_i+\partial_i h\,\nu_\Sigma)$.
+Orthogonality of its two summands gives \eqref{lg-reg-square}.
+\end{proof}
+
+The resulting derivative coefficient satisfies
+\begin{equation}\label{lg-metric}
+ 1+\frac{b\kappa_i}{d_i}
+ \le1+\frac{b\kappa_i}{1-b\min(2.10,\kappa_i)}.
+\end{equation}
+Above the clip it is not just the reciprocal denominator. No derivative
+of $L_c$ is taken, and $R_h$ is not optimized separately on each patch.
+
+There is likewise only one mean credit. With the Jacobi operator
+$\mathcal L=\mathcal D+1+q$, one has $\mathcal Lp=2p-B$ and $\E p=1$.
+Ordinary stability of the even mean-zero function $f-mp$ gives
+\begin{equation}\label{lg-centering}
+ \E|\nabla f|^2
+ \ge\E[(q-1)f^2+2(f-mp)^2]+Bm^2.
+\end{equation}
+Define $f_*=.27+.22\sqrt{1-B}$. Expanding the terms in
+\eqref{lg-centering} shows that
+\begin{multline}\label{lg-mean-credit}
+ \E\bigl[(q-1)(f^2-f_*^2)+2Bf_*(f-f_*)
+       +2(f-mp)^2+B(m-f_*)^2-|\nabla f|^2\bigr]\\
+ \le f_*^2\Lambda.
+\end{multline}
+In particular the retained square $B(m-f_*)^2$ is already included in
+this calculation.
+
+\subsection{The analytic assembly}\label{lg-assembly}
+
+Write $\delta=q-1+bsx$, $J=(q-1)p+B$ and
+$J_g=\sum_i\alpha_i(\alpha_i-x)g(\alpha_i)$. Before the reset and
+spatial prices, the undifferentiated comparison is
+\begin{align}
+ \mathcal S={}&4(1-Y_\alpha)+(1-q)h^2
+   -bh^2\sum_i\kappa_i^3/d_i-.072S_c-s\delta P
+   +bs^3F(xz-a)+UJ-bs^3\nu J_g\nonumber\\
+ &+(q-1)(f^2-f_*^2)+2Bf_*(f-f_*)
+       +2(f-mp)^2+B(m-f_*)^2.\label{lg-scalar}
+\end{align}
+Here $Y_\alpha$ is the paired tube integrand $Y_K$ of the main paper,
+\S7.6. To fix the derivative expression completely, define
+$\Phi(\alpha)=\tr G_1(\alpha)$ with $G_1'=g$ and put
+\begin{align*}
+ \mathcal H_g
+ &=\nu[q\,\operatorname{Hess}\Phi(\nabla\alpha,\nabla\alpha)
+                   -K\tr(\alpha g(\alpha))]+q\nabla\nu\cdot\nabla\Phi,\\
+ \mathcal H_*&=q U_*''|\nabla x|^2+
+ U_*'\left(6q\sum_i\tr[\alpha(\nabla_i\alpha)^2]-3xK\right).
+\end{align*}
+The Hessian here is on symmetric matrices. Its diagonal terms use
+$g'(\alpha_i)$ and the off-diagonal squares use the divided differences
+of $g$ with both orders counted. At a kink the compression of the
+matrix derivative to the threshold eigenspace is zero almost
+everywhere on its level set. Indeed the ordered eigenvalues are locally
+Lipschitz, their derivatives vanish there almost everywhere, and the
+first-order splittings are the eigenvalues of that compression.
+Thus one-sided derivatives suffice, including for repeated curvatures.
+The normalized Simons equation is
+\[
+ (\mathcal D+2\nabla\log s\cdot\nabla)\alpha
+ =-bs(\alpha^2-x\alpha)-K\alpha/q .
+\]
+Integrating with weight $q$ after applying the chain rule to $\Phi$
+and $U_*(x)$ gives
+$\E\mathcal H_g=b\E(s^3\nu J_g)$ and
+$\E\mathcal H_*=3b\E[s^3(.38)(\chi-u_*)V]\le0$.
+These identities also follow by smooth approximation with bounded
+second derivatives. Take
+\begin{align*}
+ P_s^\circ&=P-zsF-cJ,\qquad P_v^\circ=sF-U+cs\delta,\\
+ \mathcal K&=P_s^\circ K/s+\nabla P_s^\circ\cdot\nabla s+
+           \nabla P_v^\circ\cdot\nabla(sz)+\mathcal H_g+\mathcal H_*\\
+ &\quad-|\nabla f|^2-\sum_i
+ \left(1+\frac{b\kappa_i}{1-b\min(2.10,\kappa_i)}\right)|\partial_i h|^2.
+\end{align*}
+The superscripts denote multipliers. The identities $\mathcal D s=K/s-s\delta$ and
+$\mathcal D(sz)=-J$ show that the expectation of the first three terms of $\mathcal K$ equals that of
+\[
+ P_s^\circ s\delta+P_v^\circ J
+       =s\delta P-bs^3F(xz-a)-UJ,
+\]
+because $sz\delta-J=bs^2(zx-a)$. Thus all skew terms cancel and the
+three scalar drift terms in \eqref{lg-scalar} are paid exactly.
+Combining the two normalized identities with \eqref{lg-reg-square} and \eqref{lg-mean-credit}, the underlying two-block tube
+comparison gives
+\begin{equation}\label{lg-global-upper}
+ \E(\mathcal S+\mathcal K)
+       \le4(1-\E Y_\alpha)+f_*^2\Lambda.
+\end{equation}
+This is the common comparison underlying every local test below.
+
+Here is the precise Gauss density, so that the same object is used in
+every local test. In a principal frame put $a_i=\alpha_i$,
+$C_{ijk}=\nabla_i A_{jk}$ and $g_i=\partial_i s=\sum_j a_jC_{ijj}$.
+Define the tensor
+$\mathcal B_{ijkl}=A_{ik}(\alpha^2)_{jl}-A_{jk}(\alpha^2)_{il}$.
+Stationarity gives $\operatorname{div}_\gamma A=0$. The Gauss commutator
+and its antisymmetry in $i,j$ give
+$\mathcal B_{ijkl}\nabla_i\nabla_jA_{kl}=G$.
+Weighted integration by parts yields $\E G=-\E\mathcal P_{\rm G}$,
+where direct differentiation gives
+\begin{align}
+ \mathcal P_{\rm G}
+ ={}&\sum_{ijl}[a_j(a_i+a_l)-a_l^2]C_{ijl}^2-\sum_i g_i^2\nonumber\\
+ &-2\sum_i g_i\left(a_i\sum_j a_j^2C_{ijj}-a_i^2g_i\right).
+                                                        \label{lg-gauss-density}
+\end{align}
+For its pointwise bound, decompose the symmetric Codazzi tensor into
+singleton and all-distinct blocks. The distinct coefficient is at least
+$-1/3$. On a singleton, endpoint transport of the off-slot weights
+$a_j^2/(1-a_i^2)$ reduces $.62K+\mathcal P_{\rm G}$ to a symmetric
+three-by-three matrix, without a dimension bound. At
+$t=2v/(1+v^2)$ its three cleared leading minors have positive
+Bernstein coefficients on respectively $1,5,4$ intervals in $v$,
+with the full transported mass interval $[0,1]$ retained.
+The exact coefficients and intervals are included in
+\nolinkurl{replays/angular/independent-gauss062.py} and its JSON
+certificate. Their least controls are $.62$, greater than $.00128159$, and
+greater than $.00043788$, respectively. Thus the needed conclusions are
+\begin{equation}\label{lg-gauss}
+ \E\mathcal P_{\rm G}=-\E G,
+ \qquad -\mathcal P_{\rm G}\le.62K.
+\end{equation}
+The derivation is independent of stability and the pressure range.
+We use this density in place of the older reference V93, integrating
+only over the entire surface. The required finite conclusions are
+\begin{align}
+ \mathcal K+.04675\mathcal P_{\rm G}-.006K&\ge0,
+                                                     \label{lg-der-hyp}\\
+ \mathcal S+\Delta_f+.04675G&\ge.003\mathcal D_x+W_i
+                  \quad(i=0,1),                    \label{lg-sp-hyp}\\
+ \Delta_f&=2(.49^2-f_*^2)(p-1)^2.\nonumber
+\end{align}
+An unsigned bound $\mathcal K\ge.035K$ suffices for
+\eqref{lg-der-hyp}, since $.006+.62(.04675)=.034985<.035$.
+
+\begin{proposition}\label{lg-exclusion}
+Assume the contact and calibration inputs above,
+\eqref{lg-global-upper}, \eqref{lg-gauss}, the global selector
+\eqref{lg-selector}, and the finite estimates
+\eqref{lg-der-hyp}--\eqref{lg-sp-hyp} for the same field.
+Then the proposed positive maximizing $16/17$ contact cannot occur.
+\end{proposition}
+\begin{proof}
+Ordinary dilation, equivalently stability of $p-1$, gives
+$2\E(p-1)^2\le\Lambda$. Since $f_*\le.49$,
+\[
+ \E\Delta_f\le(.2401-f_*^2)\Lambda.
+\]
+Integrating \eqref{lg-der-hyp} once, using \eqref{lg-gauss}, and then
+\eqref{lg-sp-hyp}, yields for each fixed $i$
+\[
+ 4(1-\E Y_\alpha)
+ \ge\E[W_i+.003\mathcal D_x+.006K]-.2401\Lambda.
+\]
+If the first alternative in \eqref{lg-selector} holds, drop the two
+nonnegative additional terms. Otherwise use its second alternative.
+In either case $\E Y_\alpha\le1$. The strict paired-hazard tube
+comparison in the main paper, \S7.6, gives $\E Y_\alpha>1$.
+Strictness is needed here, not at every point of the finite comparisons.
+\end{proof}
+
+\subsection{The cover and its interfaces}\label{lg-cover}
+
+For clarity, in each block with one distinguished index $i$ write
+$t=\alpha_i$, $v_j=C_{ijj}$, $w=\sum_j\alpha_j v_j$,
+$\ell_i=a\sum_jv_j-zw$ and $d_x=\sum_j\alpha_j^2v_j-xw$.
+Then $(w,\ell_i,3d_x)=(\partial_i s,s\partial_i z,s\partial_i x)$.
+The contributions to $K$ and $\mathcal P_{\rm G}$ are respectively
+\begin{align*}
+ K_i&=v_i^2+3\sum_{j\ne i}v_j^2-w^2,\\
+ \mathcal P_i&=t^2v_i^2+\sum_{j\ne i}(4t\alpha_j-t^2)v_j^2
+              -(1-2t^2)w^2-2tw\sum_j\alpha_j^2v_j.
+\end{align*}
+The multiplicity three comes from Codazzi symmetry. Substitution
+in \eqref{lg-der-hyp} gives the quadratic of
+\nolinkurl{T187.md}, (187.1), with the changes to the radial and
+angular coefficients specified by the field above. For example, a
+positive diagonal term $D_jv_j^2+2B_jv_j w$ permits the lower
+bound $2p_jv_j-(p_j-B_jw)^2/D_j$ for any linear form $p_j$ in the
+retained variables. Thus the matrix inequalities in the local tests
+suffice by square completion, independently of how the linear forms
+were chosen. An all-distinct triple contributes only a multiple of
+its own square. These are all the blocks, since the spectral Hessian
+couples different indices only through the diagonal derivatives.
+
+Here is the finite cover for \eqref{lg-der-hyp}. The rank files
+\nolinkurl{R196.md} through \nolinkurl{R203.md} have the short
+filenames shown, distinct from older angular and radial estimates.
+For $s\le2.40$ the entries in each row are the proofs on the
+successive radial intervals, including either applicable face.
+{\small\[
+\begin{array}{c|ccc}
+ & (0,.94]&[.94,1.14]&[1.14,2.40]\\ \hline
+ {[.14,.25]}&\text{R200}&\text{R197}&\text{R198}\\
+ {[.25,.25820]}&\text{R200}&\text{R196}&\text{R198}\\
+ {[.25820,.30]}&\text{R201}&\text{T201, \S5}&\text{R199}\\
+ {[.30,.38]}&\text{R202}&\text{T201, \S5}&\text{R199}\\
+ {[.38,1]},\ z\le.65&\text{T202}&\text{T202}&\text{T202}\\
+ {[.38,1]},\ z\ge.65&\text{T205--206}&\text{T203--204}&
+   \text{B196, B201--203}
+\end{array}
+\]}
+In this table R196 splits at $u_*$ before the moving shoulder starts.
+For the entries marked T201, split at $s=1$.
+On the left use T200 below $x=.30$, and T192--195 for mixed
+support ($z<z_0$) or T198 for pure support ($z\ge z_0$) above it.
+On the right use T200 or T197, respectively, for pure support.
+For mixed support within $.08$ of $z_0$, T201c treats each of the
+six branches of the decrement, with both one-sided choices at ties.
+Beyond this strip use the continuation of T200 or T199 including
+the replacement row T199b. The original unmodified height would
+not give the derivative estimate on the decrement's support.
+
+In the last row T205 and T203 cover mixed support through $z=.925$
+and the remaining mixed slots $t\ge.50$. T206 and T204 cover the
+other slots and pure support. Beyond $1.14$ use B201 on pure support
+and large slots through $1.32$, B196 thereafter, and B201--203
+on the remaining mixed slots, split at $z=.925$.
+Here $t=\alpha_i$ is any tested slot. Table~\ref{lg-cover-table}
+completes the cover at larger radii.
+\begin{table}[!ht]
+\centering\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Angular range & Support and slot range, $s\ge2.40$ & Package\\
+\midrule
+$[.14,.25820]$ & $z\le.93$, all slots & T209\\
+$[.25820,.38]$ & $z\le.745$, all slots & R203\\
+$[.25820,.38]$ & $.745\le z\le z_0$, $t\le.50$ & T210\\
+$[.38,1]$ & $.65\le z\le.96$, $t\le.50$ & T208\\
+$[.38,1]$ & $z\le.65$, all slots & B200\\
+\bottomrule
+\end{tabular}
+\caption{A cover for the mixed tail, completed by the pure and large-slot
+conditions of B196. These entries specify the $s\ge2.40$ portion of
+\eqref{lg-der-hyp}.}\label{lg-cover-table}
+\end{table}
+
+For a distinct triple, either a small-slot test applies to one of its
+slots, or the large-slot condition applies. This covers the apparent
+four-way seam $x=.38$, $s=2.40$, $.65<z<.745$.
+For $s\le.94$, $.30\le x\le.38$, the field includes
+\eqref{lg-tent}. Its 167 ordinary-coordinate and 99 reciprocal-coordinate
+conditions complete the short-shoulder estimates. The first list uses \nolinkurl{R201.cpp} up to $s=.87$
+except for row 11100. The second uses \nolinkurl{R202.cpp} for that
+row and the rest, with reciprocal coordinate $a/z$ and radial cuts
+at $.892,.90,.94$. See \nolinkurl{replays/cap/large/R202-coverage.json}. The scalar improvement
+$-s\delta\psi\ge0$ on its support does not imply the derivative tests.
+
+
+For \eqref{lg-sp-hyp} we give the radial and angular partitions
+explicitly. Each entry below bounds the scalar for both $W_0$ and
+$W_1$, using the same mean and the actual reset $\mathcal D_x$.
+The four columns on $x\le.38$ correspond to the angular intervals
+cut at $.14,.25,.25820,.30,.38$.
+{\small\[
+\begin{array}{c|cccc}
+ s &( .14,.25]&[.25,.25820]&[.25820,.30]&[.30,.38]\\ \hline
+ (0,.94]&\multicolumn{4}{c}{\text{G232--234}}\\
+ {[.94,1.14]}&\text{G229--231}&\text{G226--228}&
+ \text{G220--225}&\text{G213--219, G222}\\
+ {[1.14,1.80]}&\multicolumn{3}{c}{\text{G237--239}}&\text{G240--242}\\
+ {[1.80,2.40]}&\multicolumn{4}{c}{\text{G235--236}}
+\end{array}
+\]}
+Use the corrected reset programs
+\nolinkurl{G222-214.py}, \nolinkurl{G222-218.py} and
+\nolinkurl{G222-219.py}. The projection and radial sources in this
+range are \nolinkurl{R204-h20.md} and
+\nolinkurl{R176-TWO-ANCHORED-OUTER-RADIAL-BARRIERS.md}.
+The test uses the height after the lift. On the disjoint support of
+the decrement $k$, no curvature is clipped, and
+$h^2/(1-bs x)+sP$ is preserved.
+The change in the scalar is
+\[
+ bq\,k(2h-k)\left[\sum_i\alpha_i^2
+            \frac{s\alpha_i}{1-bs\alpha_i}-\frac{sx}{1-bs x}\right]\ge0
+\]
+by convexity with weights $\alpha_i^2$ and mean $sx$.
+This explains the transfer of the undifferentiated bounds.
+
+A small-margin case illustrates why the signs near the two nodes
+require care. At $s=.943$ with twenty equal nonzero slots and the
+rest zero (a limiting spectrum), $x=1/\sqrt{20}$, $V=0$ and
+$W_0=0$, but $W_1>0$ because $\chi=.25$.
+For $z\ge.93$ put $D=.25-x$ and $t=s-S_l$. Here
+$-.0292<t<0$. After the reset and longitudinal term, (229.3) of
+\nolinkurl{G229.md}, with the square bound proved in
+Section~\ref{last-comparisons}, leaves at least
+\[
+ .157t^2+.206D^2-(.409-.001633/.0292)|t|D
+ \ge\left(.206-\frac{(.409-.001633/.0292)^2}{4(.157)}\right)D^2
+ >.0000052 .
+\]
+For $z\le.93$ use the separate mixed estimate
+\nolinkurl{G230.md}. Positivity in this particular example
+is not used to infer a uniform gap at a node.
+
+For $s\le2.40$ and $.38\le x\le.50$, use G243 and R293 with G244
+up to $z=.77$, then G245, G245a and G246. Up to $x=.50$ take
+$L_c=2.10$, since $s\max\alpha_i\le 2.40(.50)^{1/3}<2.10$.
+For $x\ge.50$ use B199 up to $z=.65$, and above $.65$ use R290--292
+through $x=.74$ and B197 thereafter. In B199 and B197 switch from
+$L_c=2.10$ to $1$ at $s=1.40$. In R292 switch at $1.95$.
+The term $\Delta_f$ is needed only in G246 and R292.
+For all angles above $s=2.40$ use B194, B193 and B190 in order,
+with cuts at $2.50,4$. The clip is $1$ through $4$, then $.80$.
+Include the additional estimates of B197 for \eqref{lg-plateau}
+on $x\ge.80$ in all three ranges. No derivative-only test licenses
+dropping that term in a spatial estimate.
+
+Enlarging $da^2$ in the denominator in \eqref{lg-W0} increases
+the corresponding price. On a clipped tail, $\max\alpha_i\le x^{1/3}$ gives
+\[
+ S_c\le s[s-(4-x)/3]\quad(L_c=1),
+ \qquad S_c\le s(s-.80)\quad(L_c=.80)
+\]
+on the stated switched ranges. Their respective $.08$ and $.16$
+charges dominate the single $.072S_c$ debit.
+
+All max/min joins agree in field value. A locally Lipschitz level-set
+identity makes the two candidate weak gradients agree almost everywhere
+on an equality set. Thus either applicable face may be used at a seam.
+Continuity of the fields excludes distributional jumps.
+The tail verifiers use $1/s$ and include its zero endpoint, so their
+conclusions are not cut off at a finite radius.
+
+\subsection{How the local arithmetic enters}\label{lg-arithmetic}
+
+The real-angle carriers are lower solutions of a one-dimensional radial
+equation with positive reaction coefficient. Their rational Bernstein
+checks prove the differential residual, the endpoint gaps, and the
+value and derivative match at $s=1$. The minimum principle then gives
+the lower bound on the whole half-line. The endpoint exponential
+coefficient is $.02101$, not the insufficient rounding $.021$.
+These carriers bound the real-angle tube. Dispersion of the actual
+spectrum is a separate comparison.
+The projection source is \nolinkurl{R216-h20.md}, with the actual
+$16/17$ weights of R291 and the coefficients of R293 and R292K.
+The later unqualified R216 file is a different pressure-radius table.
+The G245 fourth-moment certificate is supplied by the explicit
+reconstruction \nolinkurl{replays/cap/large/G245-reconstructed.py}
+from the printed formulas. The original program was unavailable.
+
+For the projection estimate, under weights $\alpha_i^2$ write $t$ for
+the sampled positive slot. Project the resolvent onto the constant
+observable and $1-(a/z)/t$. The two-coordinate Gram
+inequality gives a reciprocal-product lower bound, whose signed
+quadrature rules have nonnegative even-derivative remainders. Directed
+rounding of nodes and cumulative weights preserves its direction.
+Convexity of the perspective $E/(1-\exp(-E/B))$ and of the Gaussian
+exponent then reduces the parameter estimates to vertices of boxes.
+A stronger angular coefficient replaces the weaker one. Likewise, the two-node
+comparison and the orthogonal fourth-moment remainder are consecutive
+parts of one resolvent identity. They cannot both be charged against
+the original spectrum without subtracting the first comparison.
+
+In \nolinkurl{R203.md}, $s\ge2.40$, $.25820\le x\le.38$,
+$z\le.745$, one can see the cancellation directly. Write the
+singleton quadratic as
+\[
+ A_0w^2+H_0K+Lw\ell+C\ell^2-E_0wd_x+J_0\ell d_x-X^2Nd_x^2.
+\]
+Here $w=\partial_i s$, $\ell=s\partial_i z$ and $d_x=s\partial_i x/3$
+are local variables. The moving blend differentiates through $\ell-Xd_x$. Put $\Delta=z_0-z$,
+$\varphi=F_z$, $Z=U_z/s$, $Y=.09\tau'$,
+$R=\Delta(.65-3\Delta)_+/.03$ and $X=\beta Y$.
+With $C=\varphi-Z-N$, $L=L_0-zZ$ and
+$J_0=2XN-Y(\varphi+R)$, completing in $\ell$ gives
+\begin{align*}
+ \widetilde A&=A_0-L^2/(4C),\\
+ \widetilde E&=3d_fr/s^2+XzZ+
+        YL\frac{2\beta(\varphi-Z)-(\varphi+R)}{2C},\\
+ \mathcal P&=Y^2\left\{\frac{(\varphi+R)^2}{4(\varphi-Z)}+
+       \frac{N[2\beta(\varphi-Z)-(\varphi+R)]^2}{4(\varphi-Z)C}\right\}.
+\end{align*}
+In these formulas $d_f=-D_f'$ and $E_0=3d_fr/s^2+XL_0$ uses $L_0$
+\emph{before} the $U$ shift. Sections 2--3 of that file give
+$C>1.78$ and $\widetilde A>-.167$.
+Weighted Cauchy gives $K\ge\theta w^2$ and $d_x^2\le.120K$, with
+$\theta=.696$ below $x=.30$ and $.536$ above it. The verified coefficient
+bounds reduce the sign to
+\[
+ H_0-.120\mathcal P-.167/\theta
+       -|\widetilde E|\sqrt{.120/\theta}>0.
+\]
+For $z\ge.60$, use $H_0>.509$, $|\widetilde E|<.141$ and
+$\mathcal P\le1.14,.771$ on the two angular ranges respectively.
+For $z\le.60$ use $H_0>.666$, $|\widetilde E|<.22$, $\mathcal P\le.97$
+and $\theta=.536$. The three lower margins exceed $.0737$, $.0381$
+and $.1339$.
+This last step uses rational inequalities and a positive-sided squaring
+of the sole radical.
+
+Section~\ref{sec:complete} joins the calculations for
+\eqref{lg-selector}, \eqref{lg-der-hyp} and \eqref{lg-sp-hyp}.
+Exact integer and rational
+programs must be distinguished from affine binary64 enclosures with
+explicit error bounds. In particular the two R202 lists use the latter
+arithmetic. The reciprocal tail programs use directed fixed-point
+arithmetic. A program which prints candidate margins without asserting
+the required sign needs a separate check of every output row.
+
+Finally, the high-angle price comparison requires the corrected cleared
+longitudinal term. For $s\le4$, put
+$J_\parallel=28(1+s)-(1/15)/.00288$. Multiplying a proposed bound by this
+positive denominator produces $s^2(1+s)(x-\chi)^2$, not
+$s^2(x-\chi)^2$. The corrected dual certificates retain this factor.
+The projected comparisons that divide by the denominator in
+\eqref{lg-W1} directly do not need that repair. The two corrected programs in
+\nolinkurl{replays/earlyhigh/far/} are
+\nolinkurl{B197-dual-corrected.py} and \nolinkurl{B199-dual-corrected.py}.
+Each gives 28 positive Bernstein tests. The least coefficients are
+greater than $.17282$ and $.08423$, respectively.
+

@@ -1,0 +1,206 @@
+{
+  "status": "COMPLETE_OWNED_AUDIT",
+  "effective_n_individual": [
+    17,
+    27
+  ],
+  "k": 16,
+  "source_ref": "base-edition",
+  "central_and_tail": [
+    {
+      "file": "S98zzzb-exact.replay.out",
+      "central_boxes": 80,
+      "count_rows": 2,
+      "tail_pieces": 1,
+      "min_tail": "70630431219621/10240000000000000000000",
+      "upstream_comparison": null
+    },
+    {
+      "file": "S98zzzc-exact.replay.out",
+      "central_boxes": 157,
+      "count_rows": 3,
+      "tail_pieces": 2,
+      "min_tail": "20503933768365973082339/6553600000000000000000000000000",
+      "upstream_comparison": null
+    },
+    {
+      "file": "S98zzzd-exact.replay.out",
+      "central_boxes": 184,
+      "count_rows": 3,
+      "tail_pieces": 3,
+      "min_tail": "2775594109705677027/409600000000000000000000000",
+      "upstream_comparison": "counts and exact tail minima match"
+    },
+    {
+      "file": "S98zzze-exact.replay.out",
+      "central_boxes": 378,
+      "count_rows": 12,
+      "tail_pieces": 3,
+      "min_tail": "61503134750552801743075827031114589847/71946875000000000000000000000000000000000000000",
+      "upstream_comparison": "counts and exact tail minima match"
+    },
+    {
+      "file": "S98zzzf-exact.replay.out",
+      "central_boxes": 701,
+      "count_rows": 16,
+      "tail_pieces": 3,
+      "min_tail": "168170690480060893779/65536000000000000000000000000",
+      "upstream_comparison": "counts and exact tail minima match"
+    },
+    {
+      "file": "S98zzzg-exact.replay.out",
+      "central_boxes": 802,
+      "count_rows": 25,
+      "tail_pieces": 3,
+      "min_tail": "13621520384656648367784945275610628462971/4000000000000000000000000000000000000000000000000",
+      "upstream_comparison": "counts and exact tail minima match"
+    },
+    {
+      "file": "S98zzzh-exact.replay.out",
+      "central_boxes": 1561,
+      "count_rows": 55,
+      "tail_pieces": 3,
+      "min_tail": "9240015198953764635749109487537425281030913/2500000000000000000000000000000000000000000000000000",
+      "upstream_comparison": "counts and exact tail minima match"
+    },
+    {
+      "file": "S98zzzi-exact.replay.out",
+      "central_boxes": 1912,
+      "count_rows": 55,
+      "tail_pieces": 3,
+      "min_tail": "12751237477351727046622725100125983634857506839/3200000000000000000000000000000000000000000000000000000",
+      "upstream_comparison": "counts and exact tail minima match"
+    },
+    {
+      "file": "S98zzzj-exact.replay.out",
+      "central_boxes": 1778,
+      "count_rows": 32,
+      "tail_pieces": 5,
+      "min_tail": "10859283929698104816920039499/2748779069440000000000000000000000000",
+      "upstream_comparison": "counts and exact tail minima match"
+    },
+    {
+      "file": "S98zzzk-exact.replay.out",
+      "central_boxes": 4992,
+      "count_rows": 44,
+      "tail_pieces": 5,
+      "min_tail": "475367619317994152996904891286907618639567/104857600000000000000000000000000000000000000000000",
+      "upstream_comparison": "counts and exact tail minima match"
+    },
+    {
+      "file": "S98zzzl-exact.replay.out",
+      "central_boxes": 4619,
+      "count_rows": 44,
+      "tail_pieces": 5,
+      "min_tail": "128377817551500569004717028259108691672486749197357327806342303597/35420000000000000000000000000000000000000000000000000000000000000000000000",
+      "upstream_comparison": "counts and exact tail minima match"
+    }
+  ],
+  "exceptional": [
+    {
+      "script": "V188-exact.py",
+      "rows": 4,
+      "leaves": 978,
+      "output": "V188-exact.replay.out",
+      "min_A_display": 0.06820296618496677,
+      "min_H_display": 0.0005784295516530181
+    },
+    {
+      "script": "V189-exact.py",
+      "rows": 2,
+      "leaves": 67,
+      "output": "V189-exact.replay.out",
+      "min_A_display": 1.0,
+      "min_H_display": 0.011124566494028721
+    },
+    {
+      "script": "V191-exact.py",
+      "rows": 9,
+      "leaves": 2260,
+      "output": "V191-exact.replay.out",
+      "min_A_display": 0.15213306673233956,
+      "min_H_display": 0.0002530352382279462
+    },
+    {
+      "script": "V193-exact.py",
+      "rows": 30,
+      "leaves": 10590,
+      "output": "V193-exact.replay.out",
+      "min_A_display": 0.0405457241158018,
+      "min_H_display": 0.00010537679762738405
+    },
+    {
+      "script": "V195-exact.py",
+      "rows": 80,
+      "leaves": 16981,
+      "output": "V195-exact.replay.out",
+      "min_A_display": 0.0045262692227369325,
+      "min_H_display": 0.00010530856386053827
+    },
+    {
+      "script": "V197-exact.py",
+      "rows": 105,
+      "leaves": 17133,
+      "output": "V197-exact.replay.out",
+      "min_A_display": 0.021113648971127795,
+      "min_H_display": 0.00010039437499936976
+    },
+    {
+      "script": "V199-exact.py",
+      "rows": 203,
+      "leaves": 34370,
+      "output": "V199-exact.replay.out",
+      "min_A_display": 0.013635470044985866,
+      "min_H_display": 0.0001001310532306882
+    },
+    {
+      "script": "V201-exact.py",
+      "rows": 252,
+      "leaves": 38228,
+      "output": "V201-exact.replay.out",
+      "min_A_display": 0.002903135627231715,
+      "min_H_display": 0.00010011261173135473
+    },
+    {
+      "script": "V203-exact.py",
+      "rows": 252,
+      "leaves": 29592,
+      "output": "V203-exact.replay.out",
+      "min_A_display": 0.0013929003249669846,
+      "min_H_display": 0.00010002971279394099
+    },
+    {
+      "script": "V205-exact.py",
+      "rows": 342,
+      "leaves": 44534,
+      "output": "V205-exact.replay.out",
+      "min_A_display": 0.0002551474607354009,
+      "min_H_display": 2.0002406812804857e-05
+    },
+    {
+      "script": "partition_replay.py",
+      "source": "V207",
+      "rows": 370,
+      "leaves": 54945,
+      "output": "V207-partition-complete.out",
+      "minimum_A_exact": "1511975220644674953040905225179861111703118832059299646690831791614584647669942384422212884769603080808343197129479270028989071427935495761120994863/2041625868301941434226806748443082075512155397989516306201715168759611840437426938386210201951857760977388984752418579393382956307631308800000000000000",
+      "minimum_H_exact": "318482021179652936832735265273238226720986534331115052289013118476988011677024195611189713848336641958541312466082590720327352605767155245210430208723164275007739046691857660090745691910014092501643851944769667956191713241715914385924268915507064893791937565770524485692295079983296460157761788189238500895315862463898155911963924620100483560012474933756257006273770535958172261407442296508742710321334199021329926657991008375530845820174180107/31828477055445134721883851076839005199987635038058661098229988122519773305398994951385847845987601344870591399111883454700870908712508541470282157906216893930226118702865020593938621025498624488972573654887017379399687964314535197792392647997951984942763704253016248123164033689787189939532256878656852377580178561640567820576109839662042527458084557067467215774367413774428571344982085868350288691200000000000000000000000000000000000000000000000000",
+      "fallbacks": 0,
+      "matches_direct_partial_rows": 64
+    },
+    {
+      "script": "partition_replay.py",
+      "source": "V209",
+      "rows": 370,
+      "leaves": 103710,
+      "output": "V209-partition-complete.out",
+      "minimum_A_exact": "162853341532339073808874098122572618683923978470513692855689073169888464331039172529658240351192544510378480140717753189/222932989837366632325684495432418602564563308541876989404342307426925663527592052723483229932158147907994774745249280000000",
+      "minimum_H_exact": "171373775346463231497270159450981235058063192222775838099279580474327807599987710263403477794295483041994188252230593099477467677430148992967315609742816906791924117072368055902790208541557747127278361721908476664412321542119466234714595194303309686633578695981490557041026509219157202163127881703634814517738259398293244596209377465511807993250028060299258814545957221501019013605086062596045800041201323993994667924029916374224584114080352665320553747266306947184930156704110207423581247154270540986368470261659851482735833175152854391613878487/17131596088990221194762315475960931253572198054803154255613410634261450747497329144813402091909656449757496535679221913365460195891468015708146274151416753294039615114403727292310582799751473382313652353143258528190960153427478079365222592646662051542393355718577435751661739109384250031594209752501032806158503786598597836502079210064067444860561661352053470413950745929948101423843834750569476117066202013956138230496368449193197683128469748003561453334097998071955300912453681238770186003667956531200000000000000000000000000000000000000000000000000",
+      "fallbacks": 0,
+      "matches_direct_partial_rows": 62
+    }
+  ],
+  "frame_exact_positive_gates": 299,
+  "large_n_assembly": "conditional on separately owned R294/T207 spatial and derivative packages and shared global/contact prerequisites",
+  "live_owned_jobs": false
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "file": "G288.py",
+    "exit": 0,
+    "seconds": 10.74
+  },
+  {
+    "file": "S99u.py",
+    "exit": 0,
+    "seconds": 35.46
+  },
+  {
+    "file": "S99w.py",
+    "exit": 1,
+    "seconds": 2.84
+  },
+  {
+    "file": "S99w.js",
+    "exit": 0,
+    "seconds": 5.29
+  },
+  {
+    "file": "R329.py",
+    "exit": 0,
+    "seconds": 105.69
+  },
+  {
+    "file": "R331.py",
+    "exit": 0,
+    "seconds": 65.06
+  },
+  {
+    "file": "R332.py",
+    "exit": 0,
+    "seconds": 150.07
+  },
+  {
+    "file": "G286-moments.py",
+    "exit": 0,
+    "seconds": 436.08
+  },
+  {
+    "file": "G287-moments.py",
+    "exit": 0,
+    "seconds": 193.84
+  },
+  {
+    "file": "G287-radial.py",
+    "exit": 0,
+    "seconds": 1.15
+  },
+  {
+    "file": "G286.py",
+    "exit": 1,
+    "seconds": 4.03
+  },
+  {
+    "file": "G287.py",
+    "exit": 1,
+    "seconds": 3.05
+  },
+  {
+    "file": "R235.js",
+    "exit": 0,
+    "seconds": 169.47
+  },
+  {
+    "file": "R236.py",
+    "exit": 1,
+    "seconds": 5.41
+  },
+  {
+    "file": "T239-flint.py",
+    "exit": 0,
+    "seconds": 36.08
+  },
+  {
+    "file": "T239a-flint.py",
+    "exit": 0,
+    "seconds": 36.64
+  },
+  {
+    "file": "S99ya-warm.py",
+    "exit": 0,
+    "seconds": 335.39
+  },
+  {
+    "file": "V247-warm.py",
+    "exit": 0,
+    "seconds": 342.41
+  }
+]

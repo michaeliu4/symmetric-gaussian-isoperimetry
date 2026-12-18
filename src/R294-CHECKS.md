@@ -1,0 +1,3 @@
+# R294 verification and scope
+
+The explicitly scoped assembly R294 has a conditional global ledger cold pass. Its final G246 spatial premise was independently replayed by Rank (12,715 visits, 7,177 terminal signs, minimum 72 directed units). Transport independently replayed R202-low (all 167 rows) and the 99 reciprocal rows, closing the previously flagged independent checks of the derivative covering map. G243/244 were also independently cold-read and replayed. The resulting internally checked contradiction excludes a positive T133 maximizing contact at the 16/17 tie. It is not an exclusion throughout an arbitrary pressure band, another tie, or the full prescribed-dimensional Barthe conjecture. No external referee acceptance or originality claim is asserted.

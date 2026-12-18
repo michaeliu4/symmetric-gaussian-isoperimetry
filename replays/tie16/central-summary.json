@@ -1,0 +1,90 @@
+[
+  {
+    "file": "S98zzzb-exact.replay.out",
+    "central_boxes": 80,
+    "count_rows": 2,
+    "tail_pieces": 1,
+    "min_tail": "70630431219621/10240000000000000000000",
+    "upstream_comparison": null
+  },
+  {
+    "file": "S98zzzc-exact.replay.out",
+    "central_boxes": 157,
+    "count_rows": 3,
+    "tail_pieces": 2,
+    "min_tail": "20503933768365973082339/6553600000000000000000000000000",
+    "upstream_comparison": null
+  },
+  {
+    "file": "S98zzzd-exact.replay.out",
+    "central_boxes": 184,
+    "count_rows": 3,
+    "tail_pieces": 3,
+    "min_tail": "2775594109705677027/409600000000000000000000000",
+    "upstream_comparison": "counts and exact tail minima match"
+  },
+  {
+    "file": "S98zzze-exact.replay.out",
+    "central_boxes": 378,
+    "count_rows": 12,
+    "tail_pieces": 3,
+    "min_tail": "61503134750552801743075827031114589847/71946875000000000000000000000000000000000000000",
+    "upstream_comparison": "counts and exact tail minima match"
+  },
+  {
+    "file": "S98zzzf-exact.replay.out",
+    "central_boxes": 701,
+    "count_rows": 16,
+    "tail_pieces": 3,
+    "min_tail": "168170690480060893779/65536000000000000000000000000",
+    "upstream_comparison": "counts and exact tail minima match"
+  },
+  {
+    "file": "S98zzzg-exact.replay.out",
+    "central_boxes": 802,
+    "count_rows": 25,
+    "tail_pieces": 3,
+    "min_tail": "13621520384656648367784945275610628462971/4000000000000000000000000000000000000000000000000",
+    "upstream_comparison": "counts and exact tail minima match"
+  },
+  {
+    "file": "S98zzzh-exact.replay.out",
+    "central_boxes": 1561,
+    "count_rows": 55,
+    "tail_pieces": 3,
+    "min_tail": "9240015198953764635749109487537425281030913/2500000000000000000000000000000000000000000000000000",
+    "upstream_comparison": "counts and exact tail minima match"
+  },
+  {
+    "file": "S98zzzi-exact.replay.out",
+    "central_boxes": 1912,
+    "count_rows": 55,
+    "tail_pieces": 3,
+    "min_tail": "12751237477351727046622725100125983634857506839/3200000000000000000000000000000000000000000000000000000",
+    "upstream_comparison": "counts and exact tail minima match"
+  },
+  {
+    "file": "S98zzzj-exact.replay.out",
+    "central_boxes": 1778,
+    "count_rows": 32,
+    "tail_pieces": 5,
+    "min_tail": "10859283929698104816920039499/2748779069440000000000000000000000000",
+    "upstream_comparison": "counts and exact tail minima match"
+  },
+  {
+    "file": "S98zzzk-exact.replay.out",
+    "central_boxes": 4992,
+    "count_rows": 44,
+    "tail_pieces": 5,
+    "min_tail": "475367619317994152996904891286907618639567/104857600000000000000000000000000000000000000000000",
+    "upstream_comparison": "counts and exact tail minima match"
+  },
+  {
+    "file": "S98zzzl-exact.replay.out",
+    "central_boxes": 4619,
+    "count_rows": 44,
+    "tail_pieces": 5,
+    "min_tail": "128377817551500569004717028259108691672486749197357327806342303597/35420000000000000000000000000000000000000000000000000000000000000000000000",
+    "upstream_comparison": "counts and exact tail minima match"
+  }
+]

@@ -1,0 +1,83 @@
+\section{Which cylinder ranks occur?}\label{sec:8}
+
+Extend $j_k=\rho_k\circ R_k$ to real ranks $k\ge1$ using the density
+\[
+ \rho_k(r)=\frac{2^{1-k/2}}{\Gamma(k/2)}r^{k-1}e^{-r^2/2},
+ \qquad r>0.
+\]
+Here $R_k$ is the quantile function of $\rho_k$.
+
+\begin{proposition}\label{prop:8.1}
+For each real $k\geq1$, the equation $j_k(\tau_k)=j_{k+1}(\tau_k)$ has a
+unique solution in $(0,1)$. For integer $k\geq1$, the numbers $\tau_k$ decrease
+strictly to $1/2$, and $\tau_3<0.630$. For every integer $N\geq1$,
+\[
+ \min_{1\leq k\leq N}j_k(m)=
+ \begin{cases}
+ j_N(m),&1/2\leq m\leq\tau_N,\\
+ \inf_{k\geq1}j_k(m),&\tau_N\leq m<1,
+ \end{cases}
+\]
+over integer ranks. Rank $k$ alone wins on $(\tau_k,\tau_{k-1})$,
+where $\tau_0=1$, and $j_k(m)<j_k(1-m)$ for $1/2<m<1$.
+\end{proposition}
+
+First we prove that any two ranks cross once. The main task is then to show
+that no integer rank is skipped by the lower envelope. For every real
+$k\geq4$, we will find a mass at which $k$ uniquely beats all other real ranks
+at least four. We locate that mass by starting at radius $\sqrt{k}$ and
+following the derivative with respect to rank. Explicit comparisons finish
+the argument for the first three ranks.
+
+\subsection{Single crossings}\label{sub:8.1}
+For $1\leq k<l$, independent Gamma increments show that
+$R_l(m)-R_k(m)>0$. This difference tends to zero at both endpoints. At the
+upper endpoint, use
+\[
+ \frac{\rho_l(y+h)}{\rho_k(y)}\longrightarrow0
+ \qquad(y\longrightarrow\infty)
+\]
+for every fixed $h>0$, and integrate over the tail.
+
+At a stationary point of the quantile difference, write
+$x=R_k(m)$ and $h=R_l(m)-x$. The function
+$H(y)=F_l(y+h)-F_k(y)$ satisfies $H(x)=H'(x)=0$. For
+$q(y)=\rho_l(y+h)/\rho_k(y)$,
+\[
+ (\log q)'=\frac{l-1}{y+h}-\frac{k-1}{y}-h.
+\]
+After multiplication by $y(y+h)$, the right side is a concave quadratic
+nonpositive at zero. Thus $q$ can only decrease, increase, and decrease, with
+phases possibly absent. At a root of $q=1$ in the first decreasing phase,
+including its right endpoint, integration from zero gives $H>0$, since
+$H(0)>0$. At such a root in the last decreasing phase, including its left
+endpoint, integration back from infinity again gives $H>0$. Consequently
+$q'(x)>0$ and $H''(x)>0$. Implicit differentiation now shows that the quantile
+difference has strictly negative second derivative at every stationary point.
+It therefore has exactly one critical point, a maximum. Its derivative
+$1/j_l-1/j_k$ changes sign once, from positive to negative.
+Thus $j_k>j_l$ before their crossing, and $j_k<j_l$ afterwards.
+
+For the last assertion of Proposition~\ref{prop:8.1}, $j_1$ decreases. For
+$k>1$, differentiation gives
+\[
+ j_k''=-\frac{1+(k-1)/R_k^2}{j_k}.
+\]
+The function $j_k(1-m)-j_k(m)$ is zero at both ends of $[1/2,1]$. At any
+nonpositive interior minimum, the displayed identity would make its second
+derivative strictly negative. Hence it is positive in the interior.
+
+To identify the lower envelope, it remains to order the adjacent crossings.
+Once they are in decreasing order, chaining these signs shows that rank $k$
+wins on $(\tau_k,\tau_{k-1})$. The proof of this ordering occupies
+Appendix~\ref{sec:ranks-app}.
+We also record the median estimate used later in the half-mass comparison.
+
+\begin{lemma}\label{lem:8.3}
+For $n\geq2$, the median $t_n=R_n(1/2)^2$ satisfies
+\[
+ n-\frac23<t_n<n\exp\left(-\frac{2}{3n}\right).
+\]
+\end{lemma}
+
+We prove the lemma in Section~\ref{sub:8.2}.

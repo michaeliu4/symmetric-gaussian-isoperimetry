@@ -1,0 +1,7 @@
+0 -1 CDF directed gap lower 5.516352826940051e-67 density interval -3.373373232961678e-63 -3.373373232961678e-63
+0 1 CDF directed gap lower 5.516352910789094e-67 density interval -3.37297328105815e-63 -3.37297328105815e-63
+1 -1 CDF directed gap lower 5.516352826940051e-67 density interval 5.9724307919000925e-64 5.9724307919000925e-64
+1 1 CDF directed gap lower 5.516352910789094e-67 density interval 5.9764303109353736e-64 5.9764303109353736e-64
+Independent true8/9 knot brackets passed
+Stable radii and branch curvature bounds3<b8_prime<3.43 passed
+Rational non-knot intercept/slope and mass-floor arithmetic passed

@@ -1,0 +1,5 @@
+chi 5 rows 120 effective n 7 28 exact pressure coverage passed
+chi 6 rows 136 effective n 8 34 exact pressure coverage passed
+V070-chi5-rank-6-replay.py rows 6 max radial coefficient 3.405470090996765 max angular coefficient excluding lambda 0.730928335184
+V072-chi6-rank-7-replay.py rows 3 max radial coefficient 1.0 max angular coefficient excluding lambda 0.818503440743
+All row/range and knot coefficient assertions passed.

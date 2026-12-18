@@ -1,0 +1,187 @@
+[
+  {
+    "file": "V059-RANK-FOUR-BALL-CONTACTS-AT-0628.md",
+    "sha": "8db5f236eb8c963ba036b13e6b40ec06b62db79f",
+    "url": "V059-RANK-FOUR-BALL-CONTACTS-AT-0628.md"
+  },
+  {
+    "file": "V061-RANK-FOUR-LOWER-BALL-ARC-SIGN-CERTIFICATE.md",
+    "sha": "24adcb3d8f3135d91a023923f92bf0f728d25d4f",
+    "url": "V061-RANK-FOUR-LOWER-BALL-ARC-SIGN-CERTIFICATE.md"
+  },
+  {
+    "file": "V062-RANK-FIVE-BALL-CONTACTS-AT-0628.md",
+    "sha": "17f2e668b7888f9dbf0ff87772cdd2ada40de7fe",
+    "url": "V062-RANK-FIVE-BALL-CONTACTS-AT-0628.md"
+  },
+  {
+    "file": "V063-RANK-FIVE-CONTACTS-TO-TAU34.md",
+    "sha": "1d2780559df18ee0d0ab25fb81bb9f570aa25abb",
+    "url": "V063-RANK-FIVE-CONTACTS-TO-TAU34.md"
+  },
+  {
+    "file": "V064-ANGULAR-ONLY-RANKS-EIGHT-NINE-AT-TAU34.md",
+    "sha": "1837ec5ebee782e994f7e6e8e64e6f36eb243f42",
+    "url": "V064-ANGULAR-ONLY-RANKS-EIGHT-NINE-AT-TAU34.md"
+  },
+  {
+    "file": "V066-CHI4-RANK-FIVE-CONTACT-AND-EXACT-KNOT.md",
+    "sha": "ec821da9f9b65ca9aadfef15a8213c3488117e55",
+    "url": "V066-CHI4-RANK-FIVE-CONTACT-AND-EXACT-KNOT.md"
+  },
+  {
+    "file": "V067-CHI4-COMPLETE-RANK-TEN-CONTACT-EXCLUSION.md",
+    "sha": "02b972ace831c307230c30b2bb356d29c19256f9",
+    "url": "V067-CHI4-COMPLETE-RANK-TEN-CONTACT-EXCLUSION.md"
+  },
+  {
+    "file": "V069-CHI4-RANK-SIX-CONTACT-EXCLUSION.md",
+    "sha": "69fcaffda21dcba71d7292978069ce94e5f4b6d8",
+    "url": "V069-CHI4-RANK-SIX-CONTACT-EXCLUSION.md"
+  },
+  {
+    "file": "T095-RANK-SIX-SEVEN-CONTACTS-TO-TAU34.md",
+    "sha": "2624f38e91943fdfd941d78be1a80c884404fd3b",
+    "url": "T095-RANK-SIX-SEVEN-CONTACTS-TO-TAU34.md"
+  },
+  {
+    "file": "V060-FROZEN-KNOT-ANGULAR-COMPARISON-RANK-FOUR.md",
+    "sha": "49984010aa9edd7265a65c49d1b8b944e7b79a1b",
+    "url": "V060-FROZEN-KNOT-ANGULAR-COMPARISON-RANK-FOUR.md"
+  },
+  {
+    "file": "V065-CHI4-RANK-FIVE-SIGNED-LONG-POLE-BOUND.md",
+    "sha": "992625e065c9696829c0c9cbe30e0fabebf17d32",
+    "url": "V065-CHI4-RANK-FIVE-SIGNED-LONG-POLE-BOUND.md"
+  },
+  {
+    "file": "V062-rational-sign-replay.md",
+    "sha": "f1234ed8155c33e3206e3ea663e2b9b8ff732367",
+    "url": "V062-rational-sign-replay.md"
+  },
+  {
+    "file": "V063-rational-sign-replay.md",
+    "sha": "3b36473337ebdde832e86e55153d5a471354b645",
+    "url": "V063-rational-sign-replay.md"
+  },
+  {
+    "file": "V064-rational-sign-replay.md",
+    "sha": "f65a5469c602e2d22f7370b78aebf0eb94776192",
+    "url": "V064-rational-sign-replay.md"
+  },
+  {
+    "file": "V066-rational-sign-replay.md",
+    "sha": "a1c0009f5de942517093860b63d607da2b6d71ab",
+    "url": "V066-rational-sign-replay.md"
+  },
+  {
+    "file": "V067-rational-sign-replay.py",
+    "sha": "ad26cce75f696b812448786966a796ff6d6811e9",
+    "url": "V067-rational-sign-replay.py",
+    "archive_file": "V067-rational-sign-replay.original.py"
+  },
+  {
+    "file": "V069-rational-sign-replay.py",
+    "sha": "f0d2e5146d7a4f3da5b5ab2b56f4b336e467be8b",
+    "url": "V069-rational-sign-replay.py",
+    "archive_file": "V069-rational-sign-replay.original.py"
+  },
+  {
+    "file": "T095-rational-sign-replay.py",
+    "sha": "607411212e53bc01a0cb75997ae41b8b70223d79",
+    "url": "T095-rational-sign-replay.py",
+    "archive_file": "T095-rational-sign-replay.original.py"
+  },
+  {
+    "file": "V065-rational-sign-replay.md",
+    "sha": "facb62fd1266f257b56b0df79d8e4f6646e72f26",
+    "url": "V065-rational-sign-replay.md"
+  },
+  {
+    "file": "T093-rational-sign-replay.py",
+    "sha": "40ace747015fda2fe5d3d98a71512e40323dd204",
+    "url": "T093-rational-sign-replay.py",
+    "archive_file": "T093-rational-sign-replay.original.py"
+  },
+  {
+    "file": "T094-rational-sign-replay.py",
+    "sha": "3f3956edb4f00cc88cebb9b8a6ca71e9f980939b",
+    "url": "T094-rational-sign-replay.py",
+    "archive_file": "T094-rational-sign-replay.original.py"
+  },
+  {
+    "file": "R099-rational-shifted-price-replay.py",
+    "sha": "92f2fb6b040905a349b56b5c5952d9488d54f9b7",
+    "url": "R099-rational-shifted-price-replay.py"
+  },
+  {
+    "file": "R080-LOWER-ARC-RANK-FOUR-FIVE-SIX-SEVEN-SUPPORT.md",
+    "sha": "f75a215a46c0eacfe5e736bb46e07216e91ca00a",
+    "url": "R080-LOWER-ARC-RANK-FOUR-FIVE-SIX-SEVEN-SUPPORT.md"
+  },
+  {
+    "file": "R081-SUPPLEMENTARY-POLAR-RADIUS-BOUNDS.md",
+    "sha": "e922cb340c395d1cc0ee9aa082339f79db013e3a",
+    "url": "R081-SUPPLEMENTARY-POLAR-RADIUS-BOUNDS.md"
+  },
+  {
+    "file": "R082-RANK-FOUR-LONG-SUPPORT-TO-06665.md",
+    "sha": "bd19feecc1dd8e5e469cf4eabab7cce7b2572eea",
+    "url": "R082-RANK-FOUR-LONG-SUPPORT-TO-06665.md"
+  },
+  {
+    "file": "R083-LOW-PRESSURE-RANKS-FIVE-TO-SEVEN-SUPPORT.md",
+    "sha": "62a76fd54487ba9c4070dc1edba0cbf583cc825d",
+    "url": "R083-LOW-PRESSURE-RANKS-FIVE-TO-SEVEN-SUPPORT.md"
+  },
+  {
+    "file": "R085-RANK-FOUR-BALL-ARC-SUPPORT.md",
+    "sha": "99e05312fccc83f6c099a42ece7577afeba7496d",
+    "url": "R085-RANK-FOUR-BALL-ARC-SUPPORT.md"
+  },
+  {
+    "file": "R086-BALL-ARC-LONG-SUPPORT-RANKS-10-13.md",
+    "sha": "9e9e1e0433d8c25739c3cfeb6aaa1c119bfcf3ef",
+    "url": "R086-BALL-ARC-LONG-SUPPORT-RANKS-10-13.md"
+  },
+  {
+    "file": "R087-BALL-ARC-LOW-PRESSURE-POLES-RANKS-FIVE-TO-NINE.md",
+    "sha": "fe8b9167f11d8b86e0d91eff8e24382b35f970f3",
+    "url": "R087-BALL-ARC-LOW-PRESSURE-POLES-RANKS-FIVE-TO-NINE.md"
+  },
+  {
+    "file": "R088-REFINED-LONG-SUPPORT-RANKS-FIVE-TO-SEVEN.md",
+    "sha": "2d3edae41b26e8d7f51c2d14f4d3d6c7e150e26d",
+    "url": "R088-REFINED-LONG-SUPPORT-RANKS-FIVE-TO-SEVEN.md"
+  },
+  {
+    "file": "V057-RANK-FOUR-DISK-CONTACTS-TO-TAU23.md",
+    "sha": "cf40f0b7ab827e20fc31bf2693850779b93b97e5",
+    "url": "V057-RANK-FOUR-DISK-CONTACTS-TO-TAU23.md"
+  },
+  {
+    "file": "R077-RANK-FIVE-SIX-SEVEN-CIRCUMRADIUS.md",
+    "sha": "cbb3afed639263f25f6280d5063fca6b95d1e4d1",
+    "url": "R077-RANK-FIVE-SIX-SEVEN-CIRCUMRADIUS.md"
+  },
+  {
+    "file": "R079-LOWER-DISK-ARC-LONG-POLE-BOUNDS.md",
+    "sha": "9dee600e615487415501e5b4b60d81deb347d862",
+    "url": "R079-LOWER-DISK-ARC-LONG-POLE-BOUNDS.md"
+  },
+  {
+    "file": "R088-rational-support-replay.js",
+    "sha": "3d3bb9423cc4ed51ec6899a2a0def46e266bc1b2",
+    "url": "R088-rational-support-replay.js"
+  },
+  {
+    "file": "R089-SHORT-POLES-ON-THE-BALL-ARC-SHOULDER.md",
+    "sha": "9fcaac7b930a9375c5213d214a96712172db10f1",
+    "url": "R089-SHORT-POLES-ON-THE-BALL-ARC-SHOULDER.md"
+  },
+  {
+    "file": "R089-rational-short-pole-replay.js",
+    "sha": "d2d1573cc6780fe178ba09c73c7a826e6105f05c",
+    "url": "R089-rational-short-pole-replay.js"
+  }
+]

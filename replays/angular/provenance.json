@@ -1,0 +1,108 @@
+{
+  "source_commit": "base-edition",
+  "source_root": "src/",
+  "originals": [
+    {
+      "file": "G170-JOINT-GAUSS-AND-ANGULAR-DERIVATIVE.md",
+      "sha256": "7860672fb239dda9af98727eb872110afb453f1122b4e7c7c2759078fa6cf142",
+      "remote_git_blob_sha": "be76eb74a00dab79a25c47d5bf35b078a7d533a0",
+      "retrieval": "source archive"
+    },
+    {
+      "file": "G170-replay.py",
+      "sha256": "28a36a9a203a4933b06e01e8c68a136abb41ed77b4bc79b767ee37d4cf06853e",
+      "remote_git_blob_sha": "fdf36ae2f56796cf5eaa424e121389feeb7fee05",
+      "retrieval": "source archive"
+    },
+    {
+      "file": "G173-DIRECTIONAL-CODAZZI-CONTRACTION.md",
+      "sha256": "416a848a7855ce1eb6faedd1a63fe6bb6cf7b76093d8de5cd1eb6143dc3b5bb6",
+      "remote_git_blob_sha": "4ff4576bd17fe1532fc2d3e2ed92dd3c8e8a9713",
+      "retrieval": "source archive"
+    },
+    {
+      "file": "G173-replay.py",
+      "sha256": "06f82fdc99d5a51300376024dc23261b9827a6bc967546ad449433d654504bbe",
+      "remote_git_blob_sha": "9985ee248117afad7be71e8a8adcb1b1965a7334",
+      "retrieval": "source archive"
+    },
+    {
+      "file": "R180.py",
+      "sha256": "122cd261266fe78efbd489c30ee74aa577281f3f750de0f3ee7d95e3513b72e6",
+      "remote_git_blob_sha": null,
+      "retrieval": "shared src copy"
+    },
+    {
+      "file": "R184.py",
+      "sha256": "656c7e7e1027d085eadfcce9d840e4f9b96ab2709fa7a07a7156876210cd2fc5",
+      "remote_git_blob_sha": null,
+      "retrieval": "shared src copy"
+    },
+    {
+      "file": "R184a-replay.js",
+      "sha256": "b3b1cfaa90a304701841fbe64b28e3738213baabacf4de9ccbdb66cb4643dd15",
+      "remote_git_blob_sha": null,
+      "retrieval": "shared src copy"
+    },
+    {
+      "file": "R269.py",
+      "sha256": "1426c856d833581f7fb274030d6c10659b7f6f2dde8b72d75271e72d82936860",
+      "remote_git_blob_sha": null,
+      "retrieval": "shared src copy"
+    },
+    {
+      "file": "S98zzp-replay.js",
+      "sha256": "ff1b6f92d89c616f31bc9e20455ad577d0a5fd0e41c104b6ed32089be2205e1f",
+      "remote_git_blob_sha": null,
+      "retrieval": "shared src copy"
+    },
+    {
+      "file": "S98zzr-replay.js",
+      "sha256": "186508227e0491890816122ebd3c8a4073166ea337c56b4cf3c73d28fd166934",
+      "remote_git_blob_sha": null,
+      "retrieval": "shared src copy"
+    },
+    {
+      "file": "S98zzt-replay.js",
+      "sha256": "9b74432a709d711286a3b51493a01fe9fce62a7906af342288d91708af19a545",
+      "remote_git_blob_sha": null,
+      "retrieval": "shared src copy"
+    },
+    {
+      "file": "R240.md",
+      "sha256": "b2b06bf8b2f1641da4888b8334b5769132a8fbebcdd9812e6021dc82f1f58d97",
+      "remote_git_blob_sha": "63e6a8d1184f0850f3dfbeac308325cb21bc8954",
+      "retrieval": "source archive"
+    },
+    {
+      "file": "B158-ties.cjs",
+      "sha256": "4be4e59e5f0d8a6c9d6a19b3ffe893db871e8b504f8661f3a81e5fe9af40552d",
+      "remote_git_blob_sha": "1788bae757412d86e5853566ed3180a98db80c4f",
+      "retrieval": "source archive"
+    },
+    {
+      "file": "R187.md",
+      "sha256": "244cfeae2de2f458db3ff7847dc5d7156ae71bcd3c1262a5d9bff2c1e2300a40",
+      "remote_git_blob_sha": "2e6f191636fb9131a7afa7a9a8babf8084e60750",
+      "retrieval": "source archive"
+    },
+    {
+      "file": "R187.py",
+      "sha256": "19c196695af82f9dcff71b8a9be518afde4901f4de369715c32cc7f74ebe7384",
+      "remote_git_blob_sha": "dcaeb23fa3f37f848b2f36e40cb1afadf9c91c9b",
+      "retrieval": "source archive"
+    },
+    {
+      "file": "R238.md",
+      "sha256": "0e8e3acfe72d20b244a87ac5545f1e3cbd9d8c39e0014203992ab434ee1c7006",
+      "remote_git_blob_sha": "0ff193e071f6764d7113354b14e251285573067e",
+      "retrieval": "source archive"
+    },
+    {
+      "file": "R241.md",
+      "sha256": "702e37dfdb5b25f87357f9f24f664227769ec2f776a08d7e1997b537094b26f7",
+      "remote_git_blob_sha": "b8a52ce34fedb164000b06264734f700287dc6b5",
+      "retrieval": "source archive"
+    }
+  ]
+}

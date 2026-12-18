@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "replays/outer1/V057-replay.py", line 134, in <module>
+    check(strip, row, list(map(q, lower)))
+  File "replays/outer1/V057-replay.py", line 66, in check
+    tab[i] = min(tab[i], min((aa * dJ / (bb * dp) for aa, bb in zip(pB, JB))))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "replays/outer1/V057-replay.py", line 66, in <genexpr>
+    tab[i] = min(tab[i], min((aa * dJ / (bb * dp) for aa, bb in zip(pB, JB))))
+                              ~~~~~~~~^~~~~~~~~~~
+  File "flint/types/fmpz.pyx", line 311, in flint.types.fmpz.fmpz.__truediv__
+flint.utils.flint_exceptions.DomainError: fmpz division is not exact

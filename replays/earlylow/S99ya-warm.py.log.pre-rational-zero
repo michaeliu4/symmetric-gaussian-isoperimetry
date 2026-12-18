@@ -1,0 +1,29 @@
+0.347 1.075 701 15 0.022183374665767655 3.3320208293919344e-05
+0.347 1.08 598 14 0.041056500903794695 0.00013714328636580243
+0.347 1.085 522 13 0.02724610620129724 3.2202079072985275e-05
+0.347 1.09 493 13 0.020951367799103324 5.273263981755264e-05
+0.347 1.1 446 12 0.0530343872332357 9.01059024816294e-05
+0.347 1.12 294 11 0.05468302191707424 0.0001065733634801183
+0.347 1.14 226 10 0.03986523025328839 6.953247351464545e-05
+0.347 1.16 190 10 0.11868075188219387 0.0008683377633714264
+Traceback (most recent call last):
+  File "replays/earlylow/S99ya-warm.py", line 148, in <module>
+    n,l,A,J=run(*map(q,[a,b,p,t,m,B,u,v,j,y]));print(p,m,n,l,float(A),float(J))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "replays/earlylow/S99ya-warm.py", line 139, in run
+    y,z=[run(*box,m,B,U,V,J0,Y,dep+1) for box in (lhs,rhs)]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "replays/earlylow/S99ya-warm.py", line 139, in run
+    y,z=[run(*box,m,B,U,V,J0,Y,dep+1) for box in (lhs,rhs)]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "replays/earlylow/S99ya-warm.py", line 139, in run
+    y,z=[run(*box,m,B,U,V,J0,Y,dep+1) for box in (lhs,rhs)]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  [Previous line repeated 6 more times]
+  File "replays/earlylow/S99ya-warm.py", line 130, in run
+    A,J=check(a,b,p,t,m,B,*param)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "replays/earlylow/S99ya-warm.py", line 101, in check
+    E=q(.85)*F*z0*z0+min(D*cost,D0*cost)+q(.16)*min(m*p*YT,B*t*YT)
+      ~~~~~~~~^~~
+TypeError: unsupported operand type(s) for *: 'flint.types.fmpq.fmpq' and 'float'

@@ -1,0 +1,8 @@
+disc 36615.98790700381
+disc 24992.233485323202
+disc 52300.0
+Traceback (most recent call last):
+  File "replays/midlow/bootstrap15/biased_mean.py", line 11, in <module>
+    assert S.factor(f.subs(r,1))==(p-1)**2*(11-9*p)/20
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

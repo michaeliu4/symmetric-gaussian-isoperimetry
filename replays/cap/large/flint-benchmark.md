@@ -1,0 +1,2 @@
+A separate FLINT API adaptation was tested for speed only. Its first completed R291 row reproduced the original exactly, but it was slower with propagated fmpz integers and was stopped. It is not used as proof evidence. The original Fraction queue remains unchanged.
+A variant converting floor/ceiling outputs back to native integers matched all five completed short R291 rows but was still slower under current load, and was stopped. Neither FLINT benchmark is proof evidence.

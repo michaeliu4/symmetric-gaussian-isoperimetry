@@ -1,0 +1,5 @@
+# R230a. Raised support origin for the tail
+
+Use the assertion, parameters, profiles and argument of R230, but replace .20 with .22 **only in the origin of the blend**, hence use \(\beta=\operatorname{clip}((z-.22)/(\theta-.22),0,1)\). Thus the shifted coordinate used in the proof for \(z\le\theta\) becomes \(Z=.22+.74\beta\). The beam \(z\le.22\) still admits the adverse replacement \(Z=.22\), since \(xz-a\ge0\), the displacement at fixed \(\theta\) is the product of \(\theta-z\) and \(xz-a\), and its derivative \((\theta-2z)x+a\) is nonnegative there. Use the same coefficient boxes with first left endpoint .22 instead of .20. All the required Bernstein coefficients are nonnegative; those of t-index at least 2 exceed .000015 on the first half, .00076 on the second. Hence (230.1) is retained.
+
+One arithmetic detail in R230 is harmless: strictly the bound upon a signed term with coefficient \(C-\gamma/2\) is obtained by increasing that coefficient to .58 before bounding its integral, not interchanging integrand bounds in case of a negative coefficient. In the intended R179 use both coefficients are positive.

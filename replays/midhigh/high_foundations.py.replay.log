@@ -1,0 +1,11 @@
+T223 two-parity cancellation identity passed
+T223 harmonic completion identity passed
+T225 r substitution identity passed
+V231 support-shift quadratic identity passed
+V234 odd cross identity passed
+V235 complete parity/free-line dual identity passed
+T230 inverse-shell subtraction identity passed
+V233 interior chord: remaining coefficient times zero first moment (-g*lam*tt**2*zz + 2*g*lam*tt*y**2 - 2*g*lam*tt*y*zz + lam*tt**2*y**2 - 2*lam*tt*y**3 + 2*lam*tt*y**2*zz)/y**2
+T229 endpoint factor identity passed
+T231 delta cancellation and h/v signs identity passed
+ALL SYMBOLIC IDENTITIES PASSED

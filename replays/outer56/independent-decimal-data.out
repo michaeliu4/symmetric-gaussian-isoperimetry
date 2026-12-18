@@ -1,0 +1,1 @@
+8306 decimal literals have exactly the same rational value after the original str(float) conversion.

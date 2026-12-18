@@ -1,0 +1,10 @@
+{
+  "script": "V243-exact-flint-cached.py",
+  "exit_code": 0,
+  "rows": 35,
+  "leaves": 13358,
+  "max_depth": 15,
+  "displayed_min_A": 0.0024269823282271736,
+  "displayed_min_Schur": 1.2111166232632514e-05,
+  "sha256": "7ed90c5a820ba329643d2fd03122d982f0fd0b87f58d5df7e7a008cd456258bc"
+}

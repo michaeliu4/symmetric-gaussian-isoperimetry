@@ -1,0 +1,117 @@
+{
+  "platform": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "compiler": {
+    "command": [
+      "/usr/bin/c++",
+      "--version"
+    ],
+    "exit": 0,
+    "seconds": 0.0868549169972539,
+    "stdout": "Apple clang version 16.0.0 (clang-1600.0.26.6)\nTarget: arm64-apple-darwin24.6.0\nThread model: posix\nInstalledDir: toolchain/usr/bin\n",
+    "stderr": ""
+  },
+  "header_sha256": "5a0dac7fc76ccf3dea818da64ccb07439e53cc7e2936eae17d9f280c434a5228",
+  "flags": [
+    "-std=c++20",
+    "-O3",
+    "-ffp-contract=off",
+    "-fno-fast-math",
+    "-frounding-math",
+    "-ftrapping-math"
+  ],
+  "compile": {
+    "command": [
+      "/usr/bin/c++",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-frounding-math",
+      "-ftrapping-math",
+      "replays/guard/probe.cpp",
+      "-o",
+      "replays/guard/runs/self-test/guarded"
+    ],
+    "exit": 0,
+    "seconds": 0.33419320800021524,
+    "stdout": "",
+    "stderr": ""
+  },
+  "checks": [
+    {
+      "command": [
+        "replays/guard/runs/self-test/guarded"
+      ],
+      "exit": 0,
+      "seconds": 0.25909124999816413,
+      "stdout": "",
+      "stderr": "AFFINE_GUARD {\"environment_ok\":true,\"invalid\":false,\"division_by_zero\":false,\"overflow\":false,\"certificate_exit\":0}\n",
+      "pass": true
+    },
+    {
+      "command": [
+        "replays/guard/runs/self-test/guarded",
+        "overflow"
+      ],
+      "exit": 86,
+      "seconds": 0.002899999999499414,
+      "stdout": "",
+      "stderr": "AFFINE_GUARD {\"environment_ok\":true,\"invalid\":false,\"division_by_zero\":false,\"overflow\":true,\"certificate_exit\":0}\n",
+      "pass": true
+    },
+    {
+      "command": [
+        "replays/guard/runs/self-test/guarded",
+        "invalid"
+      ],
+      "exit": 86,
+      "seconds": 0.0018815000003087334,
+      "stdout": "",
+      "stderr": "AFFINE_GUARD {\"environment_ok\":true,\"invalid\":true,\"division_by_zero\":false,\"overflow\":false,\"certificate_exit\":0}\n",
+      "pass": true
+    },
+    {
+      "command": [
+        "replays/guard/runs/self-test/guarded",
+        "zero"
+      ],
+      "exit": 86,
+      "seconds": 0.001892917000077432,
+      "stdout": "",
+      "stderr": "AFFINE_GUARD {\"environment_ok\":true,\"invalid\":false,\"division_by_zero\":true,\"overflow\":false,\"certificate_exit\":0}\n",
+      "pass": true
+    },
+    {
+      "command": [
+        "replays/guard/runs/self-test/guarded",
+        "rounding"
+      ],
+      "exit": 86,
+      "seconds": 0.0016046660020947456,
+      "stdout": "",
+      "stderr": "AFFINE_GUARD {\"environment_ok\":false,\"invalid\":false,\"division_by_zero\":false,\"overflow\":false,\"certificate_exit\":0}\n",
+      "pass": true
+    }
+  ],
+  "fast_math_compile": {
+    "command": [
+      "/usr/bin/c++",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-frounding-math",
+      "-ftrapping-math",
+      "-ffast-math",
+      "replays/guard/probe.cpp",
+      "-o",
+      "replays/guard/runs/self-test/must-not-build"
+    ],
+    "exit": 1,
+    "seconds": 0.04753208300098777,
+    "stdout": "",
+    "stderr": "In file included from replays/guard/probe.cpp:1:\nreplays/guard/environment.hpp:9:2: error: \"The affine guard forbids fast-math and finite-math-only compilation.\"\n    9 | #error \"The affine guard forbids fast-math and finite-math-only compilation.\"\n      |  ^\nreplays/guard/environment.hpp:11:14: error: '#pragma STDC FENV_ACCESS ON' is illegal when precise is disabled\n   11 | #pragma STDC FENV_ACCESS ON\n      |              ^\n2 errors generated.\n"
+  },
+  "pass": true
+}

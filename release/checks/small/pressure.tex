@@ -1,0 +1,1167 @@
+\section{Excluding contacts of pressure at most one quarter}\label{pr-section}
+
+\begin{proposition}[Small pressures]\label{pr-exclusion}
+At a positive maximum as in Proposition~\ref{assembly}, the magnitude
+$b$ of the pressure satisfies $b>1/4$.
+\end{proposition}
+
+Suppose to the contrary that $0<b\le1/4$. We use the same minimizing
+factor throughout. The exterior integral first bounds the distance of
+its normal from a multiple of position. A fit by a constant matrix then
+isolates the directions in which this distance is costly. The fourth
+moments in these directions will require more energy than stability
+permits. The detailed estimates used in the proof are in the accompanying
+files, identified in Section~\ref{pr-evidence}. In particular $S_j$
+denotes \texttt{S-OPTION-}$j$.
+
+\subsection{Hypotheses at the contact}\label{pr-contact}
+Let $m$ denote the mass of the minimizer and $w=\tau_k$ the mass of the
+competing cylinders. We record the three inputs to the comparison.
+\begin{enumerate}
+\item\label{pr-hyp-core}
+The compact symmetric convex factor has smooth boundary in $\R^n$,
+with $d=n-1$, position $Y$, outer normal $\nu$, positive tangent
+shape $A=\diff\nu$, and $\Pi=I-\nu\nu^\top$. Extend $A$ by zero on
+$\nu$. Set $u=Y\cdot\nu$, $q=|A|^2$ and use Gaussian surface probability
+for $\E$. By Section~\ref{sec:assembly} and stationarity,
+\begin{equation}\label{pr-stability}
+ \tr A=u-b,\qquad
+ \mathcal Q(f)=\E|\nabla f|^2-\E[(1+q)f^2]\ge0
+ \quad(f\text{ even},\ \E f=0).
+\end{equation}
+The factor remains minimizing after adjoining a Gaussian coordinate,
+so \eqref{spare} also holds.
+\item\label{pr-hyp-knot}
+The contact theorem in Section~7 of the main paper gives
+$1/2<w<m<\tau_8$, $k\ge9$, $n\ge k+1$, $R<\E u$ and
+$k<1+R(R-b)<k+1$. Its pressure bracket, the knot bounds in
+Appendix~A of the main paper and the trace bound give
+% Main paper: insert number of the all-rank lemma here.
+\begin{equation}\label{pr-knot}
+ \frac1{\sqrt k}<b<\frac{1+.413/k}{\sqrt k},
+ \qquad \frac b2\le a:=\frac1{\E u}< x_*:=\frac1R<b.
+\end{equation}
+Indeed $R(R-b)>k-1$ gives $R>\sqrt k$. For the lower bound on $a$,
+put $B=ab$, $Q=\E q$. The support equation below gives $Q\le1-B$.
+Taking the trace in \eqref{r27} gives $(d+3)B\le3-Q$, while
+$da^2 Q\ge(1-B)^2$. Hence $a/b\ge(1-B)^2/[Q(3-3B-Q)]\ge1/2$.
+\item\label{pr-hyp-exterior}
+With the function $D(x,b)$ of Lemma~\ref{lem:debit}, the shared
+hazard and the exterior normal coordinates give
+\begin{equation}\label{pr-hazard}
+ D(x_*,b)=\frac{1-m}{I(m)}=\frac{1-w}{J(w)}
+ =\E\int_0^\infty e^{-bz-z^2/2}
+       \prod_i(1+z\kappa_i)e^{-z\kappa_i}\,\diff z ,
+\end{equation}
+where $\kappa_i$ are the principal curvatures.
+\end{enumerate}
+
+Write $\mathcal L=-\Delta+Y^\top_{\rm tan}\nabla$ for the positive drift
+operator, where $Y_{\rm tan}=\Pi Y$. The identities
+$\mathcal L Y=Y-b\nu$, $\mathcal L\nu=q\nu$,
+$\mathcal L u=(q-1)u+b$ follow by differentiating and using
+\eqref{pr-stability}. With $p=au$, $P=p-1$, $v=\E P^2$ they imply
+$\mathcal Q(P)=\Lambda-2v\ge0$, where $\Lambda=1-B-Q$.
+Since $\E|Y|^2=d+b/a$, we have
+\begin{equation}\label{pr-defect}
+ D:=\E|\nu-aY|^2=da^2+B-1>0,\qquad
+ \eps=b^2D,\qquad y=a/b\in[1/2,1).
+\end{equation}
+Indeed $D=0$ would give a sphere of radius $1/a$, contrary to
+\eqref{pr-hazard} and strict increase of $D(x,b)$ in $x$. In what
+follows $D$ without arguments always denotes this defect. Set
+\[
+ s=\sqrt q,\quad \theta=\tr(A^3)/q,\quad
+ \Theta=\tr A(A-a\Pi)^2,\quad T=\E\Theta/b,\quad t=T/D .
+\]
+Also $T>0$, since $\Theta=0$ everywhere would force all the
+principal curvatures to equal $a$.
+
+\subsection{The two angular estimates}\label{pr-gauss}
+The same Codazzi identity controls the variation of the curvatures and
+the cost of adding a normal column to $A$. We give the constants here
+because they are used before any restriction on $d$.
+
+\begin{lemma}[Gauss and angular derivative]\label{pr-angular}
+Let $\alpha=A/s$, $\chi=\tr\alpha^3$, $W=\alpha+\chi\nu\nu^\top$,
+$K=|\nabla^\Sigma A|^2-|\nabla s|^2$ and
+$G_0=|A^2-\theta A|^2$. For the intrinsic derivative in $K$ and the
+ambient matrix derivative of $W$,
+\begin{equation}\label{pr-prices}
+ \E G_0\le .62\,\E K,\qquad
+ \E q|\nabla W|^2\le (1+153/95)\E K\le2.611\,\E K .
+\end{equation}
+\end{lemma}
+\begin{proof}
+In a principal frame let $a_i=\kappa_i/s$, $C_{ijl}=\nabla_i^\Sigma A_{jl}$
+and $g_i=\partial_i s=\sum_j a_j C_{ijj}$. The tensor $C$ is symmetric
+in all three slots. Then
+\begin{align}
+ \E G_0&=-\E\mathcal P,\label{pr-comm}\\
+ \mathcal P&=\sum_{ijl}[a_j(a_i+a_l)-a_l^2]C_{ijl}^2
+ -\sum_i g_i^2-2\sum_i g_i\left(a_i\sum_j a_j^2 C_{ijj}-a_i^2g_i\right).
+ \notag
+\end{align}
+Here is a derivation. Write $\operatorname{div}_\gamma$ for the
+intrinsic Gaussian divergence. For symmetric tangent tensors $H,L$
+integrate
+\[
+ \frac{\nabla_j H_{il}\nabla_l L_{ij}
+ -(\operatorname{div}_\gamma H)_i(\operatorname{div}_\gamma L)_i}{q}
+\]
+with repeated indices summed. Integrating off $H$ gives the commutator
+$-q^{-1}H_{il}[(\nabla_j-Y_{{\rm tan},j}),\nabla_l]L_{ij}$ and the
+weight term
+\[
+ \frac{\partial_j q}{q^2}
+ [H_{il}\nabla_lL_{ij}-H_{ij}(\operatorname{div}_\gamma L)_i].
+\]
+Subtract the expression for $(H,L)=(A^3,A)$ from that for
+$(A^2,A^2)$. In the commutator the terms on the contracted slot and
+the drift derivative cancel because $HL=A^4$ in both cases. The
+Gauss equation on the other slot gives
+$q^{-1}\sum_{ij}\kappa_i\kappa_j
+ (\kappa_i^2\kappa_j^2-\kappa_i^3\kappa_j)=-G_0$.
+Use $\operatorname{div}_\gamma A=0$,
+$\operatorname{div}_\gamma A^2=\nabla q/2$ and
+$\nabla_j(A^2)_{il}=(\kappa_i+\kappa_l)C_{jil}$. Moving the weight
+term to the left yields \eqref{pr-comm}, after symmetrization.
+The tangent, mixed and normal slots of $\nabla W$ give respectively
+$K,2G_0,q|\nabla\chi|^2$ after multiplication of the squares by $q$.
+
+It thus suffices to prove
+\begin{equation}\label{pr-twosigns}
+ c_1 K+\omega\mathcal P-\delta q|\nabla\chi|^2\ge0,\qquad
+ (c_1,\omega,\delta)=(.62,1,0),\ (153/95,2,1).
+\end{equation}
+For distinct indices the averaged coefficient in $\mathcal P$ is
+at least $-1/3$ since $\sum a_i^2=1$. Group the remaining terms by
+their singleton index $i$, including $iii$ in that group. Locally put
+\[
+ t_0=a_i,\quad h^2=1-t_0^2,\quad v_0=C_{iii},\quad
+ r_j=a_j,\quad v_j=C_{ijj}\ (j\ne i),\quad
+ R_1=\sum_{j\ne i} r_jv_j,\quad Z_1=\sum_{j\ne i}r_j^2v_j .
+\]
+Set $D_1=3c_1-\omega t_0^2$, $L_1=c_1+\omega(1-2t_0^2)$,
+$N_1=t_0(L_1+\omega t_0^2)$. Substitution gives the block
+\begin{align*}
+ &c_1h^2v_0^2-2v_0(N_1R_1+\omega t_0^2 Z_1)
+ +\sum_{j\ne i}(D_1+4\omega t_0r_j)v_j^2-L_1R_1^2-2\omega t_0R_1 Z_1\\
+ &\hspace{22mm}{}-9\delta[t_0(t_0-\chi)v_0+Z_1-\chi R_1]^2 .
+\end{align*}
+For $h=0$ this is nonnegative. Otherwise use the probabilities
+$r_j^2/h^2$, dropping the nonnegative terms with $r_j=0$. Send
+$(r_j,v_j/r_j)$ to the endpoints $0,h$ in its first coordinate,
+preserving its mean and keeping the second coordinate fixed. Replacing
+the second coordinate by its conditional means $l_0,l_1$ can only
+decrease the positive sum, whose weight is affine. With $w$ the
+probability at $h$, the unchanged quantities are
+\[
+ \chi=t_0^3+wh^3,\quad R_1=h^2[(1-w)l_0+wl_1],\quad Z_1=h^3wl_1 .
+\]
+Thus after division by $h^2$ the matrix in
+$(v_0,\sqrt{1-w}\,l_0,\sqrt w\,l_1)$ is
+\[
+ \begin{pmatrix}
+ A_1&\sqrt{1-w}\,B_1&\sqrt w\,E_1\\
+ \sqrt{1-w}\,B_1&F_1&\sqrt{w(1-w)}\,J_1\\
+ \sqrt w\,E_1&\sqrt{w(1-w)}\,J_1&H_1
+ \end{pmatrix}.
+\]
+Writing $f=t_0(t_0-wh)$, $l=h-\chi$, its entries are
+\begin{align*}
+ A_1&=c_1-9\delta h^2f^2,& B_1&=-N_1+9\delta h^2 f\chi,\\
+ E_1&=-N_1-\omega t_0^2h-9\delta h^2fl,&
+ F_1&=D_1-(1-w)h^2(L_1+9\delta\chi^2),\\
+ J_1&=-h^2(L_1+\omega t_0h-9\delta\chi l),&
+ H_1&=D_1+4\omega t_0h-wh^2(L_1+2\omega t_0h+9\delta l^2).
+\end{align*}
+
+For the first triple in \eqref{pr-twosigns} put $z=t_0^2$, $j=t_0h$,
+$a_0=c_1+h^2+zh^4/c_1$, $e=1+j^2/c_1$ and $D_2=D_1+4j$.
+Eliminating $v_0$ leaves diagonal entries
+$D_1-(1-w)a_0$, $D_2-w(a_0+2ej+zj^2/c_1)$ and off-diagonal
+$-\sqrt{w(1-w)}(a_0+ej)$. Now $D_1-a_0=2c_1-1-zh^4/c_1>0$
+by $zh^4\le4/27$. Also $e<1.404$, $j\le1/2$ and $D_1\ge.86$, so
+\[
+ 4-2e>zj/c_1,\qquad (4-2e)D_1>e^2 j .
+\]
+Hence the diagonal entries dominate $wD_1,(1-w)D_2$ and
+$D_1D_2\ge(a_0+ej)^2$. This proves the first sign.
+
+For the second triple let $P_*$ be the determinant, $r=t_0/h$ and
+$M_*=1+r^2$. The following small polynomial check is T253. Expand
+\[
+ \frac{95^3}{4} M_*^5 P_*=\sum_{i=0}^3 w^i(1-w)^{3-i}P_i(r).
+\]
+For clarity, the coefficients are obtained by the determinant formula
+\[
+ A_1(F_1H_1-w(1-w)J_1^2)-(1-w)B_1^2H_1-w E_1^2F_1
+       +2w(1-w)B_1E_1J_1 .
+\]
+Putting $h=M_*^{-1/2}$ gives a cubic in $w$ after cancellation.
+The exact expansion and the following coefficient checks are in
+\path{replays/low/independent_checks.py}.
+\begin{itemize}
+\item $P_0=M_*(459+760r+269r^2)
+ (4437z^3+16965z^2/2-865z/4+15/8)$, $z=r^2-3/2$.
+For $z\le0$ the cubic and quadratic together are nonnegative.
+For $z\ge0$ drop the cubic and use the negative discriminant.
+\item The only negative monomials of $P_1$ are
+$-5675395r^7-2004905r^8$. In $P_2$ they are
+$-834030r^2-4432630r^8$. Replacing $r^7,r^8$ in the former by
+$(2r^6+r^9)/3,(r^6+2r^9)/3$, and $r^2,r^8$ in the latter by
+$(r+r^3)/2,(r^7+r^9)/2$, gives lower polynomials with nonnegative
+coefficients and positive constant terms.
+\item For $r>0$ put $v_1=r+1/r-2$. Then
+\[
+ \frac{P_3}{r^4(459+269r^2)}
+ =115072+131439v_1+159878v_1^2+50031v_1^3+4437v_1^4 .
+\]
+At $r=0$ its original constant term is $459\cdot4437$.
+\end{itemize}
+Thus the determinant is positive on the connected parameter set
+$r\ge0$, $0\le w\le1$. The matrix starts at
+$\diag(c_1,2c_1-2,3c_1)$ at $(0,0)$, so it stays positive definite.
+Integration of \eqref{pr-twosigns} proves \eqref{pr-prices}.
+\end{proof}
+
+\subsection{Stability, regression and the shared error}\label{pr-identities}
+In matrix formulas $:$ is the Frobenius product, $|\cdot|$ its norm
+and $\|\cdot\|$ the operator norm. Introduce
+\begin{align*}
+ M&=\E A,& N&=\E\nu\nu^\top,& Z&=\E A^2=\E q\nu\nu^\top,\\
+ F&=\E Y\nu^\top=M+bN,& \Sigma&=\E YY^\top=I-N+bF,&
+ C_0&=N-F\Sigma^{-1}F,\\
+ J&=NF^{-1},& G&=J-aI,&
+ \mathcal R&=Z-N+bJN .
+\end{align*}
+The equalities follow by pairing the drift equations.
+The matrices $F,N,\Sigma,M$ are positive definite by the compact
+positive core assumption, and $C_0\succeq0$ is the residual covariance
+of $\nu$ after linear regression on $Y$. Put
+\[
+ c=\tr C_0,\qquad \Gamma=\Lambda+\tr\mathcal R=b\tr GFG^\top,
+ \qquad (\lambda,\gamma,\kappa)=(\Lambda,\Gamma,c)/\eps .
+\]
+
+\begin{lemma}[Three distinct odd estimates]\label{pr-odd}
+On this core the following forms are nonnegative for every odd scalar $h$,
+with $m_h=\E h\nu$:
+\begin{align}
+ \mathcal U(h)&=\E(|\nabla h|^2-h^2)+b\,m_h^\top F^{-1}m_h,
+    \label{pr-oddU}\\
+ \mathcal E_o(h)&=\E(|\nabla h|^2-qh^2).\label{pr-oddE}
+\end{align}
+In particular $\mathcal R\succeq0$. If in addition the $(d+2)$nd odd
+eigenvalue of $\mathcal L$, counting multiplicity, is greater than
+$1+\sigma$, $\sigma>0$, then
+\begin{equation}\label{pr-shift}
+ \mathcal R\succeq\sigma C_0+
+ C_0[bF^{-1}-b^2(bF+\sigma\Sigma)^{-1}]C_0\succeq\sigma C_0.
+\end{equation}
+\end{lemma}
+\begin{proof}
+If $m_h=0$, sum \eqref{pr-stability} on $h\nu_i$ to get
+$\E(|\nabla h|^2-h^2)\ge0$. For general $h$ first subtract
+$m_h^\top F^{-1}Y$ and use $\mathcal L Y=Y-b\nu$ (T244, \S1).
+Taking $h=e\cdot\nu$ gives $e^\top\mathcal R e\ge0$.
+For \eqref{pr-oddE} use instead the even speed $h(Y)t'$ on the product
+with a Gaussian coordinate $t'$ as in \eqref{spare}. This is where the
+minimization over dimensions matters.
+
+For \eqref{pr-shift}, position spans a negative $n$-plane of
+$\mathcal L-1-\sigma$ with Gram matrix $-(bF+\sigma\Sigma)$.
+By the assumed eigenvalue bound its form-orthogonal complement is
+positive. Projecting the residual $\nu-F\Sigma^{-1}Y$ off this plane
+adds $b^2C_0(bF+\sigma\Sigma)^{-1}C_0$ to its form matrix
+$\mathcal R-bC_0F^{-1}C_0-\sigma C_0$. Inverse order proves the last
+inequality (T213, \S\S1--2).
+\end{proof}
+
+For even scalars use the nonnegative form
+\[
+ \mathcal J(f)=\mathcal Q(f)+2\E f^2-B(\E f)^2
+ =\mathcal Q(f-p\E f)+2\E(f-p\E f)^2 .
+\]
+Here and below a vector or matrix argument means that the component
+forms are summed. The intrinsic Simons equation
+$\mathcal L A=(q-1)A+bA^2$ follows by substituting
+$\nabla u=A\Pi Y$ in the Codazzi formula for $\Delta A$ (T223, \S3).
+Thus $s\mathcal L s=(q-1)q+b\tr A^3-K$ and
+\begin{equation}\label{pr-ground}
+ \mathcal J(sV)=\E[q|\nabla V|^2+(b\tr A^3-K)|V|^2]-B|\E sV|^2 .
+\end{equation}
+This product rule applies to the ambient matrix $V=W$ of
+Lemma~\ref{pr-angular}. For $V=\chi-\E\theta/\E s$ use also
+$q|\nabla\chi|^2\le9(\chi^{4/3}-\chi^2)K\le4K/3$,
+by projecting $\alpha^2$ off $\alpha$ and using
+$\tr\alpha^4\le\chi^{4/3}$. These are the ground state estimates used
+in T248 and R246-affine-center. The signed identity
+\[
+ bT=\E[(A^2-\theta A):(A-a\Pi)]+\E[(\theta-a)(q-p+B)]
+\]
+follows by expansion. For $w_0=\theta-p\E\theta$ the second term is
+$\mathcal Q(P,w_0)+\E Pw_0-v\E\theta+a\Lambda$.
+Hence
+\begin{equation}\label{pr-angle-start}
+ bT\le\sqrt{.62\,\E K\,(D-\Lambda)}
+     +\sqrt{(\Lambda-3v/2)\mathcal J(\theta)}+a\Lambda .
+\end{equation}
+The two terms in the last Cauchy estimate use
+$\mathcal Q(P)=\Lambda-2v$ and $\mathcal J(\theta)=
+\mathcal Q(w_0)+2\E w_0^2$. This derives the pressure-independent
+inputs to the entry calculations.
+
+For the spectral moment estimates put
+$S=\Sigma^{1/2}$, $U=S^{-1}FS^{-1}$, $J_0=S^{-1}C_0 S^{-1}$.
+In a $U$ eigenbasis with eigenvalues $\xi_i$,
+\begin{equation}\label{pr-inverse}
+ \Sigma^{-1}=I-bU+U^2+J_0,\qquad
+ (\Sigma J_0)_{ii}=1-\Sigma_{ii}(1-b\xi_i+\xi_i^2)\ge0 .
+\end{equation}
+The inequality is inverse order since $b<2$.
+For $I_0(\phi)=\tr\Sigma\phi(U)$,
+\[
+ I_0(1)=(1+D)/a^2,\qquad I_0(\xi)=1/a,\qquad I_0(\xi^2)=1-c.
+\]
+When $U\succeq gbI$ and $g>yc/D$, spectral Cauchy gives
+\begin{equation}\label{pr-excess}
+ r_g:=\frac{I_0((\xi-gb)(\xi-a)^2)}{bD}
+ \ge\frac{D(g-yc/D)^2}{y-g(1+D)}.
+\end{equation}
+Indeed $I_0((\xi-gb)(\xi-a))=gD/y-c>0$, so $I_0(\xi-gb)>0$.
+Writing $e_b=c/D=b^2\kappa$ and
+$z_c=\tr(C_0F^{-1}C_0)/(bD)$, expansion of $\Gamma$ gives
+\begin{equation}\label{pr-alpha}
+ \alpha_g:=\gamma-g-r_g+(2-g)e_b
+ =2(1-y)e_b+2\tr[(U-gbI)\Sigma J_0]/(bD)+z_c\ge0.
+\end{equation}
+This uses the diagonal weights in \eqref{pr-inverse} and does not
+require commutation. The floor $U\succeq gbI$ in each application
+follows by conjugating \eqref{r27} with $S^{-1}$, which yields
+$(3-Q+b^2)U\succeq b(I+3U^2)$.
+
+The constant tangent predictor $L_0=M(I-N)^{-1}$ has error
+\begin{equation}\label{pr-fit}
+ \mathcal E:=\E|A-L_0\Pi|^2
+ =c+\tr\mathcal R-b\tr\{C_0[F^{-1}+b(I-N)^{-1}]C_0\}.
+\end{equation}
+To see this, expand $\mathcal E=Q-\tr M(I-N)^{-1}M$ using
+$M=F\Sigma^{-1}(I-N)-bC_0$. For $\Psi=A+\theta\nu\nu^\top$
+and $\xi_0=(\theta I-L_0)\nu$, the tangent and normal columns are
+orthogonal and $\E(A-L_0\Pi)=0$. Thus
+\begin{equation}\label{pr-normal-fit}
+ \Var\Psi=\mathcal E+\E|\xi_0|^2-|\E\xi_0\nu^\top|^2
+ \ge\mathcal E+(1-\|N\|)\E|\xi_0|^2 .
+\end{equation}
+These identities explain why $S_{13}$ and $S_{16}$--$S_{20}$ mix the
+signed trace estimate with Cauchy by a convex combination. They bound
+the same fluctuation.
+
+For a symmetric constant matrix $H$ put $\Delta_A=\E(A/p)-M$,
+$\Psi_2=\E(q/p^2)$. With $Z_0=A/p-L_0\Pi$, we have
+$\Delta_A=-\E P Z_0+L_0\E(P\nu\nu^\top)$ and
+$\E|Z_0|^2=\Psi_2-Q+\mathcal E-2 L_0:\Delta_A$.
+Completing a square therefore gives for $\tau>0$
+\begin{equation}\label{pr-polar}
+ H:\Delta_A\le \tau(\Psi_2-Q+\mathcal E)
+ +\frac v{4\tau}|H-2\tau L_0|^2
+ +\E P\nu^\top(H-2\tau L_0)L_0\nu .
+\end{equation}
+The expansion retains $-vH:L_0$ in T261. T264 drops this term
+only with $H\succeq0$ and $\operatorname{Sym}L_0\succeq0$. The same
+proof works with $U$ in place of $L_0$, changing $\mathcal E$
+accordingly. T265 keeps $H=G^\top G$ even then. T267 uses the symmetric
+multiplier $H-2\tau(U-aI/2)$, the skew part of $A/p-U\Pi$ and
+$\tr\Delta_A=-b(\E p^{-1}-1)$ in this one square.
+
+We spell out the fourth moment used in bounding its covariance
+(V272, \S1). For a constant vector $e$ let $\ell=\nu\cdot e/p$,
+$h=p\ell^2$, $m_h=\E h$, $N_e=\E ph$. Expanding
+$\mathcal Q(h-pm_h)\ge0$ gives
+$\mathcal Q(h)\ge(B+2)m_h^2-4m_hN_e\ge-2N_e^2$.
+Pairing the equation for $p\ell$ with $p\ell^3$ and that for $p$
+with $p\ell^4$ gives
+$3\E p^2\ell^2|\nabla\ell|^2=\E p^2(1-B/p)\ell^4$.
+Thus $\mathcal Q(h)\le-2\E p^2\ell^4/3$, so
+$\E(\nu\cdot e)^4/p^2\le3N_e^2$ at every pressure considered here.
+
+\subsection{Exterior estimates}\label{pr-repairs}
+
+\begin{lemma}[Reciprocal radius]\label{pr-refine}
+Under \eqref{pr-knot}, at the crossing selected in
+Section~\ref{pr-contact}, one has
+\[
+ b\sqrt k<1+.312/k,\qquad
+ x_*/b>(1+.812b^2+b^4/8)^{-1}.
+\]
+In particular for $b\le .15,.18,.20,.22,.25$ the respective lower
+bounds are $.9798,.971,.96618,.9618,.951$.
+\end{lemma}
+\begin{proof}
+From $b\le1/4$ and \eqref{pr-knot}, $k\ge17$.
+Use locally the notation of the crossing lemma in Appendix~A of the
+main paper, with $u=k^{-1/2}$, $v=(k+1)^{-1/2}$,
+$v\le w\le u$ and $T(w)\le t\le T(u)+.2u^3$.
+Here $D(w,t)$ denotes its normalized density. The strip estimates
+there give
+\[
+ D\ge1-u^2/6-.372u^4(1+.768u^2)>.988,\qquad Z\le.384u^3 .
+\]
+Use $|Z_w+\beta|\le.30u^6$, $\beta\le1/3+.068w^2$ and
+$w^2\ge17u^2/18$ in its formula for $D_{wt}$. We obtain
+\[
+ -D_{wt}\ge1-Z^2-2wZ-(2-w^2)(1/3+.068u^2+.30u^6)\ge1/3 .
+\]
+At $t=T(w)$, $D_w\le(.068+2/255)u^3$ by the same bound on
+$\beta$ and $L\ge1/3-2w^4/15$ in that notation.
+Since $T'>.327$ and $u-v>.478u^3$, the uniform average of $D_w$
+at $T(u)+.154u^3$ is bounded above by
+$u^3[.068+2/255-(.154+.327(.478)/2)/3]<0$.
+The crossing thus occurs earlier by the lower bracket and single
+crossing in Appendix~A. Consequently $b<u+2(.154)u^3/.988$.
+Finally $R(R-b)<k$ gives
+$bR<b^2/2+b\sqrt k+b^3/(8\sqrt k)$, as required.
+\end{proof}
+
+We first justify the order of the inverse estimates. By
+Lemma~\ref{lem:debit}, convexity of $W$ there and T134, \S2,
+\begin{equation}\label{pr-start}
+ \Lambda+\omega W(P_*)<(b+\omega)b(1-y),
+ \qquad .586<\omega\le\int t^2\,\diff\mu(t)/\omega<P_* .
+\end{equation}
+Here $W$ denotes the scalar function of that lemma. For the four entry
+calculations the choices are
+\[
+\begin{array}{c|rrrr}
+ b\le b_*&.15&.18&.22&.25\\ \hline
+ P_*&1.13&1.14&1.15&1.157\\
+ m_*&.42&.405&.379&.359\\
+ w_*&2.5&2.7&3&3.2
+\end{array}
+\]
+Indeed T134 bounds the last mean by
+$1.5/\sqrt{2-5b_*\sqrt6/[6(1+b_*\sqrt6)]}$.
+The trace bound \eqref{r27} and $1-Q<b_*^2+b_*P_*/2$
+give $M\succ m_* bI$. A Gram inequality on
+$A^{1/2}(A-aI)(I+tA)^{-1/2}$ and $A^{1/2}(I+tA)^{1/2}$ gives
+\[
+ W(t)\ge \tr[(Z-aM)(M+tZ)^{-1}(Z-aM)] .
+\]
+If the largest generalized eigenvalue of $(Z,M)$ were at least $w_*$,
+its summand would give
+\[
+ W(P_*)/b\ge m_*(w_*-b_*y)^2/(1+P_* w_*)
+ >(1+b_*/.586)(1-y)
+\]
+by substitution at $y=1/2$ and differentiation. This contradicts
+\eqref{pr-start}. Thus $M-bZ\succ0$. Now
+$\mathcal R\succeq0$ gives $Z\succeq(N^{-1}+bM^{-1})^{-1}$,
+hence $N\preceq Z+bZ(M-bZ)^{-1}Z$.
+Taking traces, substituting
+$(1-B)Z=a(M-bZ)+(Z-aM)$ and using $\tr(Z-aM)=-\Lambda$ gives
+\[
+ \Lambda\le b\,\tr[(Z-aM)(M-bZ)^{-1}(Z-aM)] .
+\]
+These are the parts of T250, \S1 and T134 needed here. They use
+neither a sharp half-mass value nor an assumption on the ambient
+dimension of a prescribed minimizer.
+
+The later lower bounds on $y$ use \eqref{pr-hazard} in the opposite
+direction. Write
+\[
+ R_v(z)=\int_0^z\frac{r}{1+vr}\,\diff r,\qquad
+ F_b(q,v)=\int_0^\infty e^{-bz-z^2/2-qR_v(z)}\,\diff z,\qquad
+ D_b(v)=F_b(1-bv,v).
+\]
+Jensen with weights $\kappa_i^2/q$ gives
+$D_b(x_*)\le\E F_b(q,\theta)$ by integrating the log Jacobian first.
+For $q\le3$, $F_b$ is concave in its second variable (T249, \S2).
+Indeed write $J_v,K_v$ for the same integrals as $R_v$ with integrand
+squared and cubed. For integration against the density in $F_b$,
+integration by parts on $J_v^2/R_v'$ gives
+$(1+q)\int J_v^2\le2\int J_vR_v'\le(8/3)\int K_v$.
+For the last step the change $r\mapsto r/(1+vr)$ has increasing
+inverse Jacobian, so $K_v/J_v\ge3R_v'/4$. Thus
+$q\int(qJ_v^2-2K_v)\le0$. For $q>3$ the estimates below use a
+separate tail bound. The substitution $w^2=2R_a(z)$ in T263, \S2
+has barriers $w+aw^2/3\le z\le w/(1-aw/3)$, the upper one only
+where its denominator is positive.
+
+\begin{lemma}[Exterior bounds used through $1/4$]\label{pr-derivlemma}
+For $0\le v\le b\le.25$,
+\begin{equation}\label{pr-derivative}
+ D_b'(v)>.1316,\qquad D_b''(v)>-.45,\qquad
+ .1668<-F_{b,q}(1-bv,v)<.234 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+In the double integral for $D_b'(v)$ extract
+$r(r+b)e^{-z^2}$ on $0<r<z$. The logarithm of the remaining factor
+is bounded below by
+\[
+ -bz-2vr+v^2r^2-\tfrac23 v^3r^3+
+ vz^3/3-v^2z^4/4+bv(z^2/2-vz^3/3)
+\]
+by the alternating polynomial bounds for the logarithm and reciprocal.
+Use the exponential tangent at $-1/2$ and integrate. The result
+decreases in $v$ (the only positive derivative term is at most
+$3\sqrt\pi b^2/32<\sqrt\pi/12$, before the common factor).
+At $v=b$ it equals
+\[
+ e^{-1/2}\bigl[1/4-\sqrt\pi b/48-.3b^2
+              -53\sqrt\pi b^3/384-.3b^4\bigr]>.1316 .
+\]
+For $-F_{b,q}$ use $r$ instead of $r(r+b)$ and halve the three
+terms involving $r$ in the logarithm. In addition retain
+$bv^3z^4/4$, since
+\[
+ z^2/2-(1-bv)R_v(z)\ge z^2/2-(1-bv)(z^2/2-vz^3/3+v^2z^4/4).
+\]
+The tangent at $-.3$ now gives, before multiplication by $e^{-.3}$,
+\[
+ \frac{15\sqrt\pi}{128}v^3b-\frac{v^3}{15}-\frac{v^2b}{6}
+ -\frac{9\sqrt\pi}{128}v^2+\frac{3\sqrt\pi}{32}vb-\frac b4
+ +\frac{1.3\sqrt\pi}{8}.
+\]
+It decreases in $b$ and at $.25$ is concave in $v$. Both endpoint
+values give the stated bound. With $w^2=2R_v(z)$ one has
+$w\le z$, $e^{-bz}\diff z/\diff w\le1$. Gaussian integration gives
+the upper bound $\sqrt{\pi/2}/[2(2-bv)^{3/2}]<.234$.
+Dropping the positive score square in $D_b''$ and using
+$R_v'(z)\le w$ bounds the remaining integrand after substitution by
+$(w^4/2+2bw^3/3)e^{-(2-bv)w^2/2}$. Hence
+\[
+ -D_b''(v)\le
+ \frac{4b}{3(2-bv)^2}+\frac{3\sqrt{\pi/2}}{2(2-bv)^{5/2}}<.449 .
+\]
+The directed moment calculations are in
+\path{replays/quarter-extra/damping_interval.py}.
+\end{proof}
+
+In T270 and T270a use Lemma~\ref{pr-derivlemma} and the following
+two-sign bound in the proof of (270.2). After the preliminary
+regression in those notes one need only treat $D\le.215$, so that
+$a\sqrt d<1.105$ and $\theta\ge s/\sqrt d\ge as/1.105$.
+Write $t_0=\sqrt{1-B}$, $L(q)=\int_0^\infty J_a(z)
+ e^{-bz-z^2/2-qR_a(z)}\,\diff z$,
+$K_s=q[L(t_0^2)-L(q)]/(q-t_0^2)$, extended by continuity.
+On $0\le s\le.70$ the upper bound in T270, \S2 gives
+$0\le K_s<.0873$. To replace $K_s$ by $.08$ in the mixed term
+$-K_s(q-t_0^2)(\theta-a)$, when $\theta<a$ the extra coefficient
+of $(s-t_0)^2(s+t_0)$ is at most
+$.08(.25)(1-s/1.105)/(t_0-s)<.0274$.
+When $\theta\ge a$ use $(K_s-.08)_+<.0074$ and Young's inequality.
+The cost is at most $1.7(.0074)^2/.120$ in that coefficient plus
+$.030(\theta-a)^2$. Adding the radial bound $.706(.20)$ in each
+case gives a coefficient below $.170$. T270, \S2 covers
+$[.70,t_0]$, $[t_0,1.105]$, $[1.105,\sqrt3]$ and $[\sqrt3,\infty)$.
+Its last interval uses $F_b(q,\theta)\le F_b(3,\theta)$.
+
+\subsection{Obtaining the bounds in each pressure interval}\label{pr-entry}
+The spectral estimates used below are recorded with their full
+dimension restrictions. The dimension is determined by
+\begin{equation}\label{pr-dimension}
+ d=\frac{1+D-yb^2}{y^2b^2}.
+\end{equation}
+In each row the pairs are $(d_{\max},\sigma)$ for \eqref{pr-shift}.
+\[
+\begin{array}{c|l|l}
+ b& (d_{\max},\sigma)&\text{calculation}\\\hline
+ {}[.18,.22]&(130,.23),(95,.30),(65,.40)&
+ \text{R262-odd-gap}\\
+ {}[.20,.22]&(32,.595)&\text{T266a}\\
+ {}[.22,.25]&(87,.34),(68,.40),(46,.49),(33,.59),(30,.60)&
+ \text{T268}
+\end{array}
+\]
+These use G293, \S\S1--3 with the parameters of the indicated notes.
+If the claimed eigenvalue bound failed, one could choose a normalized
+combination $f$ of the first $d+2$ odd modes with
+$\E(h\nabla f+\rho f\nu/4)=0$ since there are just $d+1$
+constraints. Here $h$ is the Lipschitz reciprocal radius of G293.
+Testing this even vector and completing the two squares in G293
+bounds zero above by an average of its spectral cubic on
+$[0,1+\sigma]$. The cited rows check the pointwise matrix inequality
+(293.1), strict negativity at $1+\sigma$ and positivity of the divided
+difference with that endpoint. For the moving radius the lower
+quadratic obtained by the square $(H^2-t')(t'-V_2)^2\ge0$ on
+$0\le t'\le H^2$ has a positive coefficient matrix at every Bernstein
+index in the remaining variable. These finite checks therefore bound
+the full interval. The replays are listed in Section~\ref{pr-evidence}.
+
+\begin{lemma}[Bounds before the fourth-moment tests]\label{pr-entrylemma}
+For the contact of Section~\ref{pr-contact}, let
+$\mathbf b=(D,t,\gamma,\lambda,\kappa)$.
+The middle column gives strict componentwise upper bounds.
+The last column gives strict lower bounds for $y$.
+\[
+\begin{array}{c|c|c}
+ b &\mathbf b& y\\\hline
+ (0,.15]&(.16,.583,.555,.279,1)&.841\\
+ (0,.18]&(.20,.600,.575,.290,.986)&\max(.80,.971-D)\\
+ {}[.18,.20]&(.188,.61,.585,.30,.50)&\max(.78,.966-.960D)\\
+ {}[.20,.22]&(.216,.620,.604,.306,.46)&\max(.78,.9618-.992D)\\
+ {}[.22,.25]&(.24,.63,.61,.31,.45)&\max(.78,.951-.827D)
+\end{array}
+\]
+Moreover $1-y>\ell\gamma D$ with $\ell=.525,.575,.607,.579,.583$,
+respectively.
+\end{lemma}
+\begin{proof}
+We specify the intermediate bounds to which each calculation is
+applied. All use \eqref{pr-start}, \eqref{pr-angle-start} and the
+identities in Section~\ref{pr-identities}. In continuous contractions
+choose the least $z\in[0,1]$ for which the fixed vector of moments is
+in the indicated closed box. The initial bounds ensure existence.
+If every possible active inequality is strict at this $z$, continuity
+forces $z=0$. No variation of the body is involved.
+
+\emph{Through $.15$.} Here $k\ge45$. Apply $S_{12}$, T257 and
+$S_{13}$, using the second bound in \eqref{pr-prices} for
+$\Psi=sW$. They give
+$\mathbf b<(.310,.651,.692,.416,1.96)$,
+$\Var\Psi/\eps<1.885$ and the stated bound on $1-y$.
+T256a gives $y>.75$. R253-ray-cost, (253.1), and R254-inward use the
+box with upper endpoints
+\[
+ (.16(1+z),\ .583+.073z,\ .555+.086z+.051z^2,\
+             .279+.071z+.066z^2,\ 1+z).
+\]
+R253 excludes equality in the last component and R254 in the others.
+At $z=0$, T256 gives $y>.841$. Retain also R253, \S\S1--2 at zero,
+\begin{equation}\label{pr-mom015}
+ \mathcal J(\Psi)/\eps\le1.786,\quad \mathcal J(\theta)/\eps\le.95,\quad
+ \E(\theta-a)^2\le.65\eps,\quad |\E\theta-a|\le.68bD .
+\end{equation}
+There is no dimension ceiling or shifted odd estimate in this row.
+
+\emph{Through $.18$.} Here $k\ge31$.
+Use $S_{15}$, T259, $S_{16}$, T260, R256-fit and R257-soft-square.
+They give $\mathbf b<(.264,.617,.604,.31,1.27)$, which meets
+row A of $S_{17}$ and T260c. Thus $y>.80$ and the common
+reciprocal estimate of $S_{18}$ gives the first four bounds of the
+second row. Only now use row B of $S_{17}$ for $\kappa$ and $1-y$.
+Apply $S_{19}$--$S_{21}$. The inequality $y>.971-D$ uses T260b
+for $D\le.167$ and $S_{21}$, \S4 for $.167<D<.171$, where
+$\mathcal J(\theta)/\eps\le1.006$ and $\E(\theta-a)^2/\eps\le.725$
+give $(x_*-a)/(bD)<.967$. For $D\ge.171$, $y>.80$ suffices.
+
+\emph{From $.18$ to $.22$.} Here $k\ge21$. First $S_{22}$ gives
+$d\le123$, permitting $\sigma=.23$. With T262 and T263, $S_{23}$
+gives $y>.675$, $1-y>.367\gamma D$,
+$(D,\gamma,\lambda,\kappa)<(.427,.89,.539,1.22)$ and $d\le95$,
+permitting $\sigma=.30$.
+For $b\le.20$ we have $k\ge26$. R263-moving-cost with
+$\beta=1.011/.487$ gives $\mathbf b<(.280,.65,.65,.33,.65)$.
+Then $S_{24}$ and T263a give the two support bounds in the third
+row. Equation~\eqref{pr-dimension} now gives $d\le65$.
+G306--G307 use $\sigma=.40$ to get $\kappa<.50$.
+R264-tightening, retaining the actual $\gamma$ in the reciprocal
+estimate, gives the remaining bounds.
+For $.20\le b\le.22$, R265-twin-polar gives
+$\mathbf b<(.313,.655,.665,.34,.745)$.
+Apply $S_{24\mathrm a}$ and T263b row 1 for
+$1-y>.579\gamma D$ and $y>.77$. Thus $S_{25}$ gives $\kappa<.46$.
+R266-window gives the other four bounds, and T263b row 2 gives
+the stated lower bound for $y$.
+
+\emph{From $.22$ to $.25$.} Here $k\ge17$.
+By $S_{28}$, $d\le83$, so T268 permits $\sigma=.34$,
+or $.40$ if $d\le68$. T269 and $S_{29}$ give
+$\mathbf b<(.443,.82,.98,.60,1.123)$ and $1-y>.373\gamma D$.
+Use T270a, whose ceilings allow $\gamma=.98$ and $\lambda=.60$.
+It gives $y>.67$ and hence $d<65$. The scaled variable
+$(\sigma/.40)\kappa$ in $S_{29}$ is therefore $\kappa$, giving
+$\kappa<.954$. R270-covariance and R271-intersection now give
+$\mathbf b<(.34,.69,.70,.37,.66)$. In R271, \S2 the reciprocal trace
+calculation of V271 applies through $D=.50$ since $j=1+D-B$ lies
+in $[.9375,1.50]$, its quadratic coefficient is negative and
+$1.5(2-j)+1.125 B(2-j)^2/j<1.68<3/1.50$.
+
+T270 row 2 gives $y>.76$, whence $d\le46$ and $\sigma=.49$
+is available. In $S_{30}$, \S2 use $\sigma=.59$ if $d\le33$.
+Otherwise $D>.11$, since $D\le.11$ and $d\ge34$ would imply
+$y<.82$ while T270 with $(Y,D_0,U,l)=(.82,.11,.69,.37)$ gives
+$y>.951-.866(.11)>.82$. This proves the alternatives needed in
+$S_{30}$, which gives $\kappa<.45$ and $1-y>.583\gamma D$.
+
+R272-combination now gives $D<.24,\gamma<.61,\lambda<.31$ and
+$\E s>.94$. For its last step use T269, \S2 directly. If $t\ge.63$
+then $\lambda/t<.5$. Set $(\rho,\eta,A,L)=(.5,.041,.066,.156)$
+there. For $c_*=(.24219)^2/(4L)$ the coefficient in T269 is at most
+\begin{align*}
+ &\max_{z\ge0}\{A z^2+c_*[.7902(1-z^2)+.1163(.5+.731z)]\}\\
+ &\qquad+\max\{.15625^2/(4A),(L+.708\eta)/2\}<.175 .
+\end{align*}
+Indeed $.731^2>.5/.9375$, $.708^2>.5$ and the quadratic has
+negative leading coefficient. Taking its vertex gives the last sign.
+Consequently the first inequality of (262.1) with this constant gives
+\[
+ t\le\sqrt{2\lambda(1-\lambda/\gamma)}+.175\sqrt{\lambda t}
+ \le\sqrt{.305}+.175\sqrt{.31t}.
+\]
+The right side is below $.629607$ at $.63$ and has derivative below
+one thereafter. Thus $t<.63$ and T270 row 3 applies. Its preliminary
+regression forces $D<.153$ under $y\le.78$, and the linear estimate
+for $D\le.215$ contradicts that assumption. Above $.215$ the linear
+bound is weaker than $.78$. This completes the last row.
+\end{proof}
+
+\subsection{From stability to a fourth-moment inequality}\label{pr-projection}
+Put $L=a^2(|Y|^2-\E|Y|^2)$, $X=\Pi Y$, $\Xi=\E u\Theta$,
+$J_s=y(\Xi+\Lambda-v)/D$, $c_s=1/(4y)$ and
+\begin{equation}\label{pr-shell}
+ s_0=\tfrac14(1-v/D)+\gamma/2-J_s .
+\end{equation}
+In the nonnegative form $\mathcal U\oplus\mathcal J$ define
+\[
+ \mathbf A=((1-c_s B-c_s L)\nu,(1+c_s B)P-c_s L),
+ \qquad\mathbf D_h=(h\nu,h)
+\]
+for even $h$. Write $\mathcal D(f,h)=\E\nabla f\cdot\nabla h$,
+$f=\nu^\top G\nu$ and
+$\mathcal P_0(h)=\E[(q-1+B)h]-c_s\mathcal D(L,h)$.
+Then
+\begin{align}
+ \|\mathbf A\|^2&=2\eps s_0,\qquad
+ \langle\mathbf A,\mathbf D_h\rangle=2\mathcal P_0(h)+b\E fh,
+ \label{pr-sum}\\
+ \mathcal P_0(L)&=y\eps[\gamma-1/2+v/(2D)-2s_0+b^2\lambda].
+ \label{pr-price}
+\end{align}
+For these expansions use
+$\mathcal L L=2(L-BP)$,
+$\mathcal D(L,L)=4a^2(D-v)$,
+$\E L\nu\nu^\top=-B(N-aF)$ and
+$\E qL=B\Lambda+2a^2(\Xi+\Lambda-v)$.
+The last two follow by testing the rotation divergences on $YY^\top$
+in T221, (221.2), and $\operatorname{div}_\gamma A^2=\nabla q/2$
+against $X$ in T223, \S1. The two terms in $\E(q-1)L^2$
+cancel between the forms (T246, (246.1)--(246.2)).
+In particular $s_0\ge0$.
+
+\begin{lemma}[Projection before Cauchy]\label{pr-quartic}
+Let $e_i=S^{-1}v_i$ with $v_i$ orthonormal eigenvectors of $U$.
+Assume $\sum_i e_i e_i^\top\preceq K_0 I$.
+Write $r_i=Y\cdot e_i$, $n_i=\nu\cdot e_i$,
+$\phi_i=r_i^2-1$, $V_i=\E\phi_i^2$, $A_i=\E r_i^2\phi_i^2$ and
+\[
+ F_i=((1+j)y-\lambda D)V_i
+   -2\E(\phi_i n_i^2)/b^2-j\E(\phi_i r_i n_i)/b .
+\]
+If $j\ge0$ and $|\mathcal P_0(h)|\le\sqrt{\eps}\,\eta
+\sqrt{\mathcal D(h,h)}$ for every centered even $h$, then, for
+$R_0=D/b^2$,
+\begin{equation}\label{pr-fourth}
+ \frac1{K_0 R_0}\sum_i\frac{[F_i]_+^2}{A_i}\le32
+ \left[\frac{\eta^2}2+\frac{j^2}{32}
+ +\frac{(2+j)^2 b^2\lambda}{64}
+ -\frac j8(\gamma-.5-2s_0+b^2\lambda)\right] .
+\end{equation}
+\end{lemma}
+\begin{proof}
+For nonnegative weights $\omega_i$ put
+$h=\sum_i\omega_i(\phi_i^2-V_i)$, $w_0=\sum_i\omega_i\phi_i r_i n_i$.
+Here $\E r_i^2=1$ and $\mathcal L r_i=r_i-b n_i$. Expanding
+$\mathcal Q(\phi_i)\ge0$ gives
+\[
+ \sum_i\omega_i[(y-\lambda D)V_i-2\E(\phi_i n_i^2)/b^2]
+ \le-\mathcal P_0(h)/b^2+2\E P w_0/b .
+\]
+Subtract $\beta L$ from $h$, with $\beta=j/(8yb^2)$. The ambient
+gradient before tangential projection has normal component $4w_0$.
+Using $\nabla L=2a^2X$ gives
+\begin{align*}
+ \mathcal D(h-\beta L,h-\beta L)
+ &\le16K_0\sum_i\omega_i^2 A_i-16\E w_0^2+j^2R_0/16\\
+ &\quad -2j\sum_i\omega_i[yV_i-\E(\phi_i r_i n_i)/b]+2j\E P w_0/b .
+\end{align*}
+Use Young's inequality on $\mathcal P_0(h-\beta L)$ and
+\eqref{pr-price} on the subtracted part. Complete
+$-8\E w_0^2+(2+j)\E Pw_0/b\le(2+j)^2v/(32b^2)$.
+Taking $\omega_i=[F_i]_+/(16K_0 A_i)$, using $2v\le\Lambda$
+and dropping the favorable $v/(2D)$ gives \eqref{pr-fourth}.
+The coordinates vary continuously over nontrivial intervals on the
+positive core, so every $A_i>0$.
+\end{proof}
+
+The estimates of the left side use $x_i=\E r_i n_i/b=\xi_i/b$.
+For example, with $\mu_j=\E r_i^j$, $h_i=\E r_i^3n_i/b$,
+stationarity gives $\mu_4=3|e_i|^2-3\E r_i^2 n_i^2+b^2h_i$ and
+\[
+ \frac{\mu_6-5|e_i|^2\mu_4}{b^2}
+ \le -5h_i^2+\mu_4 h_i+(\mu_6-\mu_4^2)/20 .
+\]
+For the latter, subtract the projections of $r_i^2n_i/b$ and $r_i^3$
+onto $r_i$ in the sixth-moment recurrence and complete the remaining
+square. This preserves the covariance in $A_i=\mu_6-2\mu_4+1$.
+The fourth normal moment is projected onto $1,\phi_i$ in V281.
+These bounds apply also to rotations within a selected span, using
+the variance of the rotated spectral coordinate as in V281, \S1.
+
+To control the right side, put $T_h=\E h\nu\nu^\top$.
+For parameters $p_0,d_0,q_0$, write $t'=2d_0+q_0$, $o=d_0+q_0$,
+\begin{align*}
+ \mathbf C&=\mathbf A-p_0\mathbf D_1+bt'(G\nu,f)-bo\mathbf D_f,\\
+ \widehat f&=\big((1-p_0)f+b\nu^\top(t'GJ-oT_f F^{-1})\nu\big)^\circ ,
+ \qquad h^\circ=h-\E h .
+\end{align*}
+Expanding the two forms as in G304, (304.1)--(304.3), gives for
+centered even $h$
+\[
+ 2\mathcal P_0(h)=\langle\mathbf C,\mathbf D_h\rangle-b\ell(h),
+ \qquad \ell(h)=\E\widehat f h-q_0\mathcal D(f,h).
+\]
+In particular $G:(N-aF)=\Gamma/b$, so $\E f=bD\gamma$.
+Thus in R260-full-gradient one must read $\Gamma/b$ in the
+contraction with $N-aF$.
+If $N\preceq w_0F$, matrix Cauchy gives
+$\tr(T_hF^{-1}T_h)\le w_0\E h^2$ and therefore
+$\|\mathbf D_h\|^2\le(2+bw_0)\mathcal D(h,h)$.
+The dual norm on centered even functions satisfies
+\begin{equation}\label{pr-dual}
+ \sup_h\{2\ell(h)-\mathcal D(h,h)\}
+ \le q_0^2\mathcal D(f,f)-2q_0\E(f\widehat f)
+       +\E\frac{\widehat f^2}{1+q}.
+\end{equation}
+Indeed translate by $h'=h+q_0 f^\circ$, use $\E\widehat f=0$ and
+apply \eqref{pr-stability} to $h'$. Enlarging the remaining supremum
+to all scalars gives the last term. Thus the negative cross term is
+retained. The norm of $\mathbf C$ changes with the shear, whereas
+\eqref{pr-price} still uses $s_0$.
+
+\subsection{The projected test in the last interval}\label{pr-bulk}
+Here $.22\le b\le.25$ and we use the last row of
+Lemma~\ref{pr-entrylemma}. Put $g=.49$, $r=r_g$, $R_e=r+\alpha_g$
+and $z=\sqrt D$. Then \eqref{pr-excess}--\eqref{pr-alpha} give
+$r\ge.41D/(1-1.45D)$ and $R_e<.164$. G312, \S1 first gives
+$\|\Sigma^{-1}\|\le1.08$ and $\|U\|\le a+.16$, without a reciprocal
+estimate. T272 then gives
+\[
+ \frac{G^\top G:\Delta_A}{bD}
+ \le z(.01788+.0461r+.00724D).
+\]
+In particular (312.0) is available before using G312, \S2 or T271b.
+Indeed the pointwise inequality
+$p\Theta\ge2G:(A-a\Pi)A-p^{-1}\tr(GAG^\top)$ yields
+\begin{equation}\label{pr-g297}
+ J_s\ge\gamma-\mathcal N-2w_1+b^2y(\lambda-v/\eps)
+            -G^\top G:\Delta_A/(bD)
+\end{equation}
+with $\mathcal N=\E|G\nu|^2/D$, $w_1=-G:\mathcal R/(bD)$.
+This is G297, \S1 before expansion of $p^{-1}$.
+
+\begin{lemma}[Cost of subtracting the quadratic]\label{pr-oddprojection}
+For any subset of the axes with $g\le x_i\le.675$,
+\[
+ T_W:=\frac{a^2}{\eps}\sum_i\mathcal E_o(r_i)<.225 .
+\]
+If also $D\le.12,\ R_e\le.10$, then
+$T_W\le .218+.41D-1.20R_e$.
+\end{lemma}
+\begin{proof}
+The compression of $\Sigma^{-1}$ to the selected $U$-space is at
+most the identity by \eqref{pr-inverse}, since
+$\|J_0\|/b^2\le1.08\kappa D<.13<\min x_i(1-x_i)$ on this band.
+Thus $\sum_i e_i e_i^\top\preceq I$. Set
+$Z_1=L\nu-apY$, $r_v=1-v/D$, $M_1=\mathcal E_o(apY)/\eps$ and
+$C_W=a^3\sum_i\E[(X\cdot e_i)(n_i-br_i/2)]/\eps$.
+The product rule gives
+$(\mathcal L-q)(apY)=a(BX-2\nabla p)$, a tangent field. Hence
+\begin{align*}
+ \mathcal E_o(ar_i,Z_1\cdot e_i)&=2a^3\E[(X\cdot e_i)(n_i-br_i/2)],\\
+ \mathcal E_o(aY)/\eps&=y+(1+D-B)\lambda-2yJ_s,\\
+ \mathcal E_o(aY,Z_1)/\eps&=-yr_v,\qquad
+ \mathcal E_o(Z_1)/\eps=4y^2r_v+M_1 .
+\end{align*}
+For the first identity integrate $\mathcal E_o(ar_i,L n_i)$ by
+parts. Its term $-2a^2\E r_i\,\partial_{e_i}p$ cancels against
+the term from $apY$. For the last identity the cross term with
+$L\nu$ vanishes. By V231, (231.5),
+$\eps M_1=B(D-v)+(B-2)\E LP-\E LP^2$.
+Since $\E LP=Bv+a^3\E A(X,X)\ge0$ and $L\ge-1-D$,
+$M_1\le yr_v+(1+D)\lambda/2$.
+
+Use \eqref{pr-oddE} on the complementary matrix
+$I-\sum_i e_i e_i^\top$ applied as a quadratic weight to
+$aY+\beta Z_1$. On the selected columns discard only the
+nonnegative $\beta^2$ term. This gives
+\[
+ T_W\le y+(1+D-B)\lambda-2yJ_s
+       -2\beta(yr_v+2C_W)+\beta^2(4y^2r_v+M_1).
+\]
+Here $C_W\ge-.0345-.075\kappa$. In fact set
+$V=\sum_{x_i\ge.5}(x_i-.5)^2 b^2y^2/D$ on the selected axes.
+In $aX\cdot e_i=ar_i-pn_i$ the part with $p=1$ gives
+$\sum_i[(x_i-.5)(y-x_i)b^2-e_i^\top C_0 e_i]y^2/D$.
+For $x_i<.5$ use $\sum b^2(y-x_i)^2\le D$ by
+\eqref{pr-inverse} and $I_0((\xi-a)^2)=D-c$.
+For $x_i\ge.5$ use $y-x_i\ge.60(x_i-.5)$.
+The sum of $e_i^\top C_0 e_i$ is at most $c$. Cauchy for the
+part in $P$ now gives
+\[
+ C_W\ge-.02174+.60V-.0625\kappa-.099\sqrt{V+.0625\kappa+.001},
+\]
+which suffices since $\sqrt u\le.125+2u$.
+
+Taking $\beta=.20$ and $r_v>.99$ gives
+\[
+ T_W\le y[1-2J_s-.99(.36-.16y)]
+       +[1.02(1+D)-.0484y]\lambda+.8(.0345+.075\kappa).
+\]
+By \eqref{pr-g297}, G312, (312.1)--(312.4) and V276, (276.3)
+with $\sigma=.40$, we have
+\begin{align*}
+ J_s&\ge .4437+.771R_e-.091\kappa+.088\lambda-.017D-.018z,\\
+ \kappa&\le .693+.022R_e-1.627\lambda+.072D+.076z,\\
+ \lambda&\le .274+.27R_e+.015D+.016z .
+\end{align*}
+Here $d<43$ by \eqref{pr-dimension}. The last inequality uses
+$\lambda\le\gamma+.46^2(1.008)-.92J_s$ from T223, (223.1), with
+the coefficient $.93625$ of $\gamma$ in (312.2) retained until the
+substitution. Insert the three bounds in the displayed order.
+The result is convex in $y$. At $.78$ and $1$, using
+$R_e\ge.41D(1+1.45D)$, the upper bounds are respectively
+$.21526+.05170z-.097z^2$ and $.22002+.06083z-.240z^2$,
+both below $.225$.
+
+In the smaller region $y>.85$ and $d\le33$. Using $S_{32}$ row B
+and T272 in \eqref{pr-g297}, replace the first two bounds by
+\begin{align*}
+ J_s&\ge .4437+.795R_e-.089\kappa+.090\lambda-.018z-.003D,\\
+ \kappa&\le .4831-1.077\lambda+.050z+.024D+.067R_e .
+\end{align*}
+The difference from the claimed upper bound is minimized in $y,R_e$
+at endpoints, by concavity and affinity. At the four corners
+$y=.85,1$, $R_e=0,.10$ it exceeds $.014-.057z+.075z^2>0$
+($S_{33}$, \S1). This proves the lemma.
+\end{proof}
+
+In V282 take the whole span $g\le x_i\le g+.264(y-g)$.
+The identity
+$\mathcal P_0(\phi_i)=\Lambda-\mathcal E_o(r_i)+b\E P r_i n_i$
+follows from the drift of $r_i$. Thus replacing $\phi_i^2-V_i$ by
+$\phi_i^2-V_i-2\phi_i$ in Lemma~\ref{pr-quartic} incurs the odd
+cost just estimated. For a plane of dimension $m_0$ with coordinate
+vector $\mathbf r$, the spherical average over unit directions $e$
+satisfies
+\[
+ m_0\,\overline{((e\cdot\mathbf r)^2-2)(e\cdot\mathbf r)e}
+ =(3|\mathbf r|^2/(m_0+2)-2)\mathbf r .
+\]
+This follows from the second and fourth moments of the uniform
+sphere. It changes the gradient coefficient to
+$(.6+1.2/(m_0+2))\overline{\mu_6}-4\overline{\mu_4}+4$.
+With common weight $q'/16$ the subtracted quadratic costs
+$40q'T_W/y^2$ on the left of ten times \eqref{pr-fourth} with
+$K_0=1$, as in V282, (282.2). The trace is invariant under the rotation
+and has already been normalized. No symmetry of the body on this
+plane is assumed.
+
+In particular $S_{33}$ compares the V283 singleton and block lower
+bounds with V282, (282.1), on the same right side. Where the latter
+is needed, $S_{33}$, \S\S2--4 bounds its numerator from below by a
+positive quantity, ensuring the plane is nonempty. It uses the side
+of the crossing on which the projected test is better. Taking the
+maximum yields the following lower bounds on ten times the left
+test, allowing the indicated alternative tests:
+\begin{equation}\label{pr-bulk-lines}
+ \begin{array}{c|l|l}
+ &\text{within }D\ge.0676\ \text{or }R_e\ge.072&\text{lower bound}\\\hline
+ {\rm I}&D\le.12,\ R_e\le.10 &9.30+19D-86R_e\\
+ {\rm II}&D\ge.12\ \text{or }R_e\ge.10&12+16D-97R_e
+ \end{array}
+\end{equation}
+Only the projected alternative needs the additional coordinate in
+\eqref{pr-oddE}.
+
+\subsection{Terminal comparisons}\label{pr-terminals}
+We finish the proof of Proposition~\ref{pr-exclusion}. For each pressure row
+of Lemma~\ref{pr-entrylemma} take $g=.4968,.495,.494,.492,.490$,
+respectively, and write $z=\sqrt D$, $r=r_g$, $\alpha=\alpha_g$,
+$R_e=r+\alpha$. In the local calculations the letter $k$ in
+$c/\eps=k$ denotes $\kappa$, distinct from the cylinder rank.
+All decimals denote rationals.
+
+For the first row use \eqref{pr-mom015} in G303, \S\S1--4.
+Here $j=.32$, $K_0=1.004$, $A_i<10.14$ on $x_i\le.65$.
+The mixed tangent estimate uses
+$(aI-U)_+\sqrt{gb/U}$ by spectral calculus. The commutator in
+G303, \S2 costs at most $.11z_c$ by the Hilbert--Schmidt estimate,
+within the retained $z_c/2$ of \eqref{pr-alpha}.
+The preliminary comparison gives $\lambda>.13$. Equation (303.5)
+requires $\mathcal L_{303}-\mathcal T\le0$. The difference is separately
+concave on the rectangle with endpoint pairs
+\[
+ (r,\alpha,\kappa,\lambda)\in
+ {}[.447D,.093]\times[0,.093]\times[0,1]\times[.13,.279] .
+\]
+Multiplication by $(1.9775-D)^2$ and $z=.4x$ give sixteen endpoint
+polynomials. Their four grouped lower bounds in G303, \S5 are
+positive on $[0,1]$. For example the first is
+$.90+(1-x)(.96-5.70x+9.10x^2)>0$.
+
+In the other rows use $j=.31$, $K_0=1$ on the indicated weak span
+and multiply \eqref{pr-fourth} by ten. Let $L_*$ be a lower bound
+from the moment tests. The upper bound from \eqref{pr-sum} and
+\eqref{pr-dual} has the form
+$\mathcal T+160(C_a X_0^2+C_b X_0)$, with
+$X_0^2=\E f^2/D$ and $C_a<0$. Thus a necessary condition is
+\begin{equation}\label{pr-polynomial}
+ \mathcal P=(-C_a)(L_*-\mathcal T)-40 C_b^2\le0 ,
+\end{equation}
+apart from the explicitly bounded variance allowance in G305.
+The formulas for $C_a,C_b,\mathcal T$ are those of the indicated
+comparisons below. The sign reductions are made on their sum,
+before replacing pressure and moment parameters by endpoints.
+
+\emph{Through $.18$.} In G305, (305.2), $S_{21}$ gives
+$L_*=6.358-42.617r+3.54D$. Use R260-full-gradient,
+T261, (261.1), and G305, (305.3)--(305.5).
+The signed term in \eqref{pr-polar} is retained. Replacing a variance
+by a second moment when its multiplier can be negative costs less
+than $.006$ in \eqref{pr-polynomial}, by G305, \S4.
+Set $r_0=.424D+.60D^2$. The two intervals in $r$ are
+$[r_0,r_0+.030]$ and $[r_0+.030,.129]$, using each only where
+nonempty. The endpoints of $\alpha,\lambda$ are $0,.129$ and $0,.29$.
+Separate concavity in $r,\alpha$ and affinity in $\lambda$ give
+sixteen polynomials at $z=.45x$, all strictly positive after
+subtracting $.006$.
+
+\emph{From $.18$ to $.20$.} Use V274--V274a for
+$L_*=6.51-42.54r+5D$. G308, \S\S1--3 uses T264 and V276, (276.3),
+with $\sigma=.40$. It adds a constant for the normal estimate and
+subtracts one for the fourth moment. By G308, \S4 the minimum in
+$\alpha$ is at zero. Concavity in $r$ and affinity in $\lambda$
+give $r=.444D+.65D^2,.147$ and $\lambda=0,.31$.
+All four comparisons are positive at $z=.49x$.
+
+\emph{From $.20$ to $.22$.} Equation~\eqref{pr-dimension} gives
+$d<50$, so $\sigma=.40$ applies. With R267-gradient, T265 and V276
+use G309, (309.1)--(309.4). V275 and V279 give the alternatives
+$L_0'=6.455-42.45r+4.43D$ and $1.20L_0'-.437(.22)^2/D$.
+For $D\ge.0676$ take the second, multiply \eqref{pr-polynomial} by
+$D$, and minimize at $\alpha=0$ and the endpoint pairs
+$r=.434D+.64D^2,.152$, $\lambda=0,.306$, $z=.26+.21x$.
+For $D\le.0676$ and $R_e\ge.050$ take the first. Replace $r$ by
+$R_e$ and $\alpha$ by zero \emph{before} deriving (309.3).
+This preserves $\gamma=.492+R_e-1.508b^2\kappa$ and increases the
+error bounds. Now use $R_e=.050,.152$, the same $\lambda$ endpoints
+and $z=.26(1-x)$. The eight polynomials are positive.
+
+It remains that $D<.0676,\ R_e<.050,\ \gamma<.542$. With
+$z=.26x$, G310, \S1 first excludes $\lambda\le.16$ using $p_0=.17$,
+$R_e=.434D+.64D^2,.050$ and $\lambda=0,.16$.
+Then $y>.8947$, so $d\le32$ and T266a gives $\sigma=.595$.
+G310, (310.1) with T265 and V276 now gives $\kappa<.32$.
+Thus R269-tangent and T267 apply to the derivative and reciprocal
+terms. G310, \S\S3--4 gives the four remaining positive comparisons
+at $R_e=.446D+.665D^2,.050$ and $\lambda=.16,.306$.
+
+\emph{From $.22$ to $.25$, small region.} Suppose $D\le.0676$
+and $R_e\le.072$. Then $y>.895$ and $d\le30$.
+Use R274a-width with $\sigma=.60$ to obtain $\kappa<.312$.
+The top eigenvalue estimate of G313, \S1 with G313b gives
+$\|U\|\le a+.080\le.330$, $\|\Sigma^{-1}\|\le1.030$ and
+$\gamma\le.562$. This permits T271c. V281 gives
+$L_*=6.54-43R_e+4.09D$. In G311 project the output of the square
+used in \eqref{pr-g297} onto the tangent space. Writing
+$Z_f=\Pi(\operatorname{Sym}G)\nu$, this retains
+$\E Z_f^\top(A/p)Z_f$ and $\nabla f=2AZ_f$.
+Use G311, (311.1) with parameters $(1.82,.38,.61)$ as in
+G313, \S2, with the substitutions in G313b. The combined gradient
+coefficient is below $-.042$ and can be discarded.
+In G313, \S\S3--4 use all the G313b coefficients, in particular
+$.112$ for the rounded commutator coefficient and
+\[
+ \kappa\le k_m(\max\{\lambda,.16\}),\qquad
+ k_m(l)=.485-1.075l+.050z+.070D+.055R_e ,
+\]
+by $S_{32}$ and $k_m(.16)\ge.313$. Below $.16$, after this
+replacement and the pressure substitution, the derivative of
+$\mathcal T/160$ in $\lambda$ with $k_m$ fixed exceeds $.066$.
+Thus one may increase $\lambda$ to $.16$ there. Taking $z=.26x$,
+$R_e=.433D+.63D^2,.072$ and $\lambda=.16,.31$ gives four
+polynomials. Their two decreasing lower bounds end at $.101,.852$.
+
+\emph{From $.22$ to $.25$, remaining region.}
+Use \eqref{pr-bulk-lines} whenever $D\ge.0676$ or $R_e\ge.072$.
+R273-reflection gives $\lambda>.085$ and the second gradient bound
+below. For row I, $y>.85$, $\gamma\le.59$, $\|U\|\le a+.120$
+by $S_{32}$ and $\kappa\le.731-1.627\lambda$ by (312.4).
+Thus use T271b in row I, T272 in row II. For the first gradient
+bound use R275-tilted-reflection at $R_e\ge.05$ and R275a-below
+at $R_e\le.05$, where necessarily $D\ge.0676$. We have
+\[
+ \frac{\|\nabla f\|_2}{\sqrt D}\le
+ \begin{cases}
+ .072+.63R_e+.25D&\text{in I},\\
+ .080+.75R_e+.31D&\text{in II}.
+ \end{cases}
+\]
+Together with $S_{32}$ these give the inputs of G314, (314.1).
+In the shear of G314, \S2 use \eqref{pr-dual} with $p_0=.0713,.08$
+and $(d_0,q_0)=(.50,.17),(.28,.11)$ respectively.
+Retain the contribution $-ab\,t'o X_0^2$ from $GJ=aG+G^2$.
+The coefficients of $w_1,\mathcal N$ after \eqref{pr-g297} are
+positive. As in G314, \S3 the explicit $b^2$ slope at fixed
+$\gamma$ is positive and the remaining $\gamma$ slope is negative.
+Consequently first increase $b^2$ to $1/16$, then decrease $\gamma$
+to $.49+R_e-1.51k_m/16$ with the corresponding bound $k_m$ of
+$S_{32}$. Now \eqref{pr-polynomial} is affine in $\lambda$ and
+concave in $R_e$. Use $\lambda=.085,.31$ and
+$R_e=0,.10$ at $z=.347x$ in I or $R_e=0,.164$ at $z=.490x$
+in II. All eight degree-eight lower bounds for $1000\mathcal P$
+have positive Bernstein coefficients.
+
+The intervals and their subcases include all their shared endpoints.
+In each case the positive sign contradicts a necessary inequality,
+proving Proposition~\ref{pr-exclusion}.
+
+\subsection{Proof files and exact comparisons}\label{pr-evidence}
+The identifiers above refer to the mathematical calculations in
+\path{src/} at the reference revision
+\texttt{052ccab7d4670c06691e453177a0812cf66a13cd}.
+The five indices are \texttt{CONTACT-PRESSURE-015-ASSEMBLY.md}
+and its counterparts numbered 018, 020, 022 and 025.
+Use \path{replays/low/T256a.md} and, in \path{replays/medium/},
+T260a--c, T263a--b, T266a, V271--V276 (including V274a) and V279.
+The matrix and exterior expansions are also given in
+\path{replays/medium/analytic-derivations.md}. In particular, the
+derivation of \eqref{pr-derivative}, the two signs in
+Section~\ref{pr-repairs} and the last quadratic maximum in
+Lemma~\ref{pr-entrylemma} apply in place of any extrapolation of T260b,
+the assertion $K_s<.08$ on $s\le.70$ or a reference to T269a.
+
+For $P(x)=\sum p_jx^j$ of degree at most $m$ the Bernstein coefficients
+on $0\le x\le1$ are $\sum_{j\le i}p_j\binom ij/\binom mj$.
+Their positivity implies positivity on the entire interval. Thus the
+endpoint reductions in Section~\ref{pr-terminals} require checks of
+$16+16+4+8+8+4+8=64$ univariate polynomials. Here are the executable
+calculations relative to \path{replays/}.
+\begin{itemize}
+\item In \path{low/} use \path{entry_exact.py} for the initial
+bounds, \path{exact_feedback_checks.py} for the successive estimates,
+\path{independent_checks.py} for T253 and the contraction,
+and \path{exterior_exact.py} for the exterior bounds. \path{G303-replay.py} checks the coefficient
+envelopes used for the first sixteen polynomials.
+\item In \path{medium/}, \path{certify_terminals.py} checks all 36
+polynomial signs including the variance allowance, and
+\path{certify_face_reductions.py} checks the reductions.
+Use \path{certify_gaps.py}, \path{certify_weak_axes.py},
+\path{analytic-exterior.py}, \path{certify_gradients.py} and the
+fit and reciprocal calculations indexed by \path{SHA256.json}.
+\item In \path{quarter/}, \path{independent_exact.py} checks the
+twelve terminal bounds and the three gradient signs.
+\path{low_lambda_exact.py}, \path{spectral_exact.py},
+\path{v283_exact.py} and \path{repair_exact.py} check the low
+$\lambda$ derivative, spectral rows, angular bounds and last
+quadratic maximum, respectively. In \path{quarter-extra/} use
+\path{s29_interval.py}, \path{damping_interval.py},
+\path{quarter_scalar_exact.py} and \path{pressure_moment_interval.py}
+with their directed interval kernel.
+\end{itemize}
+The calculations check scalar inequalities after the variational
+reduction. The reduction explains why these finite domains suffice.

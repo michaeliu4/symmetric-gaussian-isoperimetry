@@ -1,0 +1,19 @@
+lower floors 3 13 minimum gap 5.308078277126195e-06 edge 17 [1.3766981994919978, 1.3766981994919978]
+lower floors 4 18 minimum gap 1.2555758326212063e-07 edge 23 [1.343611210327475, 1.343611210327475]
+cutoffs 3 6
+cutoffs 4 6
+knot 3 .617634 [2.513055614461927e-08, 2.513055614461927e-08]
+knot 3 .617635 [-4.5501250766501715e-09, -4.5501250766501715e-09]
+knot 4 .60058488 [1.30864133231892e-10, 1.30864133231892e-10]
+knot 4 .60058489 [-6.65570853448436e-11, -6.65570853448436e-11]
+round separation and local BV radius windows passed
+R093 eighteen exact circumradius gates min 2.6270638072537062e-05
+V061 true-knot endpoint 0 [-1.5378436522258914e-32, -1.5337753878087208e-32]
+V061 true-knot endpoint 1 [3.1122902557362157e-34, 3.5191166974532734e-34]
+V061 seven normalized Gaussian seeds passed
+G076 twelve exact seed enclosures passed
+Traceback (most recent call last):
+  File "replays/ten/aperture/independent_apertures.py", line 139, in <module>
+    assert F(21*prod(range(1,24,2)),50*factorial(24))*F(1,2)**22<F('5.1e-20')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

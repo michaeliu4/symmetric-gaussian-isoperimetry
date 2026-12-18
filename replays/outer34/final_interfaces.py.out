@@ -1,0 +1,7 @@
+G085/G087 covariance/U/radius gates PASS 24
+isolated covariance gate PASS 7 .646 [0.007810071697888219, 0.019, 2.325732584936569]
+isolated covariance gate PASS 14 .489 [0.009648951316195566, 0.36, 2.163090128755365]
+R094 preliminary n16 radius PASS 0.0009755751039403734
+S095 ratio endpoint PASS .52132 [0.8957500753800599, 0.8957500753800599]
+S095 ratio endpoint PASS .577 [0.8555849337078821, 0.8555849337078821]
+S095 convexity lower bound and R094 adverse-curvature bounds PASS

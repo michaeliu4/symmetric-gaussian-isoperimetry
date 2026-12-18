@@ -1,0 +1,23 @@
+{
+  "records": 30,
+  "visits": 1430194,
+  "max_depth": 32,
+  "different_from_historical": 0,
+  "positive_signs": 3064651,
+  "smallest_positive_q32": 131,
+  "program": "T203",
+  "args": [
+    "0",
+    "0"
+  ],
+  "power_tests": 700,
+  "guard": "positive=3064651 min=131\nAFFINE_GUARD {\"environment_ok\":true,\"invalid\":false,\"division_by_zero\":false,\"overflow\":false,\"certificate_exit\":0}",
+  "faults_rejected": 5,
+  "source_sha256": "991c8c1ff081b184a9903d00e081ad5cc0e340b31ef73b9727a1fc1df5b3f0b4",
+  "instrumented_sha256": "3e762b87b1f15583c872b7a5ab998addaabb9082708a25a0f1a64f2e9b776ae4",
+  "executable_sha256": "d1532e45db542c4cc5fcfea94d8d5e233a649fa71b9f9e415c3c2d7d03e7f9b7",
+  "output_sha256": "64e7be63b40999dde1a7a01ec3d9e32f893733949cebc3cb6f1cf6e0adcb3446",
+  "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "power_sha256": "d05c4a9579161e269f10bff6297e73c1aff403029471a183e3587c017bf8ad8d",
+  "seconds": 56.697
+}

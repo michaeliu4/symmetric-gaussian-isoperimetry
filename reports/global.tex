@@ -1,0 +1,279 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\dd}{\,\mathrm d}
+\title{From a profile deficit to an actual adjacent-rank contact}
+\author{}
+\date{17 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give a conditional analytic reduction of a dimension-free symmetric Gaussian perimeter deficit to a maximizing contact between two adjacent integer ranks. Its geometric inputs are finite attainment and ordinary stability of the convex essential factor; its scalar inputs are the ordered cylinder diagram and an established outer interval. Equal exterior hazards, rather than equal masses, give the required unshifted pressure bracket. We treat jumps and singular continuous variation of the profile pressure explicitly. The reduction does not require the sharp half-mass value, does not substitute real ranks for integer competitors, and keeps the same actual minimizer for subsequent exclusion estimates.
+\end{abstract}
+
+\section{Inputs and statement}
+Write $I_N$ for the symmetric Gaussian perimeter profile in ambient dimension $N$, in probability normalization, and put $I=\inf_N I_N$. For integer $j\ge1$, let
+\[
+ \rho_j(R)=\frac{2^{1-j/2}}{\Gamma(j/2)}R^{j-1}e^{-R^2/2},\qquad
+ R_j=F_j^{-1},\quad j_j(m)=\rho_j(R_j(m)),\quad
+ J(m)=\inf_{j\ge1}j_j(m).
+\]
+Set $b_j(m)=R_j(m)-(j-1)/R_j(m)=-j_j'(m)$. All masses below are on the larger side of the symmetry $m\leftrightarrow1-m$.
+
+We isolate the inputs that must be established independently of the present reduction.
+\begin{enumerate}
+\item The profiles are continuous, $I\le J$, and $I$ is symmetric and strictly concave on $(0,1)$. At every off-half mass, the dimension-free infimum is attained. Every attaining set has a smooth compact convex essential factor, up to free Gaussian factors. In the larger-side orientation its pressure is $-b$, with $b>0$.
+\item For such a factor of dimension $n\ge2$, put $u=x\cdot\nu$, $U=\E u$, $q=|A|^2$; the expectation is normalized Gaussian boundary area. Then
+\begin{align}
+ \E q&\le1-b/U-2\Var(u)/U^2, & U^2&\le n-1+bU,\label{geom1}\\
+ bU&\le2, & (n+1)b^2&\le4.\label{geom2}
+\end{align}
+At twice differentiability masses, dilation gives
+\begin{equation}
+ I b'\ge2-b/U+2\Var(u)/U^2.\label{dilation}
+\end{equation}
+Here $b=-I'$ at differentiability points. At a corner, the pressure of every attaining factor belongs to $[-I'_-, -I'_+]$.
+\item The consecutive crossings $\tau_k=\tau_{k,k+1}$ strictly decrease to $1/2$. The envelope has rank $k+1$ immediately left of $\tau_k$ and rank $k$ immediately right. The crossing is transverse, with
+\[
+ 0<b_{k+1}(\tau_k)<b_k(\tau_k).
+\]
+The candidate half value is $J(1/2)=c=1/\sqrt\pi$, and the candidate pressures tend to zero as $m\downarrow1/2$. In particular $J$ is concave. We use the outer comparison and scalar bounds
+\begin{equation}
+ I=J\text{ on }[\tau_8,1),\qquad M:=\tau_7,\qquad
+ J(M)>.549,\quad b_8(M)<.38.\label{anchor}
+\end{equation}
+\end{enumerate}
+The rank-one essential factor is a centered interval. Its pressure at mass at least $1/2$ is at least the half-normal median, which exceeds $.38$ (indeed $F_1(.38)\le\sqrt{2/\pi}\,.38<1/2$). It cannot occur in the pressure aperture used below.
+
+The first two inputs concern actual dimension-free minimizers. They must not be inferred for a fixed-dimensional minimizer merely by adjoining coordinates. Conversely, once a set attains $I$, its product with any finite Gaussian factor still attains $I$, since its mass and perimeter are unchanged.
+
+\begin{theorem}[Actual maximizing contact]\label{main}
+Under these inputs, any strict deficit $I(m)<J(m)$ at a nondegenerate mass produces numbers $w<v$ with $1/2<w<v<\tau_8$, and a positive global maximum of
+\[
+ g(h)=\log\frac{1-w(h)}{1-v(h)},\qquad
+ \frac{I(v(h))}{1-v(h)}=h=\frac{J(w(h))}{1-w(h)}.
+\]
+The candidate mass is a knot $w=\tau_k$ with $k\ge9$. For every actual attaining factor at $v$, with pressure $-b$ and essential dimension $n$, there are $R,r$ such that
+\begin{gather}
+ b_{k+1}(w)<b<b_k(w),\label{pressurebracket}\\
+ R_k(w)<R<R_{k+1}(w),\qquad R<U,\qquad
+ k<r:=1+R(R-b)<k+1,\label{radiusbracket}\\
+ k+1\le n\le4/b^2-1,\qquad J(w)-I(v)=h(v-w).\label{dimbracket}
+\end{gather}
+No sharp lower bound for $I(1/2)$ is a hypothesis.
+\end{theorem}
+
+\section{Exterior comparison and the rank diagnostic}
+Let $K$ be an attaining convex factor. The Gaussian Jacobian of its outward normal coordinates is
+\[
+ Z_t=e^{-bt-t^2/2}\prod_{i=1}^{n-1}(1+t\kappa_i)e^{-t\kappa_i},\qquad t\ge0.
+\]
+The exterior normal map is one-to-one, so $(1-v)/I(v)=\int_0^\infty\E Z_t\dd t$. Put $s=\E H=U-b>0$ and $q_0=\E q$. Applying Jensen to $y\mapsto y/(1+ty)$ on the probability measure obtained by weighting principal curvatures by $\kappa_i/s$ gives
+\[
+ \E\sum_i\frac{\kappa_i^2}{1+t\kappa_i}
+ \le\frac{q_0}{1+tq_0/s}\le\frac{U-b}{U+t}.
+\]
+The last map is strictly increasing in $q_0$. Since
+\[
+ \partial_t\log Z_t=-b-t-t\sum_i\frac{\kappa_i^2}{1+t\kappa_i},
+\]
+integration, followed by Jensen for the exponential, proves
+\begin{equation}
+ D(1/U,b)\le\frac{1-v}{I(v)},\quad
+ D(x,b):=\int_0^\infty\exp\left[-bt-\frac{t^2}{2}
+ -(1-bx)\int_0^t\frac{z}{1+xz}\dd z\right]\dd t.\label{exterior}
+\end{equation}
+If $I(v)<J(v)$, this inequality is strict. Indeed constant $u$ on a smooth convex boundary containing the origin would give a centered sphere: at both extreme radial distances the support equals that distance, so the two extrema coincide. Such a sphere cannot be deficient. Thus $\Var(u)>0$ and the first inequality of \eqref{geom1} makes the final curvature bound strictly smaller for every $t\ge0$, and consequently \eqref{exterior} strict.
+
+Differentiation under the integral is justified locally by a Gaussian majorant times a polynomial. On $0\le bx\le1$,
+\[
+ D_x>0,\qquad D_b<0,
+\]
+because the derivatives of its exponent are
+\[
+ \int_0^t\frac{z(b+z)}{(1+xz)^2}\dd z>0,
+ \qquad -\frac{\log(1+xt)}x<0,
+\]
+with the continuous interpretation at $x=0$.
+
+On $[1/2,M]$, monotonicity gives $I,J\ge J(M)>.549$. Concavity, symmetry and \eqref{anchor} put every interior pressure on the completed graph of $I$ in $(0,.38]$: the left derivative of $I$ at $M$ is at least $j_8'(M)$ because $I\le j_8$ and equality holds there. The candidate pressures have the same upper bound. Thus both hazards $h_I=I/(1-m)$ and $h_J=J/(1-m)$ are bi-Lipschitz increasing, since almost everywhere
+\begin{equation}
+ h_I'=\frac{h_I-b}{1-m},\qquad h_I\ge2(.549)>.38,\label{hazardslope}
+\end{equation}
+and likewise for $J$. Upper bounds follow from concavity, the bounded pressure and $M<1$.
+
+For an interior mass $v$, write $b_-=-I'_-(v)$ and $b_+=-I'_+(v)$. For every $b\in[b_-,b_+]$, the equation
+\begin{equation}
+ D(x,b)=1/h_I(v)\label{root}
+\end{equation}
+has exactly one solution with $0<x<1/b$. To see the lower crossing, approach $v$ from the left through differentiability masses. Equations \eqref{exterior} and \eqref{geom2} give
+\[
+ D(b_-/2,b_-)\le1/h_I(v),\qquad D(0,b_-)<1/h_I(v).
+\]
+The latter persists for $b\ge b_-$ by $D_b<0$. At the other endpoint,
+\begin{align*}
+ D(1/b,b)&=\int_0^\infty e^{-bt-t^2/2}\dd t\\
+ &\ge\sqrt{\pi/2}(1+.38^2/2)-.38-.38^3/3
+ >.94>\frac{.5}{.549}\ge1/h_I(v).
+\end{align*}
+Here we used monotonicity in $b$ and the cubic lower Taylor polynomial for $e^{-.38t}$. This proves existence and uniqueness. The implicit function theorem makes $x$ a smooth function of $(h,b)$ near each compact portion of the completed graph. Set $R=1/x$ and $r=1+R(R-b)$; then $R>b$.
+
+For every actual pressure, \eqref{exterior} and $D_x>0$ imply $R\le U$, strictly at a deficit. Equation \eqref{geom1} now gives $r\le n$, again strictly at a deficit, since $s\mapsto s(s-b)$ is strictly increasing for $s>b$.
+
+\section{Monotonicity through singular pressure variation}
+Keep $d_*=R(R-b)>0$ fixed while varying $R$. Direct substitution in \eqref{exterior} yields
+\[
+ D(1/R,b)=\int_0^\infty e^{-Rt-t^2/2}(1+t/R)^{d_*}\dd t
+ =\frac{1-F_{1+d_*}(R)}{\rho_{1+d_*}(R)}.
+\]
+This is an identity for a scalar integral in real rank, not a competitor comparison. Its derivative in $R$, with $d_*$ fixed, is $-1+bD$. Therefore
+\begin{equation}
+ -x^2D_x+(2-bx)D_b=-1+bD.\label{identity}
+\end{equation}
+At almost every mass the concave profile has a second-order expansion. The dilation upper support then gives \eqref{dilation}. Since $1/U\le x$, define
+\[
+ e=b'-(2-bx)/I\ge0.
+\]
+It is strictly positive almost everywhere on the open deficit set: there $R<U$ and $b>0$. Differentiating \eqref{root} in mass and using \eqref{identity} gives
+\begin{align}
+ x'+x^2/I&=(-D_b/D_x)e,\label{xdiff}\\
+ -r'&=\left[R+(2R-b)R^2(-D_b/D_x)\right]e.\label{rdiff}
+\end{align}
+
+These almost-everywhere identities alone would not justify monotonicity. Here is the missing measure-theoretic step in explicit form. Complete every jump of the monotone function $b=-I'_+$ by its vertical segment and parametrize the resulting graph on a compact interior interval by $t=v+b$. Both $v(t)$ and $b(t)$ are nondecreasing and $1$-Lipschitz, and $v(t)+b(t)=t$. Composing with the smooth root map gives Lipschitz $x(t)$ and $r(t)$. Where $\dot v>0$, the mass identities hold almost everywhere after change of variables: a mass-null exceptional set has preimage on which $\dot v=0$ almost everywhere, by the one-dimensional area formula. Where $\dot v=0$, Lipschitz continuity of $h_I$ gives $\dot h_I=0$, and \eqref{root} gives
+\[
+ \dot x=(-D_b/D_x)\dot b\ge0,\qquad
+ \dot r=-\left[(2R-b)R^2(-D_b/D_x)+R\right]\dot b\le0.
+\]
+Consequently $r$ is nonincreasing along the entire completed graph, including its singular continuous part. Across any nonempty open mass interval of deficit it decreases strictly: \eqref{rdiff} is strictly negative at almost every mass there, and the area formula transfers its integral to the graph parameter. This also shows exactly why downward jumps in $r$ cannot be discarded.
+
+\section{Selecting and locating the maximum}
+Use the common hazard interval $[2c,h_J(M)]$. It is contained in the range of $h_I$, because $I(1/2)\le c$ and $h_I(M)=h_J(M)$. Let $v=h_I^{-1}(h)$ and $w=h_J^{-1}(h)$. Then $v\ge w$ and $g\ge0$, and $g=0$ at the upper endpoint. Every deficit on $[1/2,M]$ produces $g>0$ at the corresponding candidate hazard. At each positive displacement,
+\[
+ h_J(v)>h_J(w)=h_I(v),
+\]
+so $I(v)<J(v)$ and \eqref{anchor} implies $w<v<\tau_8$.
+
+If $I(1/2)=c$, the lower endpoint also has $g=0$. Otherwise its actual mass $v_0$ is strictly above half. Strict concavity and symmetry give a positive lower bound on the actual pressures near $v_0$, whereas the candidate pressures tend to zero at half. The inverse-function rule for bi-Lipschitz maps gives, almost everywhere on each candidate arc,
+\begin{equation}
+ g'(h)=\frac1{h-b(v)}-\frac1{h-b_j(w)}.\label{gprime}
+\end{equation}
+Thus $g'>0$ almost everywhere sufficiently near the lower endpoint. Absolute continuity excludes a maximum there. A positive global maximum is therefore interior, including when the original strict deficit occurred precisely at half.
+
+At fixed $h$, implicit differentiation in \eqref{root} shows $x_b=-D_b/D_x>0$, and hence
+\[
+ r_b=-(2R-b)R^2(-D_b/D_x)-R<0.
+\]
+At the candidate pressure $b_j(w)$ the solution of \eqref{root} is exactly $R_j(w)$ and $r=j$. Equation \eqref{gprime} therefore has the sign of $j-r$.
+
+On a single rank-$j$ arc, monotonicity of $r$ means this sign can change only from negative to positive. A positive maximum in the interior of the arc would force a constant positive interval on at least one side: if $r\ge j$ at a graph point over the maximum, then $g'\le0$ to its left; if $r\le j$, then $g'\ge0$ to its right. Either conclusion and global maximality force constancy on that side. Constancy would imply $r=j$ almost everywhere on a nonempty deficit interval, contradicting strict decrease. Thus every positive global maximum is at a knot.
+
+At $w=\tau_k$, the same argument works for every point of the actual vertical pressure segment. A value $r\ge k+1$ forces constancy on the left, where the candidate rank is $k+1$; a value $r\le k$ forces constancy on the right, where it is $k$. Hence $k<r<k+1$ on the entire segment. Strict decrease in $b$ at fixed $h$ gives \eqref{pressurebracket}, and strict decrease of $R$ in $b$ gives \eqref{radiusbracket}. The integer dimension conclusion follows from $r<n$, while \eqref{geom2} supplies the upper bound. Finally $w<\tau_8$ gives $k\ge9$, and the equal-hazard identity gives \eqref{dimbracket}. This proves Theorem~\ref{main}.
+
+\section{A uniform curvature gate without a half-value theorem}
+\begin{lemma}\label{rankfloor}
+Every actual essential factor at a mass $v\in(1/2,M)$ has dimension at least eight. If the ordinary trace stability inequality
+\[
+ (n+2)b\le(3-\E q)U
+\]
+is supplied, then $I(1/2+\delta)+3\delta^2/2$ is concave on $[0,M-1/2]$.
+\end{lemma}
+\begin{proof}
+Extend the completed diagnostic graph at $M$ to the pressure $b_8(M)$ of the actual rank-eight ball. First variation puts that pressure between the one-sided profile pressures. It is at least the left pressure, and is less than $.38$. The same root construction and monotonicity therefore extend to this final vertical segment. At the ball pressure, the exact exterior chi ratio gives $r=8$. Hence $r(v)\ge8$ for every earlier mass and every pressure on its completed graph. Since $n\ge r$, every actual essential dimension is at least eight.
+
+The trace inequality now gives $b/U\le3/(n+2)\le.3$. At almost every mass, dilation and $I\le c$ imply
+\[
+ I''\le-\frac{2-b/U}{I}\le-\frac{1.7}{c}<-3.
+\]
+The singular second derivative of the concave function $I$ is nonpositive. Adding $3\delta^2/2$ thus gives a concave function, first on the open interval and then through the endpoints by continuity.
+\end{proof}
+
+Write $D=M-1/2$, $y=D-\delta$, and $p=I(M)$. For every actual pressure, including at a corner, this lemma and the left endpoint slope comparison at $M$ give
+\[
+ 3\delta\le b\le.38-3y,\qquad
+ I(1/2+\delta)\ge p+by+1.5y^2.
+\]
+Symmetry supplies the zero supergradient at half; no equality of the half values is asserted. These are the geometric prerequisites for the endpoint-based matrix-regression bounds. In particular a separate prescribed-rank-seven value theorem is unnecessary for this rank floor.
+
+\section{Positive weights for the signed tube comparison}
+At the contact pressure $b$, let $\widehat R_i$ solve $\widehat R_i-(i-1)/\widehat R_i=b$ for $i=k,k+1$, and put $m_i=F_i(\widehat R_i)$, $P_i=\rho_i(\widehat R_i)$. The strict pressure bracket gives $m_k<w<m_{k+1}$. We verify $P_k>P_{k+1}$, which is needed for the signs of the weights.
+
+At fixed $b$, write $x=1/R$, $d=(1-bx)/x^2$, $Y=1/\rho_{d+1}(R)$ and $z=bx$. The gamma normalization gives
+\begin{align*}
+ \log(Y/\sqrt\pi)&=\mathcal J(d)+\mathcal L(x),\\
+ \mathcal J(d)&=\log\Gamma((d+1)/2)-\tfrac d2\log(d/2)+\tfrac d2-\tfrac12\log(2\pi),\\
+ \mathcal L(x)&=\sum_{j\ge0}\frac{b^{j+2}x^j}{2(j+1)(j+2)}.
+\end{align*}
+The convergent digamma integral yields
+\[
+ \mathcal J'(d)=\tfrac12\int_0^\infty e^{-dt}\left(\frac1t-\frac1{\sinh t}\right)\dd t
+ \ge\frac1{12(d^2+1)}.
+\]
+For the last bound use $\sinh t\ge t+t^3/6$ and Jensen with the probability density $d^2te^{-dt}$, whose second moment is $6/d^2$. It follows that
+\[
+ -\partial_x\mathcal J\ge\frac{x(2-z)}{12((1-z)^2+x^4)},\qquad
+ \mathcal L'\le\frac{b^3}{12(1-z)}.
+\]
+For $d\ge7$, $b\le.38$ and $b\le3x$, one has $x<.378$, $z<.144$, so these bounds give $-\partial_x\mathcal J>.15x$ and $\mathcal L'<.043x$. Therefore $Y'<0$.
+
+This range contains the two nodes and the interval between them without any additional scalar pressure estimate. Indeed $n\ge k+1$ and \eqref{geom2} imply $b\le2/\sqrt{k+2}$. The rank-$(k+1)$ pressure radius increases with $b$, and at the upper value it equals $\sqrt{k+2}$. Hence
+\[
+ b\widehat R_{k+1}\le2,
+\]
+so $b\le2x<3x$ throughout the interval between the nodes, while $d\ge k-1\ge8$. Since $x_k>x_{k+1}$, we obtain $Y_k<Y_{k+1}$, that is, $P_k>P_{k+1}$. Also $D_k>D_{k+1}>0$ by $D_x>0$.
+
+Solve $aY_i+\gamma D_i=1$ at $i=k,k+1$. With $\Delta=Y_{k+1}D_k-Y_kD_{k+1}>0$,
+\[
+ a=\frac{D_k-D_{k+1}}\Delta>0,\qquad
+ \gamma=\frac{Y_{k+1}-Y_k}\Delta>0,\qquad C=a+\gamma/2.
+\]
+Equivalently $C-\gamma(m_i-1/2)=P_i$. Concavity of $j_i$ with derivative $-b$ at $m_i$ gives
+\[
+ P_i\ge J(w)+b(w-m_i).
+\]
+Interpolating with the positive weights whose mean of $m_k,m_{k+1}$ is $w$ proves $C-\gamma(w-1/2)\ge J(w)$. Moreover
+\[
+ \gamma<\frac{P_k}{1-m_k}<\frac{J(w)}{1-w}=h.
+\]
+The first inequality follows from $a=P_k-\gamma(1-m_k)>0$; the second follows from strict increase of the fixed-rank chi hazard and $m_k<w$. For completeness its reciprocal is
+\[
+ \int_0^\infty\frac{\rho_k(R+t)}{\rho_k(R)}\dd t,
+\]
+which strictly decreases in $R$, because the logarithmic derivative of $\rho_k$ strictly decreases. Therefore
+\begin{equation}
+ C-\gamma(v-1/2)\ge J(w)-\gamma(v-w)
+ =I(v)+(h-\gamma)(v-w)>I(v).\label{surplus}
+\end{equation}
+
+Define $\psi(s)=(1+s)_+e^{-s}$ and
+\[
+ Y_K=\int_{\mathbb R}(C+\tfrac\gamma2\operatorname{sgn}t)
+ e^{-bt-t^2/2}\prod_i\psi(t\kappa_i)\dd t.
+\]
+The positive part gives the exterior mass exactly. For negative $t$, every interior point has a nearest boundary foot, at a distance no larger than the first focal distance. Integrating the nonnegative normal Jacobian up to that first focal distance counts it at least once; beyond that distance the product of positive parts is zero. The area formula consequently gives the interior mass as a lower bound for this integral. Since both weights $C\pm\gamma/2$ are positive,
+\[
+ I(v)\E Y_K\ge(C+\gamma/2)(1-v)+(C-\gamma/2)v
+ =C-\gamma(v-1/2)>I(v).
+\]
+Thus every actual maximizing contact satisfies $\E Y_K>1$. Any independently proved upper bound $\E Y_K\le1$ at these contacts excludes it. The pressure nodes use $w$; the normal geometry and mass in the last display use $v$.
+
+\section{Interfaces and limits}
+The conclusion supplies a single actual maximizing contact to retain throughout any later pressure or dimension exclusions. If an exclusion holds for all such contacts with $0<b\le.25$, and the next estimates exclude essential dimensions at least $49$ when $b>.25$, then the same surviving contact has $n\le48$. If the independently proved scalar bound $b_k(\tau_k)\le(1+.413/k)/\sqrt{k}$ is supplied, its right side at $k=17$ is less than $.25$ and decreases with $k$; hence such a contact has $9\le k\le16$. This implication does not replace an actual contact by an arbitrary dimension-$48$ minimizer.
+
+A separate lower scalar bound $b_{k+1}(\tau_k)>1/\sqrt{k}$ supplies the range used by some later estimates. Since $b>1/\sqrt{k}$ and $R(R-b)>k-1$, evaluating the latter quadratic at $\sqrt{k}$ gives $R>\sqrt{k}$ and hence $1/R<b$. Thus, with $a=1/U$ and $x=1/R$,
+\[
+ b/2\le a<x<b.
+\]
+Without that lower scalar bound, $x<b$ has not been proved merely by existence of the diagnostic; existence gives $x<1/b$. Neither of these all-rank scalar bounds is needed for Theorem~\ref{main} or the positive tube weights above.
+
+These statements neither establish the pressure exclusions nor return the result to every prescribed finite dimension. They also give no equality classification at a knot, where the positive displacement needed above is absent. If a downstream estimate uses the sharper half-based bound $I(1/2+\delta)\ge c-b\delta$, that estimate still needs an independently established half value. The bypass here supplies only
+\[
+ \log\frac{(1-2\delta)c}{I(v)}=\log\frac{2c}{h}<0
+\]
+at the selected interior contact. It does not supply a specified negative multiple of $\delta$.
+\end{document}

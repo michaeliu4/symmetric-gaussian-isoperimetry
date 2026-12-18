@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "replays/cap/B152-tangent.py", line 2, in <module>
+    import sympy as S
+ModuleNotFoundError: No module named 'sympy'

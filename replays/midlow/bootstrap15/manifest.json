@@ -1,0 +1,81 @@
+{
+  "reference": "base-edition",
+  "files": [
+    {
+      "path": "T215-original.py",
+      "sha256": "c86821c82867389be7d7bb1db3c9939d6cdb2a5c4b8559926de8796bf84daba5"
+    },
+    {
+      "path": "T215-portable.py",
+      "sha256": "c86821c82867389be7d7bb1db3c9939d6cdb2a5c4b8559926de8796bf84daba5"
+    },
+    {
+      "path": "T215.log",
+      "sha256": "549482cecfd2f686f42683011e44a6680a74a95a4395a513f30135304c6d1015"
+    },
+    {
+      "path": "T216-original.py",
+      "sha256": "3885d5c0355cb071606e863c8121a8586d9bfff1a506f221dd86e4f5d0dc899d"
+    },
+    {
+      "path": "T216-portable.py",
+      "sha256": "3885d5c0355cb071606e863c8121a8586d9bfff1a506f221dd86e4f5d0dc899d"
+    },
+    {
+      "path": "T216.log",
+      "sha256": "b2710899ecbe361e9c88878c55c944e1c8a7b8a9eadc9cdf15f3843734b7c75d"
+    },
+    {
+      "path": "T217-original.py",
+      "sha256": "21ab9d5df28a16bd902210a4e62f8679cbae9e9ca50d9b174fbb5b116bab47c7"
+    },
+    {
+      "path": "T217-portable.py",
+      "sha256": "b6d71aa88f71a66d89cd9541929119301c7340b3c0cfbefefa415ffccdd3e36e"
+    },
+    {
+      "path": "T217.log",
+      "sha256": "a72141f3476c909981fa1cf2612f2a41435021922bdaf9ef9440d3058a6f6d6a"
+    },
+    {
+      "path": "T218-original.py",
+      "sha256": "5b3886c95abc7015314046bd7e6089cb89bedf5911ac8799c1ce2acedbff212c"
+    },
+    {
+      "path": "T218-portable.py",
+      "sha256": "c2eff7f124920419f9f1d8214bcf2e66d2749d14252f16c06208d81c705a1f64"
+    },
+    {
+      "path": "T218.log",
+      "sha256": "836b92fa4f6d9b087680b0e97370298baa9b4a07f7cc22b1d675310dfecc6dea"
+    },
+    {
+      "path": "biased_mean-first.log",
+      "sha256": "a8f9aa687b714f65df89fbd87bd43ab50d564fa1f5df9def70a781bf0065514b"
+    },
+    {
+      "path": "biased_mean.log",
+      "sha256": "3b77dc5d2b365f3dea52e4305b05b3090a262d9c4d57280b3a3bc2f46bd4fc41"
+    },
+    {
+      "path": "biased_mean.py",
+      "sha256": "7b861a5d707c993eb467c5f217f26c442f7526074af6df41e233013a5a4fce2b"
+    },
+    {
+      "path": "interfaces.log",
+      "sha256": "65d2f09de764f3e77763112e9ced8d1cc3dd93534d1e7d0be72f82d9d142c534"
+    },
+    {
+      "path": "interfaces.py",
+      "sha256": "e3fa31d97c330803e6b899ded9cd3b9701b90093da1a2910ae6ea6f14df83bed"
+    },
+    {
+      "path": "transport.log",
+      "sha256": "23147807ded9fac3fc7482c8de28f70f14571a5ba6bc62299eba50f6d0c9b706"
+    },
+    {
+      "path": "transport.py",
+      "sha256": "e6a728fc1a2d47eb0146f3c149ed4359a269287eae3acc882bd915a0f22e5693"
+    }
+  ]
+}

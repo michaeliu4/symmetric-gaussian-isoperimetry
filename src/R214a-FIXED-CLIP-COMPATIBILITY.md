@@ -1,0 +1,7 @@
+# R214a: fixed clipping at L=2.10 on the outer high-angle shoulder
+
+Replace the clipping convention of R214 by \(\min(2.10,\kappa_i)\) throughout, to match T159. The scalar denominator \(1-bs\lambda\) remains a lower bound since \(\kappa_i\le s\lambda\), \(\lambda=.90\) or \(1\) as there. The only change through s=2.50 is the B121 debit
+\[
+ .169\sum_i\kappa_i(\kappa_i-2.10)_+ \le .169s(s-2.10)_+
+\]
+using \(\kappa_i\le s,\sum_i\kappa_i^2=s^2\). Subtract this *once*, before clearing denominators. In the final interval [2.10,2.50], all endpoint and separate-concavity reductions of R214 persist, as this debit is independent of x,z,b. The same rational Bernstein test with just this additional term has all coefficients after clearing denominators >1009, >1507 in the two packets respectively (companion .py/.txt). Earlier intervals need no debit. The T159 positive addition \(.00185[s-22.5(s-.70)_+^2]_+\) to the low P is supported on [0,.90]; there \(s^2+bxs-1\le-.01\), so it only improves the scalar side. The power .034 left correction is included as in R214. This interface is conditional on the same shared hypotheses as R214, in particular the field and D bounds and B121; it does not resolve angles below .620.

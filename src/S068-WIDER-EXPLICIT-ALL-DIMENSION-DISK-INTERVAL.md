@@ -1,0 +1,13 @@
+# S068. A wider explicit disk interval, through 31.25% smaller-side mass
+
+**Result.** Put `H₆=A₆(2/√7)=7^(5/2)/85≈1.5251978146`, `m₆=1−exp(−H₆²/2)≈0.6874885551`. In every finite ambient dimension `n≥2`, the symmetric Gaussian perimeter minimum equals the centered disk-cylinder profile `j₂(m)` for larger-side mass `m₆<m<tau_12`; only centered disk cylinders minimize in that open interval. Continuity gives the value, not a uniqueness assertion, at `m₆`. The upper knot `tau_12` retains the slab/disk tie of [S58](S058-EXACT-SLAB-SWITCH-AND-OPEN-DISK-SIDE.md). Hence disks win from the approximately 29.3739% smaller-side switch through at least 31.25% smaller-side mass. This improves the previous [S067](S067-EXPLICIT-ALL-DIMENSION-DISK-INTERVAL.md) interval, not the full predicted disk branch.
+
+Use S067's first-contact argument verbatim with `m₆` in place of `m₅`, including [G29 compact factor attainment](G029-OFF-HALF-FINITE-ATTAINMENT.md), [S51 local disk isolation](S051-QUADRATIC-LOCAL-STABILITY-OF-CYLINDERS.md), the planar equality case, and the derivative (b≤r₂(m_*)−1/r₂(m_*)) from the exact disk side to the right. Suppose such a contact occurs at `m_* > m₆`. Its hazard is `r₂(m_*)>H₆>1.525`. The rank split is:
+
+1. Ranks one and two are excluded as in S067.
+2. Rank three is ruled out by the checked [S66](S066-RANK-THREE-DISK-DEPARTURE-PRESSURE-STRIP.md) contact exclusion and the preceding higher-pressure comparisons (its low-pressure hazard ceiling is below 1.499).
+3. Rank four is ruled out by the checked [T85](T085-RANK-FOUR-DISCOUNTED-DISK-COMPARISON.md) contact exclusion and the older cap from .848 upwards, as in S067.
+4. Rank five is ruled out by [T86](T086-RANK-FIVE-DISCOUNTED-DISK-COMPARISON.md). The mass and multiplier restrictions of its support proof hold: `m_*>m₆>.67438`, `b≤b₂(m_*)`, and the hazard gate gives `.77<b≤2/√6<.817`.
+5. By the monotone exterior-hazard cap of S53–55 (as used in S58 and S067), all ranks at least six satisfy hazard `≤H₆`, contradiction.
+
+The exact χ₆ tail at `r=√7` is `exp(−7/2)(1+7/2+7²/8)` and its density is `r⁵ exp(−r²/2)/8`, so the displayed cutoff is exact as a bound, not a conjectured maximal switch. With the first-contact contradiction established, apply the same rank analysis at any equality in the interior of this interval to get uniqueness. It gives all prescribed finite values there because the disk is an admissible competitor in every `n≥2`. No Viana, dimension-free profile preprint, or phase-field width is needed for this interval; no classification is claimed at the still-unresolved disk side closer to the ball switch.

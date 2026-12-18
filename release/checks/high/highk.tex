@@ -1,0 +1,679 @@
+\section{The last three crossings in bounded dimension}
+\label{hk-section}
+
+We describe the local exclusions used after the contact construction in
+Section~7 of the paper.  Throughout, a \emph{contact} means a strict positive
+maximum in that construction, attained by a smooth compact convex essential
+factor of a dimension-free minimizer.  Its effective dimension is $n$, and
+its tangent dimension is $d=n-1$.  Ordinary even stability is available;
+whenever a test uses an additional Gaussian coordinate, its justification is
+dimension-free minimality.  Embedding an arbitrary fixed-dimensional
+minimizer would not justify that test.
+
+The pressure is $-b$.  The enclosures used below are
+\begin{equation}\label{hk-pressures}
+\begin{array}{c|ccc}
+ k&14&15&16\\ \hline
+ b&(.26824,.27140)&(.25910,.26195)&(.25083,.25342).
+\end{array}
+\end{equation}
+All intervals in a finite check are closed enlargements of these strict
+physical bounds.  This section treats $n=15$--$48$ at $k=14$,
+$n=16$--$48$ at $k=15$, and only $n=17$--$27$ at $k=16$.
+The common-field argument for $k=16$, $n\ge28$, is separate.
+
+The proof has two parts. In 28 cases we obtain an integral which is
+strictly negative by stability but has a nonnegative lower bound after a
+spectral estimate. In the other 50 cases we obtain incompatible bounds
+for two global quantities, the defect and the reference displacement.
+The two arguments are alternatives. All calculations use the same
+actual mass $v$ and reference mass $w$ as in Section~\ref{sec:assembly}.
+
+\subsection{One pair of fields, with complementary estimates}
+\label{hk-mechanism}
+
+Normalize Gaussian boundary measure to have total mass one, and write $Y$
+for position, $\nu$ for the outward unit normal, and $A$ for the shape
+operator, extended by zero on the normal line.  Put
+\begin{gather}
+ u=Y\cdot\nu,\qquad a=(\E u)^{-1},\qquad p=au,\qquad
+ \eps=a^2,\qquad \mathsf B=b/a,\label{hk-variables}\\
+ D_*=da^2+ab-1
+     =a^2\E|Y-\nu/a|^2,\qquad
+ L=a^2(|Y|^2-\E|Y|^2),\qquad
+ W=1+D_*+L-p^2\ge0.\label{hk-physical}
+\end{gather}
+Thus $D_*$ is a global defect, whereas $L$ and $W$ vary over the boundary.
+The source notes call $W$ their pointwise $D$.  In their complementary
+moment arguments another $L$ means $\Lambda/b^2$, where
+\begin{equation}\label{hk-normal-defect}
+ \Lambda=1-ab-\E|A|^2\ge2\E(p-1)^2.
+\end{equation}
+We denote this latter quantity by $\ell_{\rm n}=\Lambda/b^2$ here.
+Likewise $\mathsf B$ in \eqref{hk-variables} is not the product $ab$ used
+in several moment estimates.
+For the normal moments write
+\[
+ N=\E\nu\nu^{\mathsf T},\quad F=\E A+bN,\quad M=F/a,\quad
+ R_{\rm n}=\tr(\E A^2-N+bNF^{-1}N),\quad
+ \Gamma=R_{\rm n}+\Lambda.
+\]
+In the high-dimensional moment calculations the source symbol $M$
+instead denotes $\E A=F-bN$. The curvature defect in the exterior comparisons is
+$T=b^{-1}\E\tr A(A-a\Pi)^2$, where $\Pi=I-\nu\nu^{\mathsf T}$.
+
+The useful normal regression is
+\begin{equation}\label{hk-frame}
+ \Sigma=\E YY^{\mathsf T},\qquad
+ K=a^{-1}\E[(\nu/p)Y^{\mathsf T}]\Sigma^{-1},\qquad
+ H_0=KY-\frac{\nu}{ap},\qquad \E H_0Y^{\mathsf T}=0.
+\end{equation}
+A radial test and a test involving $H_0$ see different parts of the same
+defect.  Their combination is more effective than estimating the two
+normal columns independently.  With $r=1+\mathsf B L/4$, the ordinary test
+uses $(r^{-2}-p^{-2})/(2\eps)$; a tapered radial term supplies the second
+test.  Centering both tests has a nonzero cost.  The signed two-mean
+calculation pays this cost together, using its radial credit exactly once.
+
+Throughout the frame argument, $\alpha=.85$. The radial coefficient is
+$\beta=.17$, except at $k=15$ where it changes to $.19$ for $21\le n\le25$
+and $.21$ for $26\le n\le29$. Take $\sigma=.90$, except at $k=16$,
+$17\le n\le20$, where $\sigma=.88$. With the switch $L_*$ given below,
+$\eta=\min(L_+^5/L_*^4,L_+)$, except at $k=16$, $n=17,18$, where
+$\eta=\min(L_+^4,L_+)$. Here $L_+=\max(L,0)$.
+
+\begin{lemma}[From the test fields to a scalar sign]\label{hk-frame-transfer}
+Write $\ell=L/\eps$, $X_*=a\Pi Y$, $z=(p/r^2-1/p)/2$,
+$h=p^{-2}-p/r^3$, $Z=a\nabla((p-r)/\eps)/p^2$ and
+$\vartheta=2(\sigma-r^{-2})/\mathsf B$. Take
+$\phi=z/(\eps p)$ and the radial taper $\eta=\eta(L)$ of the
+applicable row. For $f=\phi,\ell$, put $m_i(f)=\E(p^i f)$ and
+$C(f)=2m_1(f)m_2(f)-m_1(f)^2$. Suppose the signed centering estimate is
+\begin{equation}\label{hk-signed-cost}
+ 2\eps\{\alpha C(\phi)+\beta C(\ell)\}
+ -2\beta\mathsf B D_* \E(pL)<C_*\E L^2 .
+\end{equation}
+Then the expression below has strictly negative expectation.
+\begin{align*}
+ &|\nabla H_0|^2-(1-ab/p)|H_0|^2
+ -a\mathsf B p^2r^{-3}H_0\cdot(\nabla H_0)X_*\\
+ &+2|Z|^2+\mathsf Bp^{-2}X_*\cdot Z
+ +\mathsf B\vartheta(p^2|Z|^2+\mathsf B X_*\cdot Z/2)
+ -\mathsf B\sigma p^2 Z\cdot K^{-1}\nu\\
+ &+\mathsf B(hX_*-\vartheta p^2Z)\cdot(\nabla H_0)^\top\nu
+ -a\mathsf Bph H_0\cdot KX_*\\
+ &+\alpha\{(2/\eps-\mathsf B/p)z^2-|Z+\mathsf B h X_*/2|^2\}\\
+ &+\beta\{4p^3(L-\eta)X_*\cdot Z
+ +\mathsf Bp(L-\eta)(L-2(p-1))\\
+ &\hspace{4em}+p^2[\eta((2/\eps-\mathsf B/p)L-2\mathsf B D_*/p)
+       -4\eta' W]\}-C_*L^2 .
+\end{align*}
+Here $K$ is invertible by the row's frame estimates.
+\end{lemma}
+\begin{proof}
+The position and support drifts are $\mathcal D Y=b\nu-Y$,
+$\mathcal Dp=(1-q)p-ab$, $q=|A|^2$. Thus
+\[
+ (-\mathcal D-q)(pY)=-2\nabla(p-r),\qquad
+ (-\mathcal D-q)\nu=0.
+\]
+Self-adjointness cancels the integral of $p^2 Z\cdot K^{-1}\nu$.
+Pair the equation for $pH_0=K(pY)-\nu/a$ with
+$\nu(1-p^{-2}-\mathsf B\vartheta/2)/(2\eps)$.
+Expanding as in \texttt{S98zo}, (zo.2)--(zo.3), and integrating
+$\operatorname{div}_\gamma(r^{-3}\Pi Y)$ against $p^2|H_0|^2$
+shows that the first three lines of the expression have zero sum in expectation.
+The derivative $\vartheta'=r^{-3}$ explains the exponent in $h$.
+
+Since $(\mathcal D+1+q)p=2p-ab$, ordinary even stability of
+$p(f-m_1(f))$ gives
+\[
+ -\mathcal Q(pf)\le 4m_1(f)m_2(f)-(2\E p^2+ab)m_1(f)^2
+ \le 2C(f).
+\]
+Expanding $-\eps\mathcal Q(p\phi)$ gives the expected value of the
+$\alpha$ term before multiplication by $\alpha$. For the radial test
+integrate $\operatorname{div}_\gamma(p^2(L-\eta)\Pi Y)$ using
+$\mathcal D\ell=-2\ell+2\mathsf B(p-1)$. This gives the term in
+braces multiplying $\beta$, in expectation, as
+$-\eps\mathcal Q(p\ell)-2\mathsf B D_*\E(pL)$.
+This proves the assertion by \eqref{hk-signed-cost}. Only the
+identities of \texttt{S98zr}, (zr.3), are used here. The numerical
+bounds below are specific to the present crossings.
+\end{proof}
+
+To pass to a scalar inequality, reserve part of the first gradient
+term for the odd gap and apply Young's inequality to the mixed term
+in the first line. Write $R_*,\tau_*>0$ for the remaining coefficients
+of $|\nabla H_0|^2$ and $|H_0|^2$. Use the identities
+\[
+ (\nabla H_0)^\top\nu=\Pi K^\top\nu+Z+\frac{\mathsf B X_*}{2p^2},
+ \qquad \Pi K^{-1}\nu=pX_*-ap\Pi K^{-1}H_0.
+\]
+In the two column terms use the first identity in proportion $U$
+and the second in proportion $1-V$, where $U,V\in[0,1]$.
+Completing squares in the normal row and in $H_0$ costs
+\[
+ \frac{(1-U)^2\mathsf B^2}{4R_*}|hX_*-\vartheta p^2Z|^2+
+ \frac{\eps\mathsf B^2}{4\tau_*}
+ |(1-V)\sigma p^3K^{-\top} Z-phKX_*|^2 .
+\]
+The mixed product in the last square uses $K^{-1}K=I$.
+The tangential rows remain available at this stage.
+After this integration by parts and the spectral split, a typical
+pointwise lower form is
+\begin{equation}\label{hk-schur}
+ \mathcal A|Z|^2+\mathcal C X_*\cdot Z
+       -\mathcal P|Z|+\mathcal E,
+ \qquad |X_*|^2=W,
+\end{equation}
+where the stated centering charge has already been subtracted from
+$\mathcal E$.  A sufficient sign is
+$\mathcal P\ge0$, $\mathcal A>0$ and
+$4\mathcal A\mathcal E\ge(\mathcal P+|\mathcal C|\sqrt W)^2$.
+The polar comparison retains $K^\top K$ and its inverse in the second square.  Their eigenvalue costs cannot simultaneously take
+opposite worst endpoints. For the explicit improvement of \texttt{V197},
+\S1, let $Z_0\ge|\mathcal C|\sqrt W$, $G=\mathcal P+Z_0$.
+If the endpoints of the spectrum of $K^\top K$ give lower coefficient
+pairs $(\mathcal A,\mathcal E+e_1)$ and $(\mathcal A+a_1,\mathcal E)$
+with $e_1,a_1\ge0$, one may add
+\[
+ \min\left\{4\mathcal A e_1,
+   \frac{Z_0G^2a_1}{\mathcal A Z_0+G a_1}\right\}
+\]
+to $4\mathcal A\mathcal E-G^2$ when $Z_0>0$.
+Indeed the coordinatewise cost with a minus sign is concave in the
+eigenvalue, being a constant minus nonnegative multiples of the
+eigenvalue and its reciprocal. Pay $\mathcal P|Z|$ by Young's inequality
+with quadratic coefficient $\mathcal A\mathcal P/G$ (omit it for
+$\mathcal P=0$), then minimize in each component of $Z$ at each
+endpoint, distributing the constant with the squared components of the
+unit direction of $X_*$. For $W=0$ any unit vector suffices.
+The local Young parameters, supporting
+tangents and orders of square completion may vary from rectangle to
+rectangle without changing the differentiated fields.
+
+Near the spherical point, the calculation first factors
+$z=z_1(p-r)$ and $h=-t_1z$.  It therefore tests a quadratic form in $(L,z)$
+without dividing by a possibly zero displacement.  At large positive $L$,
+the taper equals $L$ and cancels the singular columns; $1/L$ then puts the
+remaining tail on a compact interval, including its endpoint zero.
+On each intervening region, \eqref{hk-physical} supplies the restrictions
+\begin{equation}\label{hk-domain}
+ p\ge p_0,\qquad L\ge p_0^2-1-D_0,\qquad
+ p^2\le1+D_0+L
+ \quad\text{if }D_*\le D_0.
+\end{equation}
+Empty rectangles are discarded only by such necessary conditions.
+All joins retain the same frame, taper, spectral multiplier and centering
+debit.  A Lipschitz taper used in a first-order divergence has no derivative
+atom at its corner; on a level set the gradient of $L$ vanishes almost
+everywhere.
+
+The strict contradiction is integrated. The actual centering cost is
+strictly smaller than the charged constant times $\E L^2$, while the
+completed lower form is nonnegative.  If $\E L^2=0$, the compact essential
+boundary has constant radius and is a centered sphere, which cannot be a
+strict deficit against the cylinder envelope.  Similarly $\Lambda=0$ in
+\eqref{hk-normal-defect} forces constant support and a sphere.  These cases
+are separated before using ratios of positive defects.
+
+\subsection{An inequality for the global defect}
+\begin{lemma}[The complementary moment]\label{hk-cubic}
+Let $P=I-N$, $A_0=\E A$, $U=\tr(\E A^2-A_0P^{-1}A_0)$, and
+$y=a/b$. If $\operatorname{sym}(A_0P^{-1})\succeq gbI$ with $0<g\le y$,
+then
+\begin{equation}\label{hk-cubic-ineq}
+ (gD_*/y-\Lambda-U)^2
+ \le (1/y-b^2-db^2g)\,[T-g(D_*-\Lambda)+(2y-g)U].
+\end{equation}
+\end{lemma}
+\begin{proof}
+The map $Jv=\Pi P^{-1/2}v$ into square-integrable tangent fields
+is an isometry. Write $C=J^*AJ\succeq gbI$ by similarity and
+$B_0=J^*A^2J-C^2\succeq0$. Expanding
+$(AJ-JC)^*A(AJ-JC)\succeq0$ gives
+$J^*A^3J\succeq C^3+CB_0+B_0C$. Since
+$\tr(PCB_0)=\tr(A_0P^{-1}P^{1/2}B_0P^{1/2})
+\ge gb\tr(PB_0)=gbU$,
+\[
+ bT\ge\tr(PC(C-aI)^2)+2(gb-a)U.
+\]
+In a $C$-eigenbasis give $\lambda_i(C)-a$ weight
+$P_{ii}(\lambda_i(C)-gb)$. From
+$\tr P=d$, $\tr(PC)=(1-ab)/a$, $\tr(PC^2)=1-ab-\Lambda-U$,
+the mass times $b$ is $1/y-b^2-db^2g$ and the first moment is
+$gD_*/y-\Lambda-U$. The last display bounds the second moment by
+$b$ times the bracket in \eqref{hk-cubic-ineq}. Cauchy's inequality
+gives the result.
+\end{proof}
+
+For the high-dimensional comparisons below, put $l=\ell_{\rm n}/D_*$.
+The same normal residual $R_{\rm n}$ controls $U$ and occurs in the
+inverse-moment bound. Eliminate it as in \texttt{S98zzzy}, (Y.1),
+using the first-coordinate tangent of \texttt{R193a} with the
+row's constants. This gives affine bounds $U/D_*\le u(l)$ and
+$T/D_*\le t(l)$ on a closed interval. If $b\le b_+$ and
+$f(l)=g/y-b_+^2l-u(l)>0$, \eqref{hk-cubic-ineq} requires
+\[
+ D_* f(l)^2\le(1/y-b^2-db^2g)
+       [t(l)-g+gb_+^2l+(2y-g)u(l)] .
+\]
+The reductions of \texttt{S99d}, \S2, and \texttt{S98zzzx}, \S3,
+lower $D_*$ first and then $d,b$ to their specified endpoints.
+At a constant cutoff $D_*=K_*$ the right side $H(l)$ is affine.
+To refute the inequality on $[0,e]$ test the two endpoint differences
+and $K_*f(0)f(e)-(H(0)+H(e))/2$. These are its three Bernstein
+coefficients. The moving cutoff at $n=26$, $k=14$, instead uses
+four cubic coefficients after enclosing the reciprocal root.
+
+\subsection{The crossing of ranks fourteen and fifteen}
+\label{hk-fourteen}
+
+For $n=15,16,17$, notes \texttt{V241}, \texttt{V242} and \texttt{S99r}
+use one common frame.  Their simultaneous bounds include
+\begin{equation}\label{hk-fourteen-inputs}
+ 1.004<\mathsf B<1.095,\quad p>.357,\quad D_*<.158,\quad
+ \|K\|<2.21,\quad\|K^{-1}\|\le2.25.
+\end{equation}
+The coordinate-orthogonal odd gap exceeds $1.680$.
+The switch is $L_*=6/5$. The taper is $\min((5/6)^4L_+^5,L_+)$, switching at $L=6/5$;
+the combined centering cost is strictly below $.013\E L^2$.
+In particular, there is no positive lower cutoff on $D_*$ in dimension 15.
+
+The central rectangles are
+\[
+ \begin{array}{c|c}
+ L&p\\ \hline
+ {}[-.28,0]\ \text{or}\ [0,.35]&[.83,1.348]\\
+ {}[.35,.50]&[1.015,1.15].
+ \end{array}
+\]
+They are intersected with \eqref{hk-domain}.  Below $L=6/5$,
+\texttt{V242} checks the complement: $p\le.83$, $L\le-.28$,
+$L\ge.35$ outside the narrow support interval, and all $L\ge.50$.
+The physical ceilings $p<.94$ on $L\le-.28$ and $p<1.54$ on the entire
+finite complement justify its outer edges.  The tail includes $L=6/5$.
+The 75 central rectangles, the tail polynomial and all 12,853 exceptional
+leaves have completed exact checks.  The tail's positive minimum is
+greater than $6.05\cdot10^{-9}$; the exceptional Schur minimum exceeds
+$1.0948\cdot10^{-5}$.  These are signs of the reduced forms, not a search
+over convex bodies.
+
+The other dimensions compare lower and upper prices for the same global
+defect.  Put $c=1/R$, where $R$ is the real reference radius at the paired
+mass; here $c>.25785$.  The following table records the actual joins.
+\begin{center}\small
+\begin{tabular}{c p{.57\linewidth} l}
+\toprule
+$n$&Contradictory necessary conditions&Sources\\
+\midrule
+18&$D_*>.0888$ and $D_*\le.0888$&G277, T234\\
+19&$D_*>.110$ and $D_*\le.110$&G276, V239\\
+20&$D_*>.130$ and $D_*\le.130$&G275, T232\\
+21&$D_*>.148$ and exclusion of $D_*>.148$&G274, T230\\
+22&$.162<D_*<.172$, $\ell_{\rm n}<.30D_*$;
+ $c-a>.16191D_*$ but $c-a<.16144D_*$&G272--273, R224\\
+23&$D_*<.180$ but $D_*>.184$&V236, G272\\
+24&$D_*<.203$ but $D_*>.203$&R223, G271\\
+25&$D_*>.220$ but no $.220<D_*<.321$&G268--269\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here \texttt{R221} supplies $0<D_*<.321$ for $14\le d\le24$.
+In the $n=22$ row, $a<.230$ and $D_*<.172$ give
+$(c-a)/D_*>(.25785-.230)/.172>.16191$, while (273.2) gives
+$(c-a)/D_*<.109413+.173419(.30)<.16144$.
+
+The normal-position regression error is kept in both inequalities until
+elimination.  In \texttt{T231}/\texttt{V239}, the normal-column recovery
+\emph{replaces} the old squared-trace recovery.  Adding both would spend
+the same residual twice. Apply the trace correction of
+Section~\ref{supp-trace} in \texttt{G277}, \texttt{T234} and
+\texttt{V239}, including the repeated expansion in \texttt{V239}, \S4.
+At $n=18$ use \texttt{T234}'s corrected signed
+covariance, including its $.35$ shift and the \texttt{R226} first-moment
+term; its withdrawn tangential-trace argument is not used.  At $n=19$ the
+first \texttt{V239} row uses the corrected mean floor $.958$.
+
+For $n=26$, \texttt{S99g} keeps $\lambda=\ell_{\rm n}/D_*<.53$ in both
+comparisons.  Its physical cubic gives
+$D_*<.239-.066\lambda$, hence
+$c-a>.11901D_*+.17420\ell_{\rm n}$, contradicting \texttt{G265}.
+The ordinary angular center is established before this last comparison;
+the earlier virtual center is not substituted for it.
+For $n=27$, \texttt{S99e}/\texttt{V230}, row III, give respectively
+$c-a>.209D_*$ and $c-a<.204D_*$.  Finally \texttt{S99d} gives lower prices
+$.250D_*$ on $28\le n\le33$ and $.37D_*$ on $34\le n\le48$,
+against the compatible \texttt{V229} upper prices $.247D_*$ and $.306D_*$.
+For \texttt{V230}, row III, $a\in[.19,.212]$ and
+$\ell_{\rm n}<.835T$ follow from \texttt{S99e}. For rows B and A of
+\texttt{V229}, respectively, \texttt{S99d} gives $a<.2064,.186$,
+$\mu<.277,.321$, $T/D_*<.668,.681$ and $\ell_{\rm n}/T<.93$.
+The requisite lower bounds $a>.17,.14$ follow from $D_*>0$
+at $d\le32,47$, respectively. Here, as in the next crossing,
+\[
+ q=|A|^2,\qquad \chi=\tr(A^3)/q^{3/2},\qquad
+ \theta=\sqrt q\,\chi,\qquad \mu=\E(q\chi)/\E q,
+\]
+with $\chi=0$ at $q=0$. The ordinary center $\E\theta/\E\sqrt q$
+in the reflected comparison is a different quantity.
+
+\subsection{The crossing of ranks fifteen and sixteen}
+\label{hk-fifteen}
+
+Three common frames handle the lower dimensions.  The table gives the
+physical enclosure and the full tail endpoint; $C$ is the charged
+coefficient of $\E L^2$.
+\begin{center}\small
+\begin{tabular}{c c c c c c l}
+\toprule
+$n$&$\mathsf B$&$p_0$&$D_0$&tail $L\ge$&$C$&Sources\\
+\midrule
+16--20&$(1.003,1.18)$&.298&.20&1.20&.018&S98zzzq, V219\\
+21--25&$(1.085,1.28)$&.270&.284&1.20&.039&S98zzzs, V222a/b\\
+26--29&$(1.16,1.345)$&.249&.326&1.30&.048&S98zzzu/v/w, V225a/b\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here the first support inequality is strict, except where the enlarged
+checking rectangle uses its endpoint.  For the three bands, respectively,
+the central $L$ intervals are $[-.28,0]$, $[0,.35]$;
+$[-.20,0]$, $[0,.28]$; and $[-.12,0]$, $[0,.24]$, with $p\ge.83$.
+Their support ceilings are $1.348,1.375,1.375$.
+In each band a further central strip runs from the last positive $L$
+endpoint to $.50$, with $1.015\le p\le1.15$.
+The exceptional notes cover the remaining physical points below the stated
+tail.  Their nonuniform support endpoints must be retained.  An independent
+union check covers all closed joins using \eqref{hk-domain}.
+
+For $n=26$--$29$ there is also one fixed radial skew correction of zero
+integral.  Its divergence proof does not divide by $\nabla L$ and remains
+valid on level sets with positive measure.  The negative-sector comparison
+\texttt{V225b} requires its local parameter to satisfy $U\ge.71$ wherever
+$L<-.12$; the allowed choices obey this restriction.  Projected-column
+improvements are used only with the verified sign of the cross term.
+The polar and tangential Schur corrections are alternative estimates, not
+additional independent credits.
+
+Three corrections are needed in the preceding bootstrap.
+First, the reference-displacement identity in the revised \texttt{V220} is
+\begin{equation}\label{hk-displacement}
+ a^2(n-r_*)=D_*+(c-a)\frac{1+a/c-ab}{c},\qquad
+ r_*=1+c^{-2}-b/c.
+\end{equation}
+The earlier extra factor $a/c$ is incorrect.  Second, \texttt{V223}'s
+polynomial $P(r,e)$ need not be positive on its entire bounding rectangle.
+Here $r^2=w/T$, $e^2=\ell_{\rm n}/T$, and
+$w=J(\sqrt q,\sqrt q)/b^2$, with $J$ the augmented Jacobi form of
+\texttt{V223}.  Its nonnegative angular energy $k_{\rm ang}$ satisfies,
+on actual states,
+\[
+ 0\le \frac{k_{\rm ang}}T
+ \le1-.97r^2+.0585er-.0238e^2,
+ \quad
+ P=1.915(1-.97r^2+.0585er-.0238e^2)+.1941(e^2+er)\ge0.
+\]
+It increases as $e$ is raised from the physical value to $1.115$.
+The denominator $H=3.2A^2-.1941e^2P$, with
+$A=1-.0585e^2-.1048er$, decreases along this path and is positive at
+its final endpoint.  This physical-state argument justifies the intended
+upper-envelope comparison; positivity at infeasible points such as
+$(r,e)=(1.03,0)$ is neither true nor needed.
+Third, the actual-tilt costs in \texttt{T217}/\texttt{T218} can be proved
+without their unlisted $.66$ and $.69$ product bounds: use
+$(1-t_i)k_i<.71$ and, respectively, $C_{ii}<.81$ and $C_{ii}<.73$
+in their specified $C$-eigenbasis.
+The resulting $C_2$ bounds are $3.900373/3.643924$ and the $C_t$ bounds
+$.365088/.355725$, within the unchanged permissible constants.
+
+The ordinary odd bound from \texttt{T212},
+$\lambda_{d+2}^{\rm odd}>1.772-.00575d$, supplies the consumer floors
+$1.653,1.634,1.611$ in the three bands.  The position-plane Schur argument
+then gives the required fractions for $H_0$.  The centering extension to
+the middle band's radial coefficient $.19$ uses
+$.19/1.085^2<.17$; the last band retains
+$C_*=\min(.048,.06435D_*\mathsf B^4)$ in \eqref{hk-signed-cost}.
+This coefficient is fixed for the surface. Each rectangle charges an
+upper bound for it, using $.048$ on the tail.
+Neither step spends the odd-projection energy again.
+
+The central, shifted and tail comparisons and the five exceptional
+calculations use this same choice of field. In particular,
+\texttt{V225a} covers 667 rectangles. The rational check subdivides
+these into 274,002 leaves of depth at most 22, with final sign
+$>1.00046\cdot10^{-5}$. The minimum occurs in row 163.
+
+The higher dimensions use a physical cubic and an exterior comparison of
+the same $T$, $\ell_{\rm n}$ and normal error:
+\begin{center}\small
+\begin{tabular}{c c c l}
+\toprule
+$n$&lower $(c-a)/D_*$&upper $(c-a)/D_*$&Sources\\
+\midrule
+30--33&$>.225$&$<.224$&S99b; V228, row 3\\
+34&$>.250$&$<.248$&S99a; V227, $.830$ row\\
+35&$>.271$&$<.260$&S98zzzz; V226b, $.840$ row\\
+36--48&$>.298$&$<.295$&S98zzzy; V226a\\
+\bottomrule
+\end{tabular}
+\end{center}
+For example, the first row has $.1897<a<.2005$,
+$\mu<.270$, $\ell_{\rm n}/T<.857$ and $T/D_*<.692$;
+these fit the \emph{third} \texttt{V228} row.  Using another row's price
+would not suffice. For $n=34$, \texttt{S99a} supplies
+$.18755<a<.18981$, $\mu<.280$ and $\ell_{\rm n}<.830T$.
+For $n=35$, \texttt{S98zzzz} supplies $.1854<a<.1866$,
+$\mu<.267$ and $\ell_{\rm n}<.84T$. For the last row,
+\texttt{R302} gives $\ell_{\rm n}<.857T$ throughout, as required
+by \texttt{V226a}. All four rows use $c>.2495$.
+
+\subsection{The last crossing in dimensions 17 to 27}
+\label{hk-sixteen}
+
+Here one frame is chosen for each effective dimension.  The following
+enlargements give the physical domain \eqref{hk-domain}; $L_*$ is the
+actual taper switch, not an artificial truncation of the tail.
+The letter in the last column completes the source name
+\texttt{S98zzz}; its central/tail proof is paired with the displayed
+exceptional program.
+\begin{center}\small
+\begin{tabular}{c c c c c l}
+\toprule
+$n$&$p_0$&$D_0$&$L_*$&central rectangles&sources\\
+\midrule
+17&.32&.041&1&80&b; V188--189\\
+18&.26&.082&1&157&c; V191\\
+19&.3019&.12&1&184&d; V193\\
+20&.28&.156&1&378&e; V195\\
+21&.304&.188&$9/8$&701&f; V197\\
+22&.291&.217&$7/6$&802&g; V199\\
+23&.288&.248&$5/4$&1561&h; V201\\
+24&.279&.237&$5/4$&1912&i; V203\\
+25&.270&.249&$6/5$&1778&j; V205\\
+26&.271&.267&$6/5$&4992&k; V207\\
+27&.264&.284&$6/5$&4619&l; V209\\
+\bottomrule
+\end{tabular}
+\end{center}
+In row order the charges $C_*$ in \eqref{hk-signed-cost} are
+\[
+ .019,\ .018,\ .017,\ .024,\ .033,\ .039,\ .042,\ .041,\ .034,\ .038,\ .040 .
+\]
+The bounds for $\mathsf B$ used for the exceptional checks are
+\[
+\begin{gathered}
+ (1,1.05),\ (1,1.081),\ (1.033,1.108),\ (1.043,1.138),\ (1.056,1.166),\\
+ (1.068,1.194),\ (1.079,1.187),\ (1.107,1.208),\ (1.125,1.230),\\
+ (1.1396,1.250),\ (1.1537,1.271).
+\end{gathered}
+\]
+For the first two rows the common bounds apply without any ratio split.
+The tail polynomials have actual degrees at most $(12,8)$ in their two
+variables, within the elevated $(14,9)$ or $(14,10)$ Bernstein spaces
+used by the checkers.  Degree verification is necessary: positivity of
+an interpolating polynomial alone would not prove positivity of a
+higher-degree expression.
+
+The changes of taper and spectral weight have a geometric purpose.
+For $n=21$, delaying the taper to $9/8$ avoids paying its full radial
+derivative too early.  Its tail bound uses $\mathsf B\ge1.056$;
+the older shortcut with $\mathsf B=1$ is not used.
+From $n=22$ onward, a global multiplier
+$m=\sqrt{.83}(1-cL_-^2)$ transfers energy from the odd gap to the inverse
+square.  It must be differentiated:
+\begin{equation}\label{hk-weighted-energy}
+ \E m^2|\nabla H_0|^2
+ =\E|\nabla(mH_0)|^2+\E(m\mathcal Dm)|H_0|^2,
+\end{equation}
+where $\mathcal D$ is the drift Laplacian.  The first derivative of $m$
+matches at zero.  For $n=27$ the coefficient is $c=.35$, and the factor
+$1-.35L_-^2$ is retained in the derivative term.  A constant spectral
+fraction cannot replace this calculation.
+
+The upper odd gaps come from ordinary even stability applied to a
+nonzero vector in the entire first $n+1$ odd eigenspace, with $n$ linear
+centering constraints.  That vector need not itself be an eigenfunction.
+The position-plane compression is a matrix argument, using the exact
+position drift and the negative position plane; it is not simultaneous
+diagonalization.  In dimension 22 its sharper input
+$\Gamma<.0118$, $\|aM\|<.465$, $\Sigma>.837I$ gives the low-mode
+fraction $q_0<.007835331<.00784$.  The coarser residual $.0122$ alone
+does not yield that consumer bound.  For $n=23$--$27$ the quoted losses
+$.00562,.00653,.00751,.00628,.00695$ mean
+$(\lambda-\beta_0)q_0$, not $q_0$.
+
+One precursor polynomial needs correction.  In \texttt{R282}, with
+$u_0=1.375$, the small-curvature comparison is
+\begin{align}
+ \mathcal Y={}&
+ \left[\frac{(u_0-.254)^2}{d}+\frac{u_0^2}{d^2}
+       -\frac{\xi u_0^2T}{.6}\right]T^2D_2
+ -(u_0T/d+.4u_0+.0635\delta T^2)^2,\label{hk-r282}\\
+ \mathcal P={}&(\mathcal K+\xi T^3/.6-.6)TD_2+\mathcal Y.\nonumber
+\end{align}
+Here $d=21$, $T=u^2+.6|Y-u\nu|^2$, $\xi=.000125$, $\delta=.00038$,
+\[
+ D_2=\frac{14}{15}-\frac{\delta T^2}{.6u_0^2},\qquad
+ \mathcal K=(.454T-2.40)(1-T/24)^2
+             -[.0028+\delta(1+.546/2)]T^2.
+\]
+This $T$ is not the global curvature defect used above; $\mathcal K$
+is the scalar denoted $K$, not $K_0$, in \texttt{R282}.
+The missing factor $u_0^2$ in the negative term is essential.
+After correction, the Bernstein coefficients of $\mathcal Y,\mathcal P$
+are respectively greater than $(2.40,1.26)$ on $[8,20]$ and
+$(5.93,13.51)$ on $[20,47]$.  The downstream spectral constants are unchanged.
+
+The normal-frame bounds likewise use the corrected noncommuting resolvent
+of \texttt{V200}: if $\Sigma=D+tQ$ and
+$R_Q=Q^{1/2}(I+tQ^{1/2}D^{-1}Q^{1/2})^{-1}Q^{1/2}$, then
+\[
+ K-K_0=(I-N-t\Delta)D^{-1}R_QD^{-1}.
+\]
+Both inverse factors are required.  The normal variance retained in the
+base term pays its loss.  At $n=25$ the central proof charges $.034L^2$,
+whereas the exceptional check pays the stronger $.036L^2$; the larger
+payment there is conservative.  At $n=26,27$ the longitudinal tensor
+completion spends the remaining tangential column only once.
+In \texttt{V208}/\texttt{V209}, $1.505$ is the full shifted-norm radius
+and $1.490$ bounds only its projected column; they are not interchangeable.
+
+Both \texttt{V207} and \texttt{V209} start with 370 rectangles.
+The rational checks use 54,945 and 103,710 leaves, respectively.
+The lower bounds for the Schur signs exceed $1.0006\cdot10^{-5}$
+and $1.0003\cdot10^{-5}$. Subdivision in \texttt{V207} differs
+slightly from the original partition of 54,949 leaves. The check
+reconstructs every rectangle from its rational endpoints and verifies
+all divisions and sign tests for the chosen parameters.
+
+\paragraph{Position modes.}
+For clarity, the position projection used in R297, R299 and R303
+can be obtained without a separate invertibility assumption. Regard
+$Y$ and $\nu$ as maps from $\R^n$ to the odd functions via inner
+products. Let $P_-$ project onto the first $n$ odd modes of the
+positive drift operator and set $P_+=I-P_-$. If the remaining
+eigenvalues are at least $1+\sigma$, the position equation gives
+$\|P_+Y\|\le b\|\nu\|/\sigma$. Thus, for $\Sigma\succeq s_0 I$,
+\[
+ (P_-Y)^*(P_-Y)\succeq
+ \bigl(s_0-b^2\|N\|/\sigma^2\bigr)I .
+\]
+The bracket is positive on the rows in \nolinkurl{15-aperture}.
+Since both spaces have dimension $n$, the adjoint has the same
+lower singular-value bound. Applying it to the first eigenfunction
+gives the starting spectral bound of R281. This supplies the step
+attributed in those rows to R295a.
+
+\subsection{What the finite checks establish}
+\label{hk-verification}
+
+\begin{lemma}[The 78 bounded cases]\label{hk-exclusion}
+At a strict positive maximum as in Section~\ref{sec:assembly}, none
+of the pairs
+\[
+ (14,15\text{--}48),\qquad(15,16\text{--}48),\qquad(16,17\text{--}27)
+\]
+is possible, where the second entry denotes the effective dimension.
+\end{lemma}
+\begin{proof}
+For $k=14$, $n=15$--$17$, for $k=15$, $n=16$--$29$, and for
+$k=16$, $n=17$--$27$, use Lemma~\ref{hk-frame-transfer}.
+For each fixed field the central and exceptional calculations must
+cover the physical region all the way to $L=L_*$.
+For completeness the following checks suffice to verify the joins.
+Take the initial closed rectangles of the central recursions, the
+shifted rectangles of \texttt{S98zzzw} where present, and the
+initial rectangles of the exceptional programs. For each rectangle
+merge its $\mathsf B$ intervals and check the two endpoints and all
+internal joins against the row's ratio interval. For $k=16$ the tighter
+upper bounds for $1+D_*$ on each band $[m,M]$ follow from
+\[
+ 1+D_*=(d+\mathsf B)b^2/\mathsf B^2
+ \le \min\{1+D_0,(d+m)(.25342/m)^2\}.
+\]
+Cut $[p_0^2-1-D_0,L_*]$ at every radial rectangle endpoint.
+On a closed piece $[l,h]$, merge the support intervals of the
+rectangles spanning that whole piece, beginning at $p_0$.
+In every case the final connected interval reaches a point
+$P$ with $P^2\ge1+D_0+h$. This covers \eqref{hk-domain}
+including all seams. The exceptional programs start from
+$21$, $132+1034+700$ and $2019$ rectangles with ratio bands,
+respectively. Below the switch the signs therefore apply everywhere.
+Above it the analytic estimate covers $p\ge1$ and the compactified
+polynomials cover $p_0\le p\le1$. Thus the integrated lower bound
+is nonnegative, a contradiction.
+
+For $k=14$, $18\le n\le25$, the two necessary conditions in
+Section~\ref{hk-fourteen} have empty intersection in every row,
+including equality at each split. For $26\le n\le48$ there and for
+$k=15$, $30\le n\le48$, the lower bounds obtained from
+Lemma~\ref{hk-cubic} strictly exceed the upper bounds for the
+same $c-a$, since $D_*>0$. This accounts for $28+8+23+19=78$ pairs.
+\end{proof}
+
+For the derivations start with
+\nolinkurl{src/S98zzzb-WORKING-CENTERED-FRAME-SCALAR-REDUCTION.md}.
+The frame computations for $k=14$ use \nolinkurl{replays/tie14/S99r.py}
+and \nolinkurl{replays/tie14/V242-exact.py}. For $k=15$ use the
+four scripts \texttt{S98zzzq}, \texttt{S98zzzs}, \texttt{S98zzzu},
+\texttt{S98zzzw} under \nolinkurl{replays/tie15} and the five
+exceptional scripts in its \texttt{portable} directory. For $k=16$ use
+the \texttt{-exact.py} versions under \nolinkurl{replays/tie16},
+with \nolinkurl{partition_replay.py} for the last two exceptional
+calculations. The detailed scope and correction records are
+\texttt{tie14.md}, \texttt{tie15.md}, \texttt{15-bootstrap.md},
+\texttt{15-aperture.md}, \texttt{16-aperture.md}, \texttt{tie16.md} and \texttt{16-odd.md}
+in the accompanying audit reports.  Use the revised \texttt{V220}, the trace correction of Section~\ref{supp-trace} and the
+historical filenames resolved by the artifact-version map; equal numerical
+labels in the earlier pressure series need not denote the same lemma.
+
+An implementation correction is necessary in several exceptional Python
+programs since \texttt{max(0,...)/2} can create a binary floating zero and
+contaminate an otherwise rational Schur sign.  The accepted copies use
+rational zero and exact rational division.  Decimal-parser adaptations
+also preserve rational values.  A floating computation may propose a
+partition or an algebraic parameter, but it cannot accept a sign.
+Together with the central and tail estimates these calculations
+exclude the contacts in the ranges of this section. The comparison
+at the $16/17$ crossing for $n\ge28$ takes a different form.

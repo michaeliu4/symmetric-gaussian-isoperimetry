@@ -1,0 +1,12 @@
+T261-left covariance Bernstein numerator minimum 4.715081105878637e-06
+T261 full z coefficient Bernstein numerator minimum 0.00010326993383529412
+T261-right covariance Bernstein numerator minimum 3.7825354224796796e-06
+T261 full z coefficient Bernstein numerator minimum 0.00010326993383529412
+T264-left covariance Bernstein numerator minimum 1.2128930324491124e-05
+T264-right covariance Bernstein numerator minimum 4.673974528e-05
+T264 full z coefficient Bernstein numerator minimum 1.2137142857142857e-05
+T265 completion Bernstein numerator minimum 3.241458782608696e-05
+T265 lambda slope 0.02003202712425513
+T267 reciprocal trace Bernstein numerator minimum 1398014950755164.0
+T267 intercept 0.007511421681621733
+All listed polar-price completion checks passed exact arithmetic.

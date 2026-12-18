@@ -1,0 +1,19 @@
+R267 weak A num margin 28418796131.0 depth 0
+R267 weak B num margin 1.7360580804220845e+21 depth 0
+R267 weak C num margin 47703124868928.0 depth 0
+R267 root chord num margin 0.000311 depth 0
+R267 final quadratic num margin 0.001525 depth 0
+R267 large A num margin 0.00067312 depth 0
+R267 large opposition num margin 0.0020199138495238097 depth 0
+R269 C num margin 1496443491019.0 depth 0
+R269 A num margin 4602042887.0 depth 0
+R269 B num margin 3.1152433649431226e+26 depth 0
+R269 root chord num margin 2.42624e-05 depth 0
+R269 final quadratic num margin 0.00047 depth 0
+R267/R269 continuous opposition passed on every h interval.
+R260 A num margin 0.36769795 depth 0
+R260 B num margin 0.09014821 depth 0
+R260 P num margin 0.07914417777777778 depth 0
+R260 root chord num margin 8.542437675192879e-06 depth 0
+R260 final num margin 0.0004662612701871429 depth 1
+R260 .18 full-gradient scalar opposition also passed.

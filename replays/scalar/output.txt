@@ -1,0 +1,9 @@
+PASS inverse-branch ODE and lower-comparison polynomial on 0<=h<=2
+PASS xi(0)=2/3, xi'(0)=8/135, xi''(0)/xi'(0)=-2/21
+PASS older-source Jensen moment bounds and beta_z margin
+PASS full moving-rank continuation margins for every 0<u<=1/2
+PASS all 8 quantile/CDF/density brackets and m4<.616
+644239668d2b496333a840adeaf48241c5976bbf7f366ba9c407d51ec55f823f src/RANK-SCALAR-AND-ENVELOPE-MANUSCRIPT.md
+5b0cd5b6e1967d19506bb362dab55a266d6dbd8766c9653ed7873c12931655d1 reports/scalar-inputs/ranks.tex
+fcbbef6a9c1998c29b5c41166db54729304d11310fb488e3339fa073d5636ce4 reports/scalar-inputs/order.tex
+All exact checks passed. Limit, crossing and comparison arguments are proved in reports/scalar.md.

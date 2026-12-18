@@ -1,0 +1,52 @@
+lambda denominator 0.740621745098979
+rank coefficient 16/25 0.9603463900819791
+rank coefficient 69/100 0.958078891649108
+rank coefficient 71/100 0.9536090619779539
+rank coefficient 73/100 0.9488801297442595
+rank coefficient 3/4 0.9444180163723672
+rank coefficient 77/100 0.9387859258298824
+rank coefficient 79/100 0.9343904113178977
+rank coefficient 161/200 0.9223052859145786
+a>.14 from defect and d<=47 0.0433212
+x>.14 from d<=47 0.0788
+a<.22039 directly for d>=27 0.0094373067
+first R292 y transition 0.0007982
+second R292 y transition 0.0009969
+integer descent 29 4.77904e-05
+integer descent 28 5.57148e-05
+integer descent 27 3.88283e-05
+integer descent 26 2.55546e-05
+rank threshold above .84 28 0.0006033853058742858
+affine roof contradiction 28 6.033738986588556e-07
+rank threshold above .84 27 0.0018899858349748148
+affine roof contradiction 27 1.686013582400115e-07
+rank threshold above .84 26 0.0032559402509292307
+affine roof contradiction 26 1.3522159500885643e-06
+T203 relaxed roof 21/25 0.0376
+T203 relaxed roof 87/100 0.00955
+T203 relaxed roof 87/100 0.01605
+T203 relaxed roof 9/10 0.0
+T203 relaxed roof 9/10 0.0085
+T203 relaxed roof 49307/50000 0.0011781
+T203 roof below .84 is redundant 0.0266
+printed .729 bound is false 4.588234745413885e-06
+corrected .72901 bound 5.4117652545861146e-06
+mixed .73 bound 0.0009954117652545861
+pure .691 bound 0.0003407572171715635
+v<.85 from z>=.83 0.037345
+decreasing a-dependent support bound 3.3586290365088494
+angular cap 37/40 0.005206223907293985
+angular cap 24/25 0.0011086498019404478
+z<1.142 0.002164
+pure hinge .099 8.315686511557025e-05
+hinge derivative below .88 0.0039124
+pstar endpoint slope 0.047920984944
+hinge price within support reserve 1.09536
+pure R>.103 0.00010960869565217391
+pure p>45*.075^2 0.008015504638671875
+mixed p>45*.069^2 0.002855
+pure h<.28 0.0556
+mixed h<.29 0.051975
+mixed low cubature weight >1 0.133
+pure low cubature weight >1 0.174725
+PASS 51 rational/enclosed signs and 3 exact identities

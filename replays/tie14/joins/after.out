@@ -1,0 +1,45 @@
+{"independent_exit": 0, "seconds": 0.9469819068908691, "sha256": "e02b93d00233d6f1d33fd3030e8ffcf9fff0ebca3fde901f8dff86cfc6af42f1"}
+{
+  "B196-pure": {
+    "seeds": 187,
+    "visits": 23215,
+    "max_depth": 25,
+    "matches_archived_nonclock_fields": true
+  },
+  "B196-mixed": {
+    "seeds": 98,
+    "visits": 166366,
+    "max_depth": 30,
+    "matches_archived_nonclock_fields": true
+  },
+  "B201-pure": {
+    "seeds": 55,
+    "visits": 17319,
+    "max_depth": 19,
+    "matches_archived_nonclock_fields": true
+  },
+  "B201-high": {
+    "seeds": 30,
+    "visits": 1973392,
+    "max_depth": 29,
+    "matches_archived_nonclock_fields": true
+  },
+  "B203-high-small": {
+    "seeds": 20,
+    "visits": 5712,
+    "max_depth": 9,
+    "matches_archived_nonclock_fields": true
+  },
+  "B201-seam": {
+    "seeds": 8,
+    "visits": 104574,
+    "max_depth": 23,
+    "matches_archived_nonclock_fields": true
+  },
+  "B203-seam": {
+    "seeds": 14,
+    "visits": 191596,
+    "max_depth": 21,
+    "matches_archived_nonclock_fields": true
+  }
+}

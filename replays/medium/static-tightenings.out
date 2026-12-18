@@ -1,0 +1,26 @@
+S18 lambda face margin 0.0008106692496056133
+S18 gamma face margin 0.00045980043277901234
+S18 t face margin 0.002314173686280709
+S18 first gamma floor margin 0.00013302219381280787
+S18 second gamma floor margin 0.00518486241935841
+S18 D face margin 0.0008138101324562514
+R264 gamma face margin 0.00046132200348992695
+R264 lambda face margin 0.005319754684010388
+R264 size margin 0.0008754825838992958
+R264 t margin 0.0005269896333678777
+R266 gamma face margin 0.0003322425230158821
+R266 lambda face margin 0.0006556410019393232
+R266 size margin 0.0005131020490587145
+R266 t margin 0.00013045553329728797
+Static pressure/angular/size tightenings passed directed intervals.
+G307 normal face margin 0.011113850180823724
+G307 normal slope margin 0.6673095207440262
+S25 normal face .46 margin 0.0007962141973374048
+S25 normal face .80 margin 0.05335484975045067
+S24 exterior .607 margin 0.0007822874162867127
+S24 exterior .607 margin 0.035965242843902935
+S24 exterior .578 margin 0.0002569122420417068
+S24 exterior .578 margin 0.03078581186360015
+S24 exterior .579 margin 0.0006502802153991714
+S24 exterior .579 margin 0.0046407598274221295
+Normal contraction and damped exterior displacement comparisons passed.

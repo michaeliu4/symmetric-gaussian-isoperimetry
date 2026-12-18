@@ -1,0 +1,162 @@
+{
+  "verdict": "PASS",
+  "original_wedge_invocations": 104,
+  "original_wedge_visits": 34084680,
+  "remaining_invocations": 1465,
+  "remaining_output_rows": 1571,
+  "remaining_visits": 93824139,
+  "groups": [
+    {
+      "program": "R196-large",
+      "invocations": 104,
+      "output_rows": 104,
+      "visits": 2490542,
+      "depth": 32
+    },
+    {
+      "program": "R197-large",
+      "invocations": 52,
+      "output_rows": 52,
+      "visits": 2662172,
+      "depth": 29
+    },
+    {
+      "program": "R198-large",
+      "invocations": 216,
+      "output_rows": 216,
+      "visits": 1625014,
+      "depth": 25
+    },
+    {
+      "program": "R199-large",
+      "invocations": 162,
+      "output_rows": 162,
+      "visits": 28537874,
+      "depth": 28
+    },
+    {
+      "program": "R200-large",
+      "invocations": 504,
+      "output_rows": 504,
+      "visits": 11538326,
+      "depth": 29
+    },
+    {
+      "program": "R201-large",
+      "invocations": 196,
+      "output_rows": 196,
+      "visits": 12186006,
+      "depth": 32
+    },
+    {
+      "program": "T192-large",
+      "invocations": 3,
+      "output_rows": 3,
+      "visits": 2012377,
+      "depth": 40
+    },
+    {
+      "program": "T193-large",
+      "invocations": 2,
+      "output_rows": 2,
+      "visits": 140386,
+      "depth": 28
+    },
+    {
+      "program": "T194-large",
+      "invocations": 1,
+      "output_rows": 1,
+      "visits": 108805,
+      "depth": 21
+    },
+    {
+      "program": "T195-large",
+      "invocations": 6,
+      "output_rows": 6,
+      "visits": 595794,
+      "depth": 21
+    },
+    {
+      "program": "T197-large",
+      "invocations": 8,
+      "output_rows": 8,
+      "visits": 982888,
+      "depth": 29
+    },
+    {
+      "program": "T198-large",
+      "invocations": 4,
+      "output_rows": 4,
+      "visits": 2119624,
+      "depth": 38
+    },
+    {
+      "program": "T199-large",
+      "invocations": 23,
+      "output_rows": 23,
+      "visits": 7263565,
+      "depth": 32
+    },
+    {
+      "program": "T199b-large",
+      "invocations": 1,
+      "output_rows": 1,
+      "visits": 5344919,
+      "depth": 42
+    },
+    {
+      "program": "T200-large",
+      "invocations": 42,
+      "output_rows": 42,
+      "visits": 5803686,
+      "depth": 33
+    },
+    {
+      "program": "T201c-large",
+      "invocations": 1,
+      "output_rows": 1,
+      "visits": 3314149,
+      "depth": 33
+    },
+    {
+      "program": "T203",
+      "invocations": 1,
+      "output_rows": 30,
+      "visits": 1430194,
+      "depth": 32
+    },
+    {
+      "program": "T204-large",
+      "invocations": 26,
+      "output_rows": 26,
+      "visits": 2901932,
+      "depth": 37
+    },
+    {
+      "program": "T205",
+      "invocations": 1,
+      "output_rows": 78,
+      "visits": 106680,
+      "depth": 13
+    },
+    {
+      "program": "T206-large",
+      "invocations": 112,
+      "output_rows": 112,
+      "visits": 2659206,
+      "depth": 33
+    }
+  ],
+  "checks": [
+    "exact id and argument correspondence",
+    "no duplicate or missing completion",
+    "zero exits and empty stderr",
+    "all pass flags and recursion-tree count identities",
+    "grid coverage and archived counts",
+    "one-prune source diff only",
+    "owned original source byte identity",
+    "manuscript/archived argument reconstruction",
+    "corrected T199b routing",
+    "R200 suffix preserved"
+  ]
+}

@@ -1,0 +1,11 @@
+T261 local top numerator margin 6.846906041071428e-05 depth 0
+T261 local norm low numerator margin 2.06206381942e-05 depth 0
+T261 local norm high numerator margin 0.0016343628149074036 depth 0
+T261 local normal numerator margin 0.00030479725756511544 depth 0
+T261 global normal numerator margin 0.000134954418329728 depth 0
+T264 local top numerator margin 0.000503207027027027 depth 0
+T264 local norm low numerator margin 0.0003620193048 depth 0
+T264 local norm high numerator margin 0.0014279827105105024 depth 0
+T264 local normal numerator margin 0.00087072 depth 0
+T264 global normal numerator margin 0.00154161 depth 0
+All T261/T264 local/global polar fit branches passed exact arithmetic.

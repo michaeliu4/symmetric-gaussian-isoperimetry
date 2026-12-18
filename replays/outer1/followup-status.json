@@ -1,0 +1,32 @@
+[
+  {
+    "tag": "anchors",
+    "exit": 0,
+    "seconds": 9.68
+  },
+  {
+    "tag": "g073-optimized",
+    "exit": 0,
+    "seconds": 71.83
+  },
+  {
+    "tag": "support",
+    "exit": 0,
+    "seconds": 21.87
+  },
+  {
+    "tag": "g071",
+    "exit": 1,
+    "seconds": 0.49
+  },
+  {
+    "tag": "v057-compatible",
+    "exit": 0,
+    "seconds": 85.63
+  },
+  {
+    "tag": "r058",
+    "exit": 0,
+    "seconds": 8.8
+  }
+]

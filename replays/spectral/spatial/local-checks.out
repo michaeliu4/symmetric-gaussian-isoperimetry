@@ -1,0 +1,8 @@
+V175 variance 3560896436861/86400000000000 0.041214079130335646
+V175 variance 2325636261391/57600000000000 0.040375629538038194
+support cone .68 eta <= j <= eta passed
+G239 near-cone ratios and psi passed
+endpoint rounding and G226 variance payment passed
+G229 square clarified margin 6411894428280702677/662480000000000000000000 9.678623397356453e-06
+G229 negative-t completion passed
+radial ODE and differentiated cancellation passed exactly

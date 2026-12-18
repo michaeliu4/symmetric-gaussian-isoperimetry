@@ -1,0 +1,15 @@
+# Eighth phase, effective dimensions 15 through 47
+
+All 201 pressure intervals in the 17 programs in `replays/outer` other than S097 passed. The nine strips of S097 are accounted for separately in `outer.md`. The comparison concerns stationary contacts throughout a continuous range. The finite tests do not enumerate minimizers.
+
+## Computation
+
+In `replays/chi8`, `verify-rows.py` checks the input conversion, and `validate.py` independently decodes the decimal endpoints, compares them to the R121 radii and pressure floors, checks domain joins and the upper endpoint against .38 or the ordinary trace bound, then matches every row to its output and unique completion marker. See `strips.csv` and `fast.log`. The smallest displayed final margin was 0.000010000478687582986. The maximum subdivision depth was 12. Signs use rational polynomial comparisons and directed integer floors, not the printed decimal margin. The first radial coefficient need not be positive. The full spectral price, the two required radial tests and the corrected angular contribution are the tests described in the outer comparison.
+
+For a fresh replay use a disposable copy of these two directories. With Python 3, numpy and python-flint, start in a copy of chi8 without any .ok files and run `python3 -u resume.py > fast.log`, then `python3 verify-rows.py` and `python3 validate.py`. Do not run Python with assertions disabled. The existing markers skip completed rows so a restart after interruption requires appending output. The experimental merged-tail and early preflight variants are not evidence and are not the acceptance path.
+
+## Exact polynomial transformation
+
+The replacement ring in `fast.py` stores an integral polynomial A and a positive common denominator. Addition uses the least common multiple and multiplication multiplies denominators. For a half-interval [l,h] let q clear both endpoints and D=96. The homogeneous substitution first forms f(x)=q^D A(l+(h-l)x) exactly over the integers. Reversing the padded D+1 coefficients, composing with 1+x and reversing again gives (1+x)^D f(x/(1+x)). The coefficient at i equals q^D binom(D,i) times the degree-D Bernstein ordinate of the numerator. Thus the new and old scales differ by a **positive factor depending only on the grid and index**. In the radial checks every use is in a same-index ratio to a common positive denominator. The factor cancels before directed rounding. The spectral and interpolation matrices keep the original normalization. Padding to five coefficients preserves the quartic interpolation even when the leading coefficient is zero. Negative interpolation weights are charged their error before computing a lower bound. No order-eight interpolation is taken through this adapter.
+
+See `comparison.log` for a cross-check against the original matrix version and `basis-check.py` for an independent all-degree identity test. The geometry, support estimates and endpoint continuation are separate and are treated in the outer-phase proof.

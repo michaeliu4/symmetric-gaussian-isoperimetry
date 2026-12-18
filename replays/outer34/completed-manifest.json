@@ -1,0 +1,797 @@
+[
+  {
+    "file": "G076-independent.py",
+    "bytes": 2478,
+    "sha256": "011e31bbc0382385fad517095f5372df733bb4c6f1ba1e6c08884c1c3998004a"
+  },
+  {
+    "file": "G077-rational-sign-replay-1-strict.js",
+    "bytes": 15145,
+    "sha256": "d67a50b9148cfbe4ea656967bb3ab05a43ada72bf00ff153bcf1d3f1e8da6a24"
+  },
+  {
+    "file": "G077-rational-sign-replay-1.js",
+    "bytes": 15145,
+    "sha256": "d67a50b9148cfbe4ea656967bb3ab05a43ada72bf00ff153bcf1d3f1e8da6a24"
+  },
+  {
+    "file": "G077-rational-sign-replay-1.js.out",
+    "bytes": 1029,
+    "sha256": "5372000f4a1a97f5979d5ff1239bc4ea55471089850c038ee93a2437281fafb3"
+  },
+  {
+    "file": "G077-rational-sign-replay-1.original.js",
+    "bytes": 14789,
+    "sha256": "67baa9d7af5f9fbfefea25544de5762a9baead7884498e0acaf9871c4aeaf742"
+  },
+  {
+    "file": "G077-rational-sign-replay.md",
+    "bytes": 15938,
+    "sha256": "c7b27939830ce2720f7adc7540c314e9275e6803f7ffab7306837dfaafce63f7"
+  },
+  {
+    "file": "G085-rational-sign-replay.py",
+    "bytes": 10425,
+    "sha256": "cd6c62bc9f4bc8afb6e0e6967deb77191a12e5c8600ab4e8b0f6d8e7d0951c85"
+  },
+  {
+    "file": "G085-rational-sign-replay.py.out",
+    "bytes": 1546,
+    "sha256": "36b3d5cb0f188a3059e609b15f102273bc5a31795fcf8aec55828860f3ccedb8"
+  },
+  {
+    "file": "G087-rational-sign-replay.py",
+    "bytes": 13215,
+    "sha256": "6b7ac1307b0ac9e5d039d0eaac18686c89792ba6f7684104428b5a708bf48a3d"
+  },
+  {
+    "file": "G087-rational-sign-replay.py.out",
+    "bytes": 1234,
+    "sha256": "bea4f8053fda80023b19e2f6f0f3490417b895f76bb4afec490922766e1340c9"
+  },
+  {
+    "file": "G088-rational-sign-replay.py",
+    "bytes": 15489,
+    "sha256": "7b7986f773a039196f8da717cae58b1bbb18075c5dd78a4d56bd3239d2de2ae0"
+  },
+  {
+    "file": "G088-rational-sign-replay.py.out",
+    "bytes": 1517,
+    "sha256": "c86b96e11c0ad70a2d5d25aa342e9390e61014cfd8f12a6983df9f197c122e46"
+  },
+  {
+    "file": "G089-rational-sign-replay.py",
+    "bytes": 10185,
+    "sha256": "a5577d4072a893160ce9dc981893f007e0358ab159d815839701e6b54e34d7ad"
+  },
+  {
+    "file": "G089-rational-sign-replay.py.out",
+    "bytes": 467,
+    "sha256": "a579c9dbca48336122da566e4b5f13c33ef52a6ccd5aa408c082bb117a3035c2"
+  },
+  {
+    "file": "G090-rational-sign-replay-flint.py",
+    "bytes": 820,
+    "sha256": "70da0da71032ed376efe8127be641d934c13d31034b2eb0863679ac7005daf08"
+  },
+  {
+    "file": "G090-rational-sign-replay-gmp.py",
+    "bytes": 13193,
+    "sha256": "4c358e84483530a8de058bd1750769ec08b89dbe3f6db64a32e889ef2e4cb405"
+  },
+  {
+    "file": "G090-rational-sign-replay.original.py",
+    "bytes": 12924,
+    "sha256": "93d9d3ccac58af3d7e98c78143c55817cfa46ed1bbe908e787fb41461307f769"
+  },
+  {
+    "file": "G090-rational-sign-replay.py",
+    "bytes": 820,
+    "sha256": "70da0da71032ed376efe8127be641d934c13d31034b2eb0863679ac7005daf08"
+  },
+  {
+    "file": "G090-rational-sign-replay.py.out",
+    "bytes": 815,
+    "sha256": "e9862c4b11f5fe8b7f9efb326a8e3017a41e5c2c159c178f51cf8f698edaa675"
+  },
+  {
+    "file": "R077-RANK-FIVE-SIX-SEVEN-CIRCUMRADIUS.md",
+    "bytes": 3295,
+    "sha256": "d2bc7504dc3844139f30995a6a48892f64eba2ebb302ae5f92b4debdc26f59aa"
+  },
+  {
+    "file": "R079-LOWER-DISK-ARC-LONG-POLE-BOUNDS.md",
+    "bytes": 2364,
+    "sha256": "0b8215b163063d090c7e6293c3e69bc55341bc3fbdfbd697c334836e53a9ab81"
+  },
+  {
+    "file": "R080-LOWER-ARC-RANK-FOUR-FIVE-SIX-SEVEN-SUPPORT.md",
+    "bytes": 2823,
+    "sha256": "8239587156e90577fda49aa9320008f035e59a849500bbca0176b8af9a90e013"
+  },
+  {
+    "file": "R081-SUPPLEMENTARY-POLAR-RADIUS-BOUNDS.md",
+    "bytes": 1425,
+    "sha256": "6a70906727df9637685bccf545c427a6b820b7bb0df947c5e0a2a3794a2f959b"
+  },
+  {
+    "file": "R082-RANK-FOUR-LONG-SUPPORT-TO-06665.md",
+    "bytes": 1848,
+    "sha256": "d4b653273783174795c6f029d1bd643b13d3ca4817fd945bffb814d61da983da"
+  },
+  {
+    "file": "R083-LOW-PRESSURE-RANKS-FIVE-TO-SEVEN-SUPPORT.md",
+    "bytes": 2189,
+    "sha256": "3555d26a6a2e92a5b01d9626da64b85087aea375e027f63e7aff0e179c8e3f47"
+  },
+  {
+    "file": "R085-RANK-FOUR-BALL-ARC-SUPPORT.md",
+    "bytes": 1243,
+    "sha256": "b72eee28967cab05b4c2104e82f389d3879b4fb39c636126b7ccfad118529348"
+  },
+  {
+    "file": "R086-BALL-ARC-LONG-SUPPORT-RANKS-10-13.md",
+    "bytes": 1984,
+    "sha256": "ad6bf92b65db456efb6c76fdbd053cd795da7888aec17f62626b99f44d33fbf7"
+  },
+  {
+    "file": "R087-BALL-ARC-LOW-PRESSURE-POLES-RANKS-FIVE-TO-NINE.md",
+    "bytes": 4545,
+    "sha256": "2cd6fb7c4ea4670d76720f82d66f7f210572a1a47c41229746c5cb9af163b023"
+  },
+  {
+    "file": "R088-REFINED-LONG-SUPPORT-RANKS-FIVE-TO-SEVEN.md",
+    "bytes": 3396,
+    "sha256": "bc572fa567c9ce6ee2a69f9332918dc86fe958e0e07d8188b2ce1e21bc0adbe9"
+  },
+  {
+    "file": "R088-rational-support-replay.js",
+    "bytes": 5077,
+    "sha256": "4a6942ce9c67beaba2bb010998779a865bc648ff66cec127cb298aedd0ba09f0"
+  },
+  {
+    "file": "R089-SHORT-POLES-ON-THE-BALL-ARC-SHOULDER.md",
+    "bytes": 2053,
+    "sha256": "4606a3b461c8b914ebab716bba7fb64d5fbca2bffd596d42226c882c146f197b"
+  },
+  {
+    "file": "R089-rational-short-pole-replay.js",
+    "bytes": 7588,
+    "sha256": "62267da539860cb285bb7f71591f0e70048f4858270c789ce28425674957894e"
+  },
+  {
+    "file": "R092-rational-short-pole-replay.js",
+    "bytes": 8118,
+    "sha256": "0a6fe2b3d9c1e24be7f03c2240defc537a64c29164692e5d68cc2ca46ad858e2"
+  },
+  {
+    "file": "R094-rational-adverse-support-replay.js",
+    "bytes": 8505,
+    "sha256": "2d5ac90991d9e93ba61a3c9f584e17a41b50748154eebb3a5ca01b281314f5c8"
+  },
+  {
+    "file": "R094-rational-adverse-support-replay.js.out",
+    "bytes": 691,
+    "sha256": "85015357a61fc7fdade478e24b3f8dd2138eaff3d25ce93e7ae7f85f38df865f"
+  },
+  {
+    "file": "R094-strict.js",
+    "bytes": 8685,
+    "sha256": "5909208c38cb6acfa5ef22123bc89ed8fea19f14636bb1433d2b5c36d7c84ce9"
+  },
+  {
+    "file": "R094-strict.js.out",
+    "bytes": 691,
+    "sha256": "85015357a61fc7fdade478e24b3f8dd2138eaff3d25ce93e7ae7f85f38df865f"
+  },
+  {
+    "file": "R096-rational-covariance-price-replay.py",
+    "bytes": 4754,
+    "sha256": "c30b4372a6df7a5375fd9d3d24d49d2aace94eb94bc696f2a0cc744a71fcf4fe"
+  },
+  {
+    "file": "R096-rational-covariance-price-replay.py.out",
+    "bytes": 156,
+    "sha256": "73755b0a5ef319aef571e47730fa6cec9ca34c773d3815ec3a46e3d0ec06afe3"
+  },
+  {
+    "file": "R099-rational-shifted-price-replay.py",
+    "bytes": 6025,
+    "sha256": "3a148acfda9e2e4f0f0fc0eed5d54a5a60dfb015d2f5e72c6a5ce2377777bdb5"
+  },
+  {
+    "file": "R099-rational-shifted-price-replay.py.out",
+    "bytes": 166,
+    "sha256": "58bd305315223a664d99cbc5bda05b9ac0fba3558917ce27761490efa625cd4c"
+  },
+  {
+    "file": "S081-S082-S084-independent.py",
+    "bytes": 6234,
+    "sha256": "c1bd38a776b7029948de2b323e8cc9f3553e66c3ba085b31585e0a418ab2d690"
+  },
+  {
+    "file": "S081-independent.py",
+    "bytes": 1458,
+    "sha256": "ba23af4ae42ee02964b54028c454e680793b1180ad08c567a0f322cd0ecc045a"
+  },
+  {
+    "file": "S083-rational-sign-replay-1.js",
+    "bytes": 9786,
+    "sha256": "282af56858ffd05a41625b2e435a0866e53f7559ac9b07045c651825de9a9c0d"
+  },
+  {
+    "file": "S083-rational-sign-replay-1.js.out",
+    "bytes": 1018,
+    "sha256": "8e60c8441d846aadf02123e9de8bcd82daf1726e5ff3d99e3efd2d8a5711e994"
+  },
+  {
+    "file": "S083-rational-sign-replay.md",
+    "bytes": 10879,
+    "sha256": "2cacb4a059704e334b1da4cc869c313f0f51e3bf785bc766183feda7582d7dba"
+  },
+  {
+    "file": "S089-rational-sign-replay-1-strict.js",
+    "bytes": 10351,
+    "sha256": "7706d2380860d2bf978598bc88bfdd7e2abf5f1d4fa8f9898c540dbe0fb4aa84"
+  },
+  {
+    "file": "S089-rational-sign-replay-1.js",
+    "bytes": 10351,
+    "sha256": "7706d2380860d2bf978598bc88bfdd7e2abf5f1d4fa8f9898c540dbe0fb4aa84"
+  },
+  {
+    "file": "S089-rational-sign-replay-1.js.out",
+    "bytes": 744,
+    "sha256": "26ec2d0de9a4122cb4d7492725c8ca5ee6b88b8b2fb998e1c7f4a5b27ee30abb"
+  },
+  {
+    "file": "S089-rational-sign-replay-1.original.js",
+    "bytes": 10142,
+    "sha256": "a9a737ff727af7340e17947caf0c607043ad429caa571b5c1f89b2ece6963281"
+  },
+  {
+    "file": "S089-rational-sign-replay.md",
+    "bytes": 10961,
+    "sha256": "9595f9290c99328ce55774cb9a5270592062395e39fc24a0faabbe15bb00e561"
+  },
+  {
+    "file": "S095-rational-support-replay-strict.js",
+    "bytes": 6461,
+    "sha256": "b4fdc2f0bb883735df5fd37bd4f7c19e589b4bfd22166155b5bb5219f3680fc3"
+  },
+  {
+    "file": "S095-rational-support-replay.js",
+    "bytes": 6461,
+    "sha256": "b4fdc2f0bb883735df5fd37bd4f7c19e589b4bfd22166155b5bb5219f3680fc3"
+  },
+  {
+    "file": "S095-rational-support-replay.js.out",
+    "bytes": 664,
+    "sha256": "6c3e12fa302edb95cc5310257c352bd8e6a82d6ebb7daff2bcfffe6b01966300"
+  },
+  {
+    "file": "S095-rational-support-replay.original.js",
+    "bytes": 6342,
+    "sha256": "256699d8ee7714353777d038807acdabea024b7830ed0fa5fb51a7e181a3335f"
+  },
+  {
+    "file": "S097-chi4-ranks-seven-nine-replay-gmp.py",
+    "bytes": 21594,
+    "sha256": "984989eb5fe6c36dafbedaac2d3bd7ce29bb65552722c0e162dceb573f493155"
+  },
+  {
+    "file": "S097-chi4-ranks-seven-nine-replay.original.py",
+    "bytes": 21360,
+    "sha256": "2a89f74fccdcab743ef9213e14266d83b419e7d088de731947fb44c453bf93d6"
+  },
+  {
+    "file": "S097-chi4-ranks-seven-nine-replay.py",
+    "bytes": 21594,
+    "sha256": "984989eb5fe6c36dafbedaac2d3bd7ce29bb65552722c0e162dceb573f493155"
+  },
+  {
+    "file": "S097-chi4-ranks-seven-nine-replay.py.out",
+    "bytes": 3148,
+    "sha256": "9f95ebcb3aa791455da02ff8e04ac5272089e5021c2c05920194122abe240077"
+  },
+  {
+    "file": "T093-rational-sign-replay-gmp.py",
+    "bytes": 10232,
+    "sha256": "a4bfc117fc8d2c28c68e5099542d1a56b60e550e6b26e55574a857ec6e370d00"
+  },
+  {
+    "file": "T093-rational-sign-replay.original.py",
+    "bytes": 9998,
+    "sha256": "e0dd6910894f4cc28c4fa1d5bfb0f834d69f474c19e4ebdabaadb65196093507"
+  },
+  {
+    "file": "T093-rational-sign-replay.py",
+    "bytes": 10232,
+    "sha256": "a4bfc117fc8d2c28c68e5099542d1a56b60e550e6b26e55574a857ec6e370d00"
+  },
+  {
+    "file": "T093-rational-sign-replay.py.out",
+    "bytes": 1194,
+    "sha256": "7d1943fc170ea7c750f2196e66845b5906c7bedc6c44e0a80fe48d629219b85c"
+  },
+  {
+    "file": "T094-rational-sign-replay-gmp.py",
+    "bytes": 14462,
+    "sha256": "8004e955a0854782f20a7f7a9258e66c195a48141cde3929b45c5691d4bba5d2"
+  },
+  {
+    "file": "T094-rational-sign-replay.original.py",
+    "bytes": 14228,
+    "sha256": "8e2ec1b3826482186cfdea706dc5698353a93bad86c2d8bc835460b22379dc5e"
+  },
+  {
+    "file": "T094-rational-sign-replay.py",
+    "bytes": 14462,
+    "sha256": "8004e955a0854782f20a7f7a9258e66c195a48141cde3929b45c5691d4bba5d2"
+  },
+  {
+    "file": "T094-rational-sign-replay.py.out",
+    "bytes": 782,
+    "sha256": "2dd1243506864881459ec460667876bb52846eeebf8e2d7fd7d307717d000a64"
+  },
+  {
+    "file": "T095-RANK-SIX-SEVEN-CONTACTS-TO-TAU34.md",
+    "bytes": 11970,
+    "sha256": "7d5aae60f58d60aeb3b167fd2b8f86fe249d7244ff4bbec07f8f9553a1278fa8"
+  },
+  {
+    "file": "T095-rational-sign-replay-gmp.py",
+    "bytes": 21841,
+    "sha256": "220941989fecc58d4ce875f6b75159547e2dc214172f0a66ff99b470f2177d6c"
+  },
+  {
+    "file": "T095-rational-sign-replay.original.py",
+    "bytes": 21607,
+    "sha256": "8c171ea77855df17df9d4be429c75314904b3d7bc29eca25c62f7c1e2868af95"
+  },
+  {
+    "file": "T095-rational-sign-replay.py",
+    "bytes": 21841,
+    "sha256": "220941989fecc58d4ce875f6b75159547e2dc214172f0a66ff99b470f2177d6c"
+  },
+  {
+    "file": "T095-rational-sign-replay.py.out",
+    "bytes": 857,
+    "sha256": "a092a8e46b90ca306883598f0436b2a9a53923823928d50b3a5ef3658780329c"
+  },
+  {
+    "file": "V057-RANK-FOUR-DISK-CONTACTS-TO-TAU23.md",
+    "bytes": 8821,
+    "sha256": "758eba9c7102209d6581a259fc608e048b89c71d5129a84f2b4461ea93fd7633"
+  },
+  {
+    "file": "V059-RANK-FOUR-BALL-CONTACTS-AT-0628.md",
+    "bytes": 6014,
+    "sha256": "9b094bdc592bb60c82e5f6b0be91e4701e18247feb8f2e86e5aac8db52063b04"
+  },
+  {
+    "file": "V059-adapted-native.py",
+    "bytes": 6732,
+    "sha256": "00b4d3412164320a223c57ee7aa9fd04d40d6e3efbd6af3eaaef849b2dcc3d2f"
+  },
+  {
+    "file": "V059-adapted.py",
+    "bytes": 6732,
+    "sha256": "00b4d3412164320a223c57ee7aa9fd04d40d6e3efbd6af3eaaef849b2dcc3d2f"
+  },
+  {
+    "file": "V059-adapted.py.out",
+    "bytes": 320,
+    "sha256": "0ac213e8a475be81a6695da666784bb18d32ba99d4ba4153177b31b77a18492f"
+  },
+  {
+    "file": "V059-adapted.python-rationals.py",
+    "bytes": 6674,
+    "sha256": "796133caabbc844c952b710ead64f3ad3c83e254ac23a5051b2a1f3f3ff5c545"
+  },
+  {
+    "file": "V060-FROZEN-KNOT-ANGULAR-COMPARISON-RANK-FOUR.md",
+    "bytes": 5331,
+    "sha256": "2a933ca71da394b65a1c53e4833fee1853d49043e41161bc57a8b00e4a5b562b"
+  },
+  {
+    "file": "V061-RANK-FOUR-LOWER-BALL-ARC-SIGN-CERTIFICATE.md",
+    "bytes": 9085,
+    "sha256": "73bcc7a6ef83ac5d1a5094ea7237a22f99eaecb643fd401261bcfeb81de65880"
+  },
+  {
+    "file": "V061-independent-native.py",
+    "bytes": 4801,
+    "sha256": "a5099e5bc0eb8ac31a7506638f451febbfa09289319556e4183b32550d803381"
+  },
+  {
+    "file": "V061-independent.py",
+    "bytes": 4801,
+    "sha256": "a5099e5bc0eb8ac31a7506638f451febbfa09289319556e4183b32550d803381"
+  },
+  {
+    "file": "V061-independent.py.out",
+    "bytes": 781,
+    "sha256": "71d4777d2331e52a25830f9987e479d6bbde5f21de5220f9bd4fe5c501405958"
+  },
+  {
+    "file": "V061-independent.python-rationals.py",
+    "bytes": 4743,
+    "sha256": "1b08f00e639530218a6b028e6270494cfa5fb2bd95f7714c2ea3bc439d09179e"
+  },
+  {
+    "file": "V062-RANK-FIVE-BALL-CONTACTS-AT-0628.md",
+    "bytes": 8251,
+    "sha256": "95c0b49a301bc969d9231379c96a6945968a5ae987eb68ba6c6fce93d756b33e"
+  },
+  {
+    "file": "V062-rational-sign-replay-1-native.py",
+    "bytes": 6059,
+    "sha256": "44fa175e05f4fa012c7ede37d5bde5f6a42a47d59096b4727cdf35f4a9f1a5b1"
+  },
+  {
+    "file": "V062-rational-sign-replay-1.py",
+    "bytes": 6059,
+    "sha256": "44fa175e05f4fa012c7ede37d5bde5f6a42a47d59096b4727cdf35f4a9f1a5b1"
+  },
+  {
+    "file": "V062-rational-sign-replay-1.py.out",
+    "bytes": 66,
+    "sha256": "bdc07b118c038453b7decbbf3262b648abaa5f022d93d5c3f76b2ec65da9ba32"
+  },
+  {
+    "file": "V062-rational-sign-replay-1.python-rationals.py",
+    "bytes": 6001,
+    "sha256": "51732fd9ae66a2876e00061dbd1b1024c993ae195bc934328290e4e905daa2d9"
+  },
+  {
+    "file": "V062-rational-sign-replay.md",
+    "bytes": 6438,
+    "sha256": "1ce4260d724360078a4f527eed3eead35ecab5db464dc2bee3d7fd3990bc43cd"
+  },
+  {
+    "file": "V063-RANK-FIVE-CONTACTS-TO-TAU34.md",
+    "bytes": 10299,
+    "sha256": "2e1e87316556f1a9b98ee04a433297c7906595c50b2498c1dc1e5e7f229ff2af"
+  },
+  {
+    "file": "V063-rational-sign-replay-1.py",
+    "bytes": 1808,
+    "sha256": "f59243edf3b7f8cd3c9e9b962c34d0afa53489fcab045191624a328a40980d73"
+  },
+  {
+    "file": "V063-rational-sign-replay-1.py.out",
+    "bytes": 42,
+    "sha256": "cb83a15f15b6cb1736d8b160170bd90af511a275065f5b2fc70572df32ba61c4"
+  },
+  {
+    "file": "V063-rational-sign-replay-2-native.py",
+    "bytes": 9065,
+    "sha256": "d70482dec11bd6c67bbb9f57b8141f362ddda9f7b66dbf3dd3402db9b21ec339"
+  },
+  {
+    "file": "V063-rational-sign-replay-2.py",
+    "bytes": 9065,
+    "sha256": "d70482dec11bd6c67bbb9f57b8141f362ddda9f7b66dbf3dd3402db9b21ec339"
+  },
+  {
+    "file": "V063-rational-sign-replay-2.py.out",
+    "bytes": 122,
+    "sha256": "66dfd01702357f92824a15890a5c12a31c72f2381912da3923a4ce1eae5a11df"
+  },
+  {
+    "file": "V063-rational-sign-replay-2.python-rationals.py",
+    "bytes": 9007,
+    "sha256": "3e8fd449173c4ae574d1e38d5332270ed1aca8f812406d8fd7aaecc83f3084c2"
+  },
+  {
+    "file": "V063-rational-sign-replay.md",
+    "bytes": 11622,
+    "sha256": "9c0b46b3d8252f07e9052599e182757579f95ea9cf230504643e6ba7a983c6c7"
+  },
+  {
+    "file": "V064-ANGULAR-ONLY-RANKS-EIGHT-NINE-AT-TAU34.md",
+    "bytes": 13852,
+    "sha256": "2bc031fc2decc10ec8153c030526c29b18b57a2ffcbc5928306690fa4ebcb562"
+  },
+  {
+    "file": "V064-rational-sign-replay-1.py",
+    "bytes": 1820,
+    "sha256": "26092c5724ee72160dc50b07a475e11b249b31c34bede183bc47363146203127"
+  },
+  {
+    "file": "V064-rational-sign-replay-1.py.out",
+    "bytes": 18,
+    "sha256": "cdb41d42bc3e8af6840f7022fb838978581341a6a631d7245a3a867d749bd57a"
+  },
+  {
+    "file": "V064-rational-sign-replay-2-native.py",
+    "bytes": 10271,
+    "sha256": "32a44905a69466411f6e68fdf13d9793835a5dd3540a8f67d3f61c48ccd3735d"
+  },
+  {
+    "file": "V064-rational-sign-replay-2.py",
+    "bytes": 10271,
+    "sha256": "32a44905a69466411f6e68fdf13d9793835a5dd3540a8f67d3f61c48ccd3735d"
+  },
+  {
+    "file": "V064-rational-sign-replay-2.py.out",
+    "bytes": 153,
+    "sha256": "f0a1f75d834a778b2cd0b28e70eda09e24ba061c631009994612b892dc8be09c"
+  },
+  {
+    "file": "V064-rational-sign-replay-2.python-rationals.py",
+    "bytes": 10213,
+    "sha256": "a2e793d9bf27848e716cedfe9eba301f2a8326c77fc8ccc1ad6ec06f341fba5c"
+  },
+  {
+    "file": "V064-rational-sign-replay.md",
+    "bytes": 12507,
+    "sha256": "4e981ad9dfb62d38b11b58233c295400699c946a33d01f3a1ea299f9247988b5"
+  },
+  {
+    "file": "V065-CHI4-RANK-FIVE-SIGNED-LONG-POLE-BOUND.md",
+    "bytes": 6966,
+    "sha256": "7b572cef8a01a6baede7929efec970549180b420edf08511046b6035379267da"
+  },
+  {
+    "file": "V065-rational-sign-replay.md",
+    "bytes": 3052,
+    "sha256": "b1b3d97496e6c6c73ef33c5522cf7e31f92235345f794cef31e70e5e2c87492f"
+  },
+  {
+    "file": "V065-replay-1.py",
+    "bytes": 2266,
+    "sha256": "97e0f7294170ab6a1059dda03ef2cedac546b74145a35ffccbc029085f75b0d7"
+  },
+  {
+    "file": "V065-replay-1.py.out",
+    "bytes": 732,
+    "sha256": "6b1adaf7fb8110ee99ecc26f7b4211bffc262bf935c9a654a4b34cb4d03a2d40"
+  },
+  {
+    "file": "V065-replay-1.python-rationals.py",
+    "bytes": 2003,
+    "sha256": "2e6b3f8a471edbce6091a147097748fe2f8737bd9152194d57a4b802c01baac4"
+  },
+  {
+    "file": "V066-CHI4-RANK-FIVE-CONTACT-AND-EXACT-KNOT.md",
+    "bytes": 15890,
+    "sha256": "718cdd444d9c31abc1324664c78738e699b91b3d6c91726f0ca2a33feaa2865e"
+  },
+  {
+    "file": "V066-native.py",
+    "bytes": 9213,
+    "sha256": "9a98d69cd7b00e587fe9c7430747e322b7a9489e612d8e3e5f2a08584f2616e7"
+  },
+  {
+    "file": "V066-rational-sign-replay-1.py",
+    "bytes": 2490,
+    "sha256": "66fff054f0c1a470c7939a67ebd1e3a82f3d4d98a9c11e64a633c5e8679c08db"
+  },
+  {
+    "file": "V066-rational-sign-replay-1.py.out",
+    "bytes": 27,
+    "sha256": "89bb28d77b3df0a83d4fcda810944db5fb8089a166291eb0693907b12f8d5b87"
+  },
+  {
+    "file": "V066-rational-sign-replay-2.py",
+    "bytes": 9491,
+    "sha256": "44c0cfb1e4e6598fd07fc02217940fe7edaac6b9f012e39f775138e84714b773"
+  },
+  {
+    "file": "V066-rational-sign-replay-2.py.out",
+    "bytes": 615,
+    "sha256": "af3eea269155ed07b08431530d89b4f7abd6b7897b1c994ff79ba5e128a88cbc"
+  },
+  {
+    "file": "V066-rational-sign-replay-2.python-rationals.py",
+    "bytes": 9229,
+    "sha256": "9ddb5470d50a436bce7d9e1db13167a9bae61a45e3af55104aded75790f6b5b5"
+  },
+  {
+    "file": "V066-rational-sign-replay.md",
+    "bytes": 13112,
+    "sha256": "7e2bc42ddb399dacb8ce85643050def8a14712120742397f4ebefef942f6fef7"
+  },
+  {
+    "file": "V067-CHI4-COMPLETE-RANK-TEN-CONTACT-EXCLUSION.md",
+    "bytes": 7811,
+    "sha256": "874dfc1dd6d1374bf44e12dc82fe337bae260399cc039494918240aae10c413e"
+  },
+  {
+    "file": "V067-rational-sign-replay-flint.py",
+    "bytes": 345,
+    "sha256": "9be783cec7965ecff24f893d571af6e877d7c809916fe2f1f26a45d615b735ce"
+  },
+  {
+    "file": "V067-rational-sign-replay-gmp.py",
+    "bytes": 14485,
+    "sha256": "ad49da2647b775bb29ba9138299689bb6df6ba083d8712c285afe8f6b47e3d22"
+  },
+  {
+    "file": "V067-rational-sign-replay.original.py",
+    "bytes": 14216,
+    "sha256": "be014733cf7c357ec97d5519b782583c4b09546880134b1f6319a4188ff3aef0"
+  },
+  {
+    "file": "V067-rational-sign-replay.py",
+    "bytes": 345,
+    "sha256": "9be783cec7965ecff24f893d571af6e877d7c809916fe2f1f26a45d615b735ce"
+  },
+  {
+    "file": "V067-rational-sign-replay.py.out",
+    "bytes": 1089,
+    "sha256": "6dfffa84e234df3ca78476c07092051d014fb1d06b739528c7a07b759d9c91dc"
+  },
+  {
+    "file": "V069-CHI4-RANK-SIX-CONTACT-EXCLUSION.md",
+    "bytes": 8347,
+    "sha256": "15acc5964d5f20c30a9a0187fbc91f54462a386ccaa0eadfa13eb72a9ca56203"
+  },
+  {
+    "file": "V069-rational-sign-replay-flint.py",
+    "bytes": 345,
+    "sha256": "1e310736e963b946033ba698f77d6dda7d8ecf25814f05584e070aad5901eb98"
+  },
+  {
+    "file": "V069-rational-sign-replay-gmp.py",
+    "bytes": 15941,
+    "sha256": "c564ac3b49947c7b71521422756b578785d8a5e95ae4c2709f5d2d73a7978d56"
+  },
+  {
+    "file": "V069-rational-sign-replay.original.py",
+    "bytes": 15672,
+    "sha256": "384883a497a62dbd18d856fd885f8c2e00e3e275be2aa10bc53096514c2ac419"
+  },
+  {
+    "file": "V069-rational-sign-replay.py",
+    "bytes": 345,
+    "sha256": "1e310736e963b946033ba698f77d6dda7d8ecf25814f05584e070aad5901eb98"
+  },
+  {
+    "file": "V069-rational-sign-replay.py.out",
+    "bytes": 1092,
+    "sha256": "a4f9a3813869cc64b372fec90be33bfc481bb15cbfaea36bd0b8d9260417a223"
+  },
+  {
+    "file": "exact-backend-changes.json",
+    "bytes": 3270,
+    "sha256": "dbf8476ce5e766274dfd21e41b8963f7c308abf6a959543e3f2461e41136307d"
+  },
+  {
+    "file": "final-interfaces.json",
+    "bytes": 4255,
+    "sha256": "1945b8110e53135accbf4dd537f16d4ac4be08a4ec7421d9a9be3f6a31c79df8"
+  },
+  {
+    "file": "final-summary.json",
+    "bytes": 1141,
+    "sha256": "e15c0a4dc4bd909958ae2e97c197d35f16dc4fcdf23798a2298ea29c3f531202"
+  },
+  {
+    "file": "final_calibrations.py",
+    "bytes": 2676,
+    "sha256": "641a320b73f4052786c744e706693c8a092392aa0d2bb38c57eeecbb29d80147"
+  },
+  {
+    "file": "final_calibrations.py.out",
+    "bytes": 574,
+    "sha256": "07f64a37a1a7eac3986d04be86701704fd5695abac10d0320dfa0f052721f5b6"
+  },
+  {
+    "file": "final_interfaces.initial-reader.out",
+    "bytes": 342,
+    "sha256": "71ce690e309a24c4526b5c63a360b4a496820d4940e25fd47f14ea2a35724481"
+  },
+  {
+    "file": "final_interfaces.py",
+    "bytes": 2708,
+    "sha256": "d6ab685aa6fb4f6706d2237f0f6e0061d1647b91b89a0e6e2ef71771b21d597d"
+  },
+  {
+    "file": "final_interfaces.py.out",
+    "bytes": 481,
+    "sha256": "1e911119a112e864c6a2df84bb2c954f2021cd178985957ef6dde6f3d137fe7d"
+  },
+  {
+    "file": "flint-overlap-validation.json",
+    "bytes": 273,
+    "sha256": "74d83ffec79bb24434864aa1ed72e4c095e43bf5b8e3475660c611bc09eb2553"
+  },
+  {
+    "file": "flint_adapter34.py",
+    "bytes": 3544,
+    "sha256": "8e1718caf55700729fc5f008a973a8f0ba5ee3f4b866123e5f6a7d253c403471"
+  },
+  {
+    "file": "flint_ring.py",
+    "bytes": 1862,
+    "sha256": "562ab9e0be029221765ae61ad9dab0fe8d4ace1b01823defcbeeb5430bbe8c11"
+  },
+  {
+    "file": "followup-status.json",
+    "bytes": 789,
+    "sha256": "4245cae13973ba59c77f0178ff8aa5b804ff4ccf0cfd0b79355d12cc8b26f953"
+  },
+  {
+    "file": "g070_engine.py",
+    "bytes": 2495,
+    "sha256": "c03f89ce4b5f0eea39f894a9ce7a32d9a854a17b24c3a3213d1f5adbcd76f6b5"
+  },
+  {
+    "file": "handoff-aperture.json",
+    "bytes": 236,
+    "sha256": "41133bb2d117fc48da0b1368b0206696c31bfee0a0fcb0888a5dad5e84ea2eda"
+  },
+  {
+    "file": "independent-witness-table-match.json",
+    "bytes": 112,
+    "sha256": "cebe201132cf72f7dba0a3a2f8bd370c3810c475315aea682b4c43a064863ab1"
+  },
+  {
+    "file": "independent_apertures.pre-extractor-fix.py",
+    "bytes": 8112,
+    "sha256": "69db5d30225698200776368e303b5b37e39257c68e8314bbd89ef3d2ce827f3d"
+  },
+  {
+    "file": "independent_apertures.pre-taylor-fix.py",
+    "bytes": 8021,
+    "sha256": "6c8fba248b3bc9dd869cc6bb132c7faa626e3a6167e30c984c06f2f074f7659f"
+  },
+  {
+    "file": "independent_apertures.py",
+    "bytes": 8541,
+    "sha256": "a2a1c0339f2d7664598af8286c3e57ef5a21d9f9175acb55f6951a7d0b83d0a1"
+  },
+  {
+    "file": "independent_radial.py",
+    "bytes": 6522,
+    "sha256": "ab20c4f2728497ae9ad4c16df6bbb443e00621bc6d369bf15a0f022aaef38284"
+  },
+  {
+    "file": "outer34-progress-before-closeout.md",
+    "bytes": 18163,
+    "sha256": "d5acbe95bcad4e1da565d2c9fd86aa842537449c551ec71641f79143bd91ebaf"
+  },
+  {
+    "file": "provenance.json",
+    "bytes": 12918,
+    "sha256": "2710d262036742c9f0a0ec1a9ec663c8b76299bfc4bf024cc2b5cb77b1d49dfc"
+  },
+  {
+    "file": "ring_backend_validation.py",
+    "bytes": 912,
+    "sha256": "202f9ee7c878dfd24102c7381791b285ba9471c223fd46727f731a136df56088"
+  },
+  {
+    "file": "run-status.json",
+    "bytes": 2171,
+    "sha256": "11e01bcfd0dba3a1d8f395f2cb22d2f3cbbd8b9246afa8cb7b3ecef956b9cb47"
+  },
+  {
+    "file": "run_followup.py",
+    "bytes": 1095,
+    "sha256": "58cfd1728fb0a6ad08d42f6106ce4ff5d9f11183321afeb2ffe5bfd3ca3f0c99"
+  },
+  {
+    "file": "run_replays.py",
+    "bytes": 1334,
+    "sha256": "e81582306e2bcb6ed8cfad0b3439143a5b09a4efe30057ad702e5cb271e940a8"
+  },
+  {
+    "file": "run_support_followup.py",
+    "bytes": 798,
+    "sha256": "b0fd332c689feb6db67d00e606b35b3277faacc8b41da640d9343ab076c90efe"
+  },
+  {
+    "file": "support-all-locators.json",
+    "bytes": 3170,
+    "sha256": "c8863b6fe7862b1c3dffb90050510efa2dcf4cf086d0705174200ce995f84e97"
+  },
+  {
+    "file": "support-all-strict.js",
+    "bytes": 10482,
+    "sha256": "2def405ce6b9c1abfccc0ae716a0cd62bc06207e089af08fe11b52e60cd35a73"
+  }
+]

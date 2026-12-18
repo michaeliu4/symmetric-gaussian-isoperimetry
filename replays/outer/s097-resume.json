@@ -1,0 +1,8 @@
+{
+  "completed_rows": 2,
+  "source_log": "s097-current.out",
+  "stop_reason": "Resume unfinished rows with exact FLINT polynomial convolution; no failed mathematical assertion",
+  "matrix_equivalence_products": 304,
+  "next_row_index": 2,
+  "new_script": "S097-flint-poly.py"
+}

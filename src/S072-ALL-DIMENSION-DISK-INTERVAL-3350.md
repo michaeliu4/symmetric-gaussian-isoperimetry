@@ -1,0 +1,16 @@
+# S072. Exact disk-cylinder profile through 33.5% smaller-side mass
+
+For every finite ambient dimension n≥2, and every larger-side mass m in `[.665,tau_12)`, the centrally symmetric Gaussian perimeter minimum is the centered round disk-cylinder profile j₂(m). In this interval only centered round disk cylinders minimize, up to rotations and null sets. In the smaller-side convention the proved disk interval extends from the approximately 29.3739% slab/disk switch through 33.5%. Both shapes tie at the original switch as in [S58](S058-EXACT-SLAB-SWITCH-AND-OPEN-DISK-SIDE.md). The proof does not identify the ultimate disk cutoff or settle the full prescribed-dimensional problem.
+
+## Departure argument
+
+Apply the [largest-departure argument of S067](S067-EXPLICIT-ALL-DIMENSION-DISK-INTERVAL.md): if I∞ has a strict deficit to j₂ at any m≥.665 below the switch, the last such deficit must end at equality at mass m*≥.665 strictly below the switch. [G29](G029-OFF-HALF-FINITE-ATTAINMENT.md) gives finite bounded-rank attainment in a neighborhood, so deficit minimizers converge after padding to a finite minimizing factor at the equality contact. [S51](S051-QUADRATIC-LOCAL-STABILITY-OF-CYLINDERS.md) rules out convergence to a disk cylinder, and the strictly larger j₁ below the switch excludes a slab. The limiting factor is a smooth compact convex symmetric stable core of effective rank at least three. For a Gaussian-volume-increasing deformation to the right, exact disk values give b≤b₂(m*) at the contact. Thus P=j₂(m*) and P/(1−m*)=r₂(m*)≥r₂(.665)>1.4789 there.
+
+* Rank 3 is excluded by [S070](S070-RANK-THREE-DISK-CONTACTS-AT-0655.md), which applies at every such contact with m≥.655.
+* Rank 4 is excluded through pressure .831 by [V055](V055-RANK-FOUR-DISK-CONTACTS-AT-0665.md). Above .831 the contact bound b≤b₂(m*) already forces m*>.67438, so the prior [T085](T085-RANK-FOUR-DISCOUNTED-DISK-COMPARISON.md) and the higher-pressure comparisons enumerated in S067 exclude this case.
+* Ranks 5–7 are excluded by [T088](T088-RANKS-FIVE-SIX-SEVEN-DISK-CONTACTS-AT-0665.md), using the independently checked [R079 long support](R079-LOWER-DISK-ARC-LONG-POLE-BOUNDS.md) and [S071 short support](S071-SHORT-SUPPORT-AT-0665.md) packages, with R077.
+* Every rank at least 8 has hazard at most A₈(2/3)=2187/1479<1.4789 by [the exterior-hazard cap](S069-ALL-DIMENSION-DISK-INTERVAL-3256.md). This contradicts r₂(m*)>1.4789.
+
+Thus there is no possible rank at the last equality contact, proving the value for I∞. At any m in the stated interval the same pressure-right-derivative and rank exclusions apply to every equality factor; the planar equality theorem and strict slab disadvantage give only disk cylinders. The disk cylinder is present in every finite n≥2, so the equality statement transfers to each such dimension. This does not assume convexity of a fixed-ambient minimizer **before** identifying its value with I∞.
+
+All new rank and pressure inputs were cold checked, including endpoint rational polynomial signs and the support-aperture correction in R079. This proof uses geometric normal-tube and compactness reductions and finite one-variable coefficient inequalities, not an enumeration of bodies, diffuse widths, or the projective classification. No priority claim is made.

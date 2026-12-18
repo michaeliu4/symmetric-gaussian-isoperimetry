@@ -1,0 +1,4 @@
+chi5: 3 < 3.272530220539009 <= bprime <= 3.3338181211305558 < 3.4; strict stability window verified
+chi6: 3 < 3.3230063591845784 <= bprime <= 3.36416467196993 < 3.4; strict stability window verified
+next knot sphere rank 6: strict stability window verified with enlarged 1e-47 radius bracket
+next knot sphere rank 7: strict stability window verified with enlarged 1e-47 radius bracket

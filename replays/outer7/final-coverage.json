@@ -1,0 +1,74 @@
+{
+  "exclusion_strips": 113,
+  "higher_effective_ranks": [
+    8,
+    40
+  ],
+  "winning_rank": 7,
+  "degree96": [
+    {
+      "source": "G103-chi7-ranks-36-40-replay.py",
+      "strips": 5,
+      "ranks": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "source": "G104-chi7-ranks-29-35-replay.py",
+      "strips": 28,
+      "ranks": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "source": "G105-chi7-ranks-14-16-replay.py",
+      "strips": 9,
+      "ranks": [
+        14,
+        16
+      ]
+    },
+    {
+      "source": "G106A-chi7-replay.py",
+      "strips": 22,
+      "ranks": [
+        15,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "source": "G106B-chi7-replay.py",
+      "strips": 19,
+      "ranks": [
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "source": "G106C-chi7-replay.py",
+      "strips": 15,
+      "ranks": [
+        25,
+        26,
+        27,
+        28
+      ]
+    }
+  ],
+  "bernstein_basis_checks": 9409
+}

@@ -1,0 +1,23 @@
+{
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:22:19) [Clang 14.0.6 ]",
+  "numpy": "1.26.2",
+  "sympy": "1.14.0",
+  "B196-pure": {
+    "rows": 36,
+    "control_tests": 29760,
+    "sha256": "d22bc114f5c289be18389fbf0e6a549681359cc21abf4f0e74543c7baca232c3",
+    "generator_sha256": "65d10dd8feab94a4de38eb9f5f12caebe1d2eb8e50f1f717c3c9cdb7afb57217"
+  },
+  "B196-mixed": {
+    "rows": 72,
+    "control_tests": 75600,
+    "sha256": "7bf75f239785a6a604cfadbe754b5ec493058838c50c06bbe65be859f78028af",
+    "generator_sha256": "2851c75b3f13bbb652e169d254316467a4cf316223fb4de5d23a0de18a97617a"
+  },
+  "B201-pure": {
+    "rows": 10,
+    "control_tests": 8352,
+    "sha256": "e871a6be73b4c8bbbeb19bb71f562ecef66740038063a72992a18b0aef2bca9f",
+    "generator_sha256": "4dc3364649344c7d627d2aac6ee9ed0141a084359a798054aa181fc7a7ad0f76"
+  }
+}

@@ -1,0 +1,5 @@
+macOS-15.6.1-arm64-arm-64bit-Mach-O Apple clang version 16.0.0 (clang-1600.0.26.6)
+T203 {'rows': 30, 'roots': 210, 'visits': 1430194, 'empty': 35115, 'leaves': 715202, 'positive_margins': 3064651, 'minimum_ticks': 131, 'powers': 700, 'depth': 32}
+Instrumented source 3e762b87b1f15583c872b7a5ab998addaabb9082708a25a0f1a64f2e9b776ae4
+T205 {'rows': 78, 'roots': 910, 'visits': 106680, 'empty': 1729, 'leaves': 53795, 'positive_margins': 220509, 'minimum_ticks': 18479, 'powers': 0, 'depth': 13}
+Instrumented source b00b8ccc26cdb453e2fbb0d410b91696b777c4e4fddd18f68fc31e76f549f22b

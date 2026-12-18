@@ -1,0 +1,12 @@
+chi3 calibration PASS .6176348 .5286162 .60627
+chi3 calibration PASS .628 .522163786 .63875
+chi3 calibration PASS .630 .52088010 .64503
+chi3 calibration PASS .638 .51561910 .6702
+W3 pressure envelope PASS .638 [0.284827876481595, 0.284827876481595]
+W3 pressure envelope PASS .697 [0.26341882481095985, 0.26341882481095985]
+profile second derivative window PASS 3
+profile second derivative window PASS 4
+S097 base tangent constants PASS
+V060 normalized knot c/omega and strict slope gain PASS
+V066 normalized knot c/omega PASS
+V062/V063/V064 replacement Taylor reserves PASS

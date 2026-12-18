@@ -1,0 +1,21 @@
+Six trace envelopes: endpoint positivity verified exactly; convexity fills each interval.
+186-15a S.3 ceiling and two inverse-comparison signs verified
+186-15b S.3 ceiling and two inverse-comparison signs verified
+186-last-a S.3 ceiling and two inverse-comparison signs verified
+186-last-b S.3 ceiling and two inverse-comparison signs verified
+188-15a S.3 ceiling and two inverse-comparison signs verified
+188-lasta S.3 ceiling and two inverse-comparison signs verified
+188-15b S.3 ceiling and two inverse-comparison signs verified
+189-15a S.3 ceiling and two inverse-comparison signs verified
+189-lasta S.3 ceiling and two inverse-comparison signs verified
+189-15b S.3 ceiling and two inverse-comparison signs verified
+189-lastb S.3 ceiling and two inverse-comparison signs verified
+186 1 0.9858033663734792 0.11247078764952262 0.0011046611792519285
+186 2 0.7759646016630066 0.1307886437534779 0.0025516916111898084
+188 1 1.0221535195805727 0.09779160632142019 0.0007497197702138439
+188 2 0.8136189635349873 0.12445278134652193 0.0016765508286856142
+188 3 0.7168467741725174 0.1648585415546392 0.010666386567900506
+189 1 1.085603405639873 0.09181241563150933 0.0011777017445030954
+189 2 0.8691078909041849 0.11976263799969773 0.0012159707596740297
+189 3 0.7968094241298336 0.1709398801605474 0.012085975336145869
+All independently reconstructed terminal quadratics positive on all real r and all corners.

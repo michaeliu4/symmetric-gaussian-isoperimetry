@@ -1,0 +1,9 @@
+PASS 20 chi quantile enclosures, 10 density comparisons, R216 and R323 gates
+PASS 185 = 32 removed + 153 assigned, counts [1, 108, 14, 28, 2] trace correction relevant to 34
+PASS 38 final displacement comparisons, minimum slack exceeds 74015 x 10^-9
+PASS signed support lines, active-dimension cutoffs and exceptional excess seams
+PASS V238 reserves on 20 + 15 program rows. Direct reserves exceed 463967 1812620 x 10^-6
+PASS all four moving-field domain joins, including the .58 start and .362 floor
+PASS the three restricted G267 substitutions
+PASS inventory of completed moving-field records (counts, not a leaf replay)
+PASS endpoint arithmetic for the three high-support tails

@@ -1,0 +1,7 @@
+{
+  "source": "src/R195.py",
+  "sha256": "907de821024d9c6f7fdb4a65b538362610b8d862452985528e68e158bf6d194b",
+  "source_ref": "base-edition",
+  "python": "python3",
+  "PYTHONPATH": "the Python environment"
+}

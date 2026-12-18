@@ -1,0 +1,40 @@
+
+// R218. Adapted from R271 and S98zzy. Exact rational coefficients (Node JS).  Bounds are truncated at 15 decimal places.
+let P=(N,d=1n)=>({N,d:BigInt(d)}),sc=x=>{if(x.N)return x;let t=String(x),n=t.indexOf('.')<0?0:t.length-1-t.indexOf('.');return P([[BigInt(t.replace('.',''))]],10n**BigInt(n))},mul=(...args)=>args.map(sc).reduce(({N,d},{N:M,d:e})=>{let C=Array.from({length:N.length+M.length-1},()=>Array(N[0].length+M[0].length-1).fill(0n));for(let i=0;i<N.length;i++)for(let j=0;j<N[i].length;j++)if(N[i][j])for(let k=0;k<M.length;k++)for(let l=0;l<M[k].length;l++)C[i+k][j+l]+=N[i][j]*M[k][l];return P(C,d*e)}),inv=x=>{let {N,d}=sc(x);return P([[d]],N[0][0])},div=(a,b)=>mul(a,inv(b)),GCD=(a,b)=>b?GCD(b,a%b):a,add=(...args)=>args.map(sc).reduce(({N,d},{N:M,d:e})=>{let g=GCD(d,e),C=Array.from({length:Math.max(N.length,M.length)},()=>Array(Math.max(N[0].length,M[0].length)).fill(0n));for(let i=0;i<C.length;i++)for(let j=0;j<C[i].length;j++)C[i][j]=(N[i]?.[j]??0n)*(e/g)+(M[i]?.[j]??0n)*(d/g);return P(C,d*(e/g))}),neg=x=>mul(-1,x),sq=x=>mul(x,x),B=P([[0n],[1n]]),Y=P([[0n,1n]]),comb=(n,k)=>k<0||k>n?0n:k?BigInt(n)*comb(n-1,k-1)/BigInt(k):1n,T=(n,l,r)=>{let a=sc(l),b=add(sc(r),-l),h=a.d*b.d,A=a.N[0][0]*b.d,D=b.N[0][0]*a.d,m=Array.from({length:n+1},(_,i)=>comb(n,i)).reduce((a,b)=>a*b/GCD(a,b));return [Array.from({length:n+1},(_,i)=>Array.from({length:n+1},(_,k)=>{let s=0n;for(let j=0;j<=k;j++)s+=comb(k,j)*A**BigInt(k-j)*D**BigInt(j)*comb(i,j)*(m/comb(n,j));return s*h**BigInt(n-k)})),m*h**BigInt(n)]},cache={},transform=(n,l,r)=>cache[[n,l,r]]??=T(n,l,r),bounds=(pol,a,b,c=0,d=1,n=10,m=10)=>{let {N,d:g}=sc(pol);if(N.length>n+1||N[0].length>m+1) throw Error('degree');let [X,h]=transform(n,a,b),[Y,k]=transform(m,c,d),min;for(let x of X){let z=Array(N[0].length).fill(0n);for(let i=0;i<N.length;i++)N[i].forEach((q,j)=>z[j]+=x[i]*q);for(let y of Y){let val=z.reduce((a,b,j)=>a+b*y[j],0n);if(min===undefined||val<min)min=val}}return Number(min*10n**15n/(h*k*g))/1e15}
+;
+const sy=Y,su=B,pl=add,m=mul,s=sq,pow=(x,j)=> j===0?sc(1):j===1?x:m(x,pow(x,j-1));
+function divAxis(a,n,Ydir) {
+ let x=a.N.map(t=>[...t]); if(Ydir) x=x[0].map((_,i)=>x.map(y=>y[i]));
+ for(let i=2;i<x.length;i++) for(let j=0;j<x[i].length;j++) x[i][j]-=BigInt(n)*x[i-2][j];
+ if(x.slice(-2).some(row=>row.some(t=>t))) return null;
+ x=x.slice(0,-2); if(Ydir)x=x[0].map((_,i)=>x.map(y=>y[i]));return P(x,a.d)
+}
+function calc(Lam,c,o,K=45){
+ let R=add(1,s(su)),T=m(2,su),H=add(1,neg(s(su))),b=add(1,m(K,s(sy))),Z0=m(2,sy),Z1=add(1,neg(m(K,s(sy)))),P0=m(K,s(Z0)),P1=s(Z1),W=add(m(P0,Z0),m(P1,Z1));
+ let D=add(m(3,c,s(R)),neg(m(o,s(T)))),L=add(m(add(c,o),s(R)),neg(m(2,o,s(T)))),N=m(T,add(L,m(o,s(T))));
+ let X=add(m(pow(T,3),pow(b,3)),m(W,pow(H,3))),f=m(T,add(m(T,pow(b,3)),neg(m(H,W)))),Y=i=>add(m(H,i,s(R),s(b)),neg(X));
+ let A=add(m(Lam,add(m(T,add(m(2,s(R)),neg(m(3,s(T)))),pow(b,3)),m(W,H,add(m(3,s(T)),neg(s(R))))),pow(R,3),pow(b,3)),m(c,pow(R,6),pow(b,6)),neg(m(9,s(H),s(f))));
+ let Bi=i=>neg(add(m(Lam,add(m(2,s(T),s(R),pow(b,3)),m(2,T,H,i,s(R),s(b)),m(-3,X,T)),pow(R,3),pow(b,3)),m(add(m(N,b),m(o,s(T),H,i)),pow(R,4),pow(b,5)),m(9,s(H),f,Y(i)))),B=Bi(Z0),E=Bi(Z1);
+ let Ji=(i,j)=>neg(m(s(H),add(m(Lam,add(m(-3,X),m(2,H,add(i,j),s(R),s(b))),pow(R,3),pow(b,3)),m(add(m(L,b),m(o,T,H,add(i,j))),pow(R,4),pow(b,5)),m(9,Y(i),Y(j))))),J=Ji(Z0,Z1);
+ let Fi=(i,p)=>add(m(Lam,add(m(2,T,s(R),pow(b,3)),m(4,H,i,s(R),s(b)),m(-3,X)),pow(R,5),pow(b,5)),m(add(m(D,b),m(4,o,T,H,i)),pow(R,6),pow(b,7)),m(p,Ji(i,i))),F=Fi(Z0,P0),G=Fi(Z1,P1);
+ return [A,add(m(A,F),neg(m(P0,s(B)))),add(m(A,F,G),neg(m(P0,P1,A,s(J))),neg(m(P0,s(B),G)),neg(m(P1,s(E),F)),m(2,P0,P1,B,E,J))].map(x=>{
+  let y; while((y=divAxis(x,1,0)))x=y;while((y=divAxis(x,K,1)))x=y;
+  return x;
+ })
+}
+function test(Lam,c,o,cut,vcuts=[0,.1285],K=45) {
+ let cuts=typeof cut==='number'?[0,cut,1]:cut; 
+ return calc(Lam,c,o,K).map(x=>{
+ let n=x.N.length-1,k=x.N[0].length-1;
+ return [n,k,...cuts.slice(1).map((r,i)=>vcuts.slice(1).map((b,j)=>bounds(x,cuts[i],r,vcuts[j],b,n,k)))];
+ });
+}
+
+
+
+let vals=test(1.17,2.55,4.8744,.5,[0,.05,.1285],45)
+for(let [a,b,...r] of vals){
+ const v=Math.min(...r.flat());
+ if(!(v>0))throw Error('sign')
+ console.log(a,b,v)
+}

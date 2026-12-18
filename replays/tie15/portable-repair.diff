@@ -1,0 +1,55 @@
+--- originals/V219.py
++++ portable/V219.py
+@@ -15,7 +15,7 @@
+  s=q(0.9)
+  rl=1+min(m*a,B*a)/4;ru=1+max(m*b,B*b)/4
+  h0=1/t**2-t/rl**3;h1=1/p**2-p/ru**3
+- z0=max(0,p/ru**2-1/p,1/t-t/rl**2)/2
++ z0=max(q(0),p/ru**2-1/p,1/t-t/rl**2)/2
+  v=s-1/rl**2;w=s-1/ru**2;R0=max(-v,w)
+  aa=max(0,a);bb=max(0,b)
+  Rho=(q(5)/6)**4
+--- originals/V222a.py
++++ portable/V222a.py
+@@ -16,7 +16,7 @@
+  s=q(0.9)
+  rl=1+min(m*a,B*a)/4;ru=1+max(m*b,B*b)/4
+  h0=1/t**2-t/rl**3;h1=1/p**2-p/ru**3
+- z0=max(0,p/ru**2-1/p,1/t-t/rl**2)/2
++ z0=max(q(0),p/ru**2-1/p,1/t-t/rl**2)/2
+  v=s-1/rl**2;w=s-1/ru**2;R0=max(-v,w)
+  aa=max(0,a);bb=max(0,b)
+  Rho=(q(5)/6)**4
+--- originals/V222b.py
++++ portable/V222b.py
+@@ -16,7 +16,7 @@
+  s=q(0.9)
+  rl=1+min(m*a,B*a)/4;ru=1+max(m*b,B*b)/4
+  h0=1/t**2-t/rl**3;h1=1/p**2-p/ru**3
+- z0=max(0,p/ru**2-1/p,1/t-t/rl**2)/2
++ z0=max(q(0),p/ru**2-1/p,1/t-t/rl**2)/2
+  v=s-1/rl**2;w=s-1/ru**2;R0=max(-v,w)
+  aa=max(0,a);bb=max(0,b)
+  Rho=(q(5)/6)**4
+--- originals/V225a.py
++++ portable/V225a.py
+@@ -16,7 +16,7 @@
+  s=q(0.9)
+  rl=1+min(m*a,B*a)/4;ru=1+max(m*b,B*b)/4
+  h0=1/t**2-t/rl**3;h1=1/p**2-p/ru**3
+- z0=max(0,p/ru**2-1/p,1/t-t/rl**2)/2
++ z0=max(q(0),p/ru**2-1/p,1/t-t/rl**2)/2
+  v=s-1/rl**2;w=s-1/ru**2;R0=max(-v,w)
+  aa=max(0,a);bb=max(0,b)
+  Rho=(q(10)/13)**4
+--- originals/V225b.py
++++ portable/V225b.py
+@@ -17,7 +17,7 @@
+  s=q(0.9)
+  rl=1+min(m*a,B*a)/4;ru=1+max(m*b,B*b)/4
+  h0=1/t**2-t/rl**3;h1=1/p**2-p/ru**3
+- z0=max(0,p/ru**2-1/p,1/t-t/rl**2)/2
++ z0=max(q(0),p/ru**2-1/p,1/t-t/rl**2)/2
+  v=s-1/rl**2;w=s-1/ru**2;R0=max(-v,w)
+  aa=max(0,a);bb=max(0,b)
+  Rho=(q(10)/13)**4

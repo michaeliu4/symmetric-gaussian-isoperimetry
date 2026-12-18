@@ -1,0 +1,56 @@
+[
+  {
+    "original": "V074-chi7-rank-8-replay.py",
+    "derived": "gmp-V074-chi7-rank-8-replay.py",
+    "derived_sha256": "4516f42f676218fa03e83e81ed8948e9e4ee5dd7972fd9acc2154eebf3674de2",
+    "changes": "Exact GMP rationals and polynomial numerator/denominator normalization only; witness and formulas unchanged."
+  },
+  {
+    "original": "V076-chi7-rank-10-replay.py",
+    "derived": "gmp-V076-chi7-rank-10-replay.py",
+    "derived_sha256": "d83ec41316a4dc935bba5216ef4d59c54ffa4c31a92302a9910f9dd7af2e07c3",
+    "changes": "Exact GMP rationals and polynomial numerator/denominator normalization only; witness and formulas unchanged."
+  },
+  {
+    "original": "S094-chi7-ranks-11-13-replay.py",
+    "derived": "gmp-S094-chi7-ranks-11-13-replay.py",
+    "derived_sha256": "8975ed77d98d98cf1a1604331cb9bec190cb49b62d7f2ce88df60efcd2227548",
+    "changes": "Exact GMP rationals and polynomial numerator/denominator normalization only; witness and formulas unchanged."
+  },
+  {
+    "original": "G103-chi7-ranks-36-40-replay.py",
+    "derived": "gmp-G103-chi7-ranks-36-40-replay.py",
+    "derived_sha256": "de231d38c93d09cb0dbb8c079471a2151c9a4b2e9782740f4afc62bbc45aaebf",
+    "changes": "Exact GMP rationals and polynomial numerator/denominator normalization only; witness and formulas unchanged."
+  },
+  {
+    "original": "G104-chi7-ranks-29-35-replay.py",
+    "derived": "gmp-G104-chi7-ranks-29-35-replay.py",
+    "derived_sha256": "3fa0f68f4c3172b1b1af75e2620ca15e11afc142ca5fb9ce841639e0722584ec",
+    "changes": "Exact GMP rationals and polynomial numerator/denominator normalization only; witness and formulas unchanged."
+  },
+  {
+    "original": "G105-chi7-ranks-14-16-replay.py",
+    "derived": "gmp-G105-chi7-ranks-14-16-replay.py",
+    "derived_sha256": "50d73dd93c6f05f7ba657a80af95817e303229d4b695c4eb0c304f4cfcbfa0a1",
+    "changes": "Exact GMP rationals and polynomial numerator/denominator normalization only; witness and formulas unchanged."
+  },
+  {
+    "original": "G106A-chi7-replay.py",
+    "derived": "gmp-G106A-chi7-replay.py",
+    "derived_sha256": "83a3352a20cf75b64323be98943d23498a09262a5b8fc8a9e884fb940633ff93",
+    "changes": "Exact GMP rationals and polynomial numerator/denominator normalization only; witness and formulas unchanged."
+  },
+  {
+    "original": "G106B-chi7-replay.py",
+    "derived": "gmp-G106B-chi7-replay.py",
+    "derived_sha256": "4b64490a92664e67b5086b264ee7b37b88ff7433d51aa2132e5bc869727d19e0",
+    "changes": "Exact GMP rationals and polynomial numerator/denominator normalization only; witness and formulas unchanged."
+  },
+  {
+    "original": "G106C-chi7-replay.py",
+    "derived": "gmp-G106C-chi7-replay.py",
+    "derived_sha256": "40d58c501723a73bfdc9d9b7af473873b005983ec5b069d4175bbccdc1155e61",
+    "changes": "Exact GMP rationals and polynomial numerator/denominator normalization only; witness and formulas unchanged."
+  }
+]

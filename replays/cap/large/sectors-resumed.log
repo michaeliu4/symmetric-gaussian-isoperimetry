@@ -1,0 +1,25 @@
+Resuming 223 uncompleted rows, preserving 43 completed rows; three workers.
+Completed 50 of266
+Completed 60 of266
+Completed 70 of266
+Completed 80 of266
+Completed 90 of266
+Completed 100 of266
+Completed 110 of266
+Completed 120 of266
+Completed 130 of266
+Completed 140 of266
+Completed 150 of266
+Completed 160 of266
+Completed 170 of266
+Completed 180 of266
+Completed 190 of266
+Completed 200 of266
+Completed 210 of266
+Completed 220 of266
+Completed 230 of266
+Completed 240 of266
+Completed 250 of266
+Completed 260 of266
+{"table": "R202-low.out", "rows": 167, "aggregate": [47051601, 12282139, 11243745, 34], "exact_first_five_matches": 167}
+{"table": "R202.out", "rows": 99, "aggregate": [12954341, 5280363, 1196857, 37], "exact_first_five_matches": 99}

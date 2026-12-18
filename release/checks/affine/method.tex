@@ -1,0 +1,175 @@
+% Input as a standalone subsection, with amsmath loaded.
+\subsection{Directed replay of the affine comparisons}
+\label{sec:affine-directed}
+The following replay concerns the $16/17$ contact in effective dimensions
+$28\le n\le48$. It keeps the polynomial tests and subdivision strategies
+of the supplied sources. It replaces the affine arithmetic and the
+final determinant test. For this replay put
+\[
+ u=2^{-53},\qquad D=256u,\qquad B=1+512u,\qquad E=2^{-90}.
+\]
+Write $\uparrow x$ and $\downarrow x$ for strict outward bounds of
+the result of an operation rounded to nearest. On normal numbers of
+magnitude at least $2\,\mathrm{DBL\_MIN}$ the code steps by one
+binary64 number in the specified direction. For smaller magnitudes it
+uses $\pm 2\,\mathrm{DBL\_MIN}$. It aborts on a nonfinite or
+maximal-magnitude input to either operation.
+
+\paragraph{The domain.}
+Use $d=n-1$, $y=a/b$ and $b\le .25342$. The moment inequality
+$1\le da^2+ab$ implies $a>.1431$, since
+$47(.1431)^2+.25342(.1431)=.998712072$. On $y\ge .84$ the
+last three affine bounds of R184 imply
+$da^2<1.291-.95(y-.84)$. The other two pieces start below
+the continuation of the first and have more negative slopes.
+If $a\ge .21727$, then $y\ge .21727/.25342>.84$ and
+\[
+  27(.21727)^2=1.2745688283>
+  1.291-.95(.21727/.25342-.84).
+\]
+This is impossible. The program can therefore discard a box with
+$\underline a>\uparrow .21727$ or $\overline a<\downarrow .1431$.
+These bounds use the moment and rank estimates before any comparison
+on this family of boxes.
+
+\paragraph{Lemma (enclosure and acceptance).}
+Suppose that binary64 operations round to nearest with gradual
+underflow, with no contraction or reassociation. Assume correctly
+rounded conversion of decimal inputs, and that the monitored
+execution has no invalid operation, overflow, inexact underflow or
+division by zero. Each affine object returned by
+\texttt{directed.hpp} encloses its expression on the box, provided
+that its inputs do. Each positive matrix decision returned by
+\texttt{psd.hpp} implies positive definiteness throughout that box.
+
+\paragraph{Proof.}
+Represent a scalar by $X=c+\sum_i l_i\epsilon_i+\delta$ with
+$|\epsilon_i|\le1$ and $|\delta|\le e$. The six noise coordinates
+are shared by all expressions. The error $\delta$ can depend on
+them. In real arithmetic write $L=\sum_i|l_i|$ and $r=L+e$.
+Every nonexact basic operation in this execution has relative
+error at most $u$. An exact subnormal result has error zero.
+
+The constructor for a scalar $v$ charges $D|v|+E$. This covers
+one conversion and also covers the fixed power constants with
+the bounds below. The constructor for an interval $[x,y]$ stores
+the rounded half sum and half difference, charging
+$D(|x|+|y|)+E$. The combined rounding error of the two coefficients
+is less than $8u(|x|+|y|)$, including the rounding of decimal endpoints.
+The initial five pairs of bounds have in addition been enlarged by
+$10^{-12}$, more than the conversion and expansion errors on inputs
+of magnitude below three. The sixth interval contains
+$[.25083,.25342]$. A split uses one stored interior point for both
+closed children.
+
+A magnitude sum is formed as three pair sums followed by two
+additions. Thus $B(L+e)$, evaluated as in the code, bounds $r$
+from above. The calls $\downarrow(c-\widehat r)$ and
+$\uparrow(c+\widehat r)$ give lower and upper bounds, where
+$\widehat r$ denotes this computed upper radius.
+For each new remainder, let $I(s)$ denote the evaluation of
+$(s+E)B$. The formulas below specify the expressions evaluated
+in binary64. In particular $r_X,r_Y$ on the right of the product
+formula use the uninflated sums. For addition and multiplication
+the code sets
+\begin{align*}
+ e_{X+Y}&=I\big(e_X+e_Y+D(|c_{X+Y}|+L_{X+Y})\big),\\
+ e_{XY}&=I\big(|c_X|e_Y+|c_Y|e_X+r_Xr_Y
+              +D(|c_X|+r_X)(|c_Y|+r_Y)\big).
+\end{align*}
+In the first line the centre and linear coefficients on the right
+are the stored results. Their total rounding error is at most
+$2u(|c_{X+Y}|+L_{X+Y})$. For multiplication the coefficients
+are rounded evaluations of $c_Xc_Y$ and
+$c_Xl_{Y,i}+c_Yl_{X,i}$. The two products in a linear coefficient
+can cancel. Bounding their errors separately and then the error
+in their sum gives a total error for all seven numbers of at most
+$4u(|c_X||c_Y|+|c_X|L_Y+|c_Y|L_X)$.
+The three terms preceding the $D$ charge bound all discarded
+products, including products of two nonconstant parts. Negation
+changes only the signs of the centre and linear coefficients.
+
+To invert $X$, first require $h=|c_X|>\widehat r$ and
+$t=\uparrow(\widehat r/h)\le \operatorname{fl}(.90)$. Otherwise the trial fails.
+With $w$ the rounded $1/c_X$, the implementation stores $w$,
+the rounded $-w^2l_i$, and
+\[
+ I\Big(\big(e_X+\widehat r\,t/(1-t)+Dh\big)|w|\,|w|\Big).
+\]
+The identity
+\[
+ (c_X+v)^{-1}=c_X^{-1}-v/c_X^2+v^2/(c_X^2(c_X+v))
+\]
+bounds the real remainder by
+$(e_X+\widehat r\,t/(1-t))/h^2$.
+The rounded linear terms have at most four relative rounding
+factors each, counting $w$ twice. Thus the sum of absolute
+coefficient errors, including the centre, is at most
+$u/h+8uL_X/h^2\le9u/h$. The $D$ term covers this error.
+
+For clarity, the inflation also covers rounding in these
+nonnegative error calculations. Expand each sum formally, placing
+one factor $1+\theta$, $|\theta|\le u$, on each rounded operation.
+A path from a stored magnitude through a radius sum uses at most
+four additions. The product charge uses two such paths, two further
+sums, two products and at most five final operations. The other
+product terms and the addition charge have no more factors.
+For inversion keep the outward $t$ fixed. The rounded denominator
+$1-t$ in a quotient contributes a lower factor at least
+$1/(1+u)\ge 1-u$. Even including two copies of the rounding
+of $w$, the inversion formula uses fewer than sixteen factors
+on each term. Consequently the common conservative bound
+$B(1-u)^{64}>1$ suffices for all these estimates. When a power
+remainder or another external width is added, the code rounds
+the added constant and the sum outwards.
+
+Finally choose a finite scalar $y$ and put
+$f=a-y(2b-yc)$, $z=b-yc$ for the matrix with entries
+$a,b,c$ in upper triangular order. The test uses
+$v=\max(\overline z,-\underline z)$ and requires
+\[
+ \underline c>0,\qquad
+ \downarrow(\underline f\,\underline c)>\uparrow(v^2).
+\]
+It follows that $f>0$ and $ac-b^2=fc-z^2>0$.
+The reported margin takes one further downward step after the
+subtraction. The centre-based choices of $y$ and auxiliary dual
+variables need only be fixed finite choices on the box.
+This proves the lemma.
+
+\paragraph{Fractional powers.}
+For $q\in\{-.70,.18,1.82\}$ and $|v|\le R<1$, the tail after
+degree $m$ of the binomial expansion for $(1+v)^q$ is at most
+\[
+ \left|\binom q{m+1}\right|\frac{R^{m+1}}{1-R}.
+\]
+Indeed $|q-j|/(j+1)\le1$ for $j\ge m+1$ here. The enlarged
+seed intervals give, in the three implementations,
+\[
+\begin{array}{cclc}
+ m&R&v&\text{upper bound}\\
+ 15&.140000001&s-1&3\cdot10^{-14}\\
+ 30&.372&s/1.75-1&10^{-13}\\
+ 32&.340000001&s-1\ \text{or}\ s/2-1&3\cdot10^{-14}.
+\end{array}
+\]
+The constant arguments $1.015$ and $1.18$ satisfy the corresponding
+bounds wherever used. The rational checks in \texttt{verify.py}
+evaluate the tail bounds and compare integer powers to enclose
+$15^{-1/2},1.75^{.18},1.75^{-.70},1.015^{1.82},1.18^{1.82}$ within $16u$
+times the magnitudes of the respective stored constants.
+For $2^{-.70}$ and $2^{.18}$ the extra absolute widths $10^{-12}$
+suffice.
+The lift interval $.248034\pm.002199$ contains
+$[.245836,.250232]$. For the R202 rank switches the three
+rounded products of $.2508299$ with $.69,.71,.73$ fall
+below the respective exact products with $.25083$.
+
+\paragraph{Scope.}
+These tests certify local comparisons conditional on the analytic
+reductions, the seed domains and the specified execution model.
+A successful run requires complete traversal, all tested denominators
+and signs on the successful branches, and clear exception flags.
+A rejected trial can cause subdivision or another valid test on
+the same box. A visit limit or a depth failure cannot certify a box.
+The two integer grid programs use separate arithmetic.

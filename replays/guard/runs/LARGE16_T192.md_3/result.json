@@ -1,0 +1,98 @@
+{
+  "platform": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "compiler": {
+    "command": [
+      "/usr/bin/c++",
+      "--version"
+    ],
+    "exit": 0,
+    "seconds": 0.015730791998066707,
+    "stdout": "Apple clang version 16.0.0 (clang-1600.0.26.6)\nTarget: arm64-apple-darwin24.6.0\nThread model: posix\nInstalledDir: toolchain/usr/bin\n",
+    "stderr": ""
+  },
+  "header_sha256": "5a0dac7fc76ccf3dea818da64ccb07439e53cc7e2936eae17d9f280c434a5228",
+  "flags": [
+    "-std=c++20",
+    "-O3",
+    "-ffp-contract=off",
+    "-fno-fast-math",
+    "-frounding-math",
+    "-ftrapping-math"
+  ],
+  "job": {
+    "id": "LARGE16:T192.md:3",
+    "program": "T192-large",
+    "args": [
+      "1",
+      ".30",
+      ".50",
+      ".38",
+      ".73",
+      ".068",
+      ".16",
+      "0",
+      ".06",
+      ".94",
+      "1",
+      "4000000"
+    ],
+    "locator": "T192.md",
+    "original_expected": null,
+    "expected": null,
+    "scope": "effective n28\u201348 only; R292 a<=.22039"
+  },
+  "source": "replays/midhigh/large16/T192-large.cpp",
+  "source_sha256": "27ba149504af20a091000290535baaebe91ad1e488a0186984e638189b43ef4f",
+  "manifest_sha256": "a292d7baaf299f31f2442782426b23be6a8e1549fd6e3694ce9fe64bc0fbae0e",
+  "wrapper_sha256": "0030dc74f223a549f3f5e480057fe2bc0e8945946abe6133c1078b39d7145b14",
+  "compile": {
+    "command": [
+      "/usr/bin/c++",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-frounding-math",
+      "-ftrapping-math",
+      "-Ireplays/midhigh/large16/shim",
+      "replays/guard/runs/LARGE16_T192.md_3/wrapper.cpp",
+      "-o",
+      "replays/guard/runs/LARGE16_T192.md_3/guarded"
+    ],
+    "exit": 0,
+    "seconds": 0.8622987500020827,
+    "stdout": "",
+    "stderr": ""
+  },
+  "pass": true,
+  "replay": {
+    "command": [
+      "replays/guard/runs/LARGE16_T192.md_3/guarded",
+      "1",
+      ".30",
+      ".50",
+      ".38",
+      ".73",
+      ".068",
+      ".16",
+      "0",
+      ".06",
+      ".94",
+      "1",
+      "4000000"
+    ],
+    "exit": 0,
+    "seconds": 1.2103805410006316,
+    "stdout": "1 176609 81775 6530 27 -1:483 1:5418 2:5197 3:1149 5:7734 6:63225 7:4922 8:58 9:20 10:98 1.08604\n",
+    "stderr": "AFFINE_GUARD {\"environment_ok\":true,\"invalid\":false,\"division_by_zero\":false,\"overflow\":false,\"certificate_exit\":0}\n"
+  },
+  "diagnostics": {
+    "environment_ok": true,
+    "invalid": false,
+    "division_by_zero": false,
+    "overflow": false,
+    "certificate_exit": 0
+  },
+  "baseline_non_time_match": true
+}

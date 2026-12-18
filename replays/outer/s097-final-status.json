@@ -1,0 +1,75 @@
+{
+  "status": "complete",
+  "strips": 9,
+  "ranks": [
+    11,
+    12,
+    13,
+    14
+  ],
+  "initial_j_tests": 424560,
+  "logs": [
+    "s097-current.out",
+    "s097-resumed.out"
+  ],
+  "completed_original_rows": 2,
+  "resumed_row_indices": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "matrix_product_equivalence": 304,
+  "polynomial_product_equivalence": 64,
+  "resumed_exit_code": 0,
+  "first_run_exit_code": 143,
+  "first_run_stop_reason": "Preserve2 completed strips and accelerate remaining exact polynomial products",
+  "completed_depths": [
+    [
+      6,
+      1
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      5,
+      1
+    ]
+  ],
+  "artifacts_sha256": {
+    "S097-chi8-ranks-11-14-replay.py": "3366c93e13230986c63eca91a642ae3087bab5c687a956372adf1fa24f804ad1",
+    "S097-flint.py": "44146ae5587d340908b190a79e71ab9c0e6668e9798d4244b59f8598c96fd2e6",
+    "S097-flint-poly.py": "8eda347656daa4d91c15d428f691adef5bd5bbba74e5a1ab35f578fef81be30d",
+    "s097-current.out": "ae070022b15b23877d45e5c4865a85be781c50c1f6398fab0ff48027b7e319b6",
+    "s097-resumed.out": "e8cfef7e89316b53b4792d0ea451c8230c273dd413893d6a680faed6fc8b4d89"
+  }
+}

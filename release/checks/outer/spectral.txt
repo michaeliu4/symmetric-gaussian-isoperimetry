@@ -1,0 +1,2 @@
+V077 radius-sensitive price and all 12 smaller V067 prices PASS
+201 remaining prices including 46 logarithmic bounds and 43 hinge tests PASS

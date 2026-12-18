@@ -1,0 +1,279 @@
+\subsection{Local stability modulo rotations}\label{out-isolation}
+
+Continuation requires a perimeter comparison for sets converging in
+measure. A small part of the symmetric difference may be arbitrarily
+far out on a cylinder. We first control this part by the loss in a
+radial flux inequality. Near the cylinder, the signed mass displaced on
+each ray plays the role of a graph height.
+
+\begin{theorem}[Local cylinder comparison]\label{out-local-thm}
+Fix $N\ge2$ and $1\le k\le N$. Let $\mathcal R$ be a compact interval
+in $(\sqrt{k-1},\sqrt{k+1})$ if $k\ge2$, or in $(0,\infty)$ if $k=1$.
+Put
+\[
+ K_R=B_k(R)\times\R^{N-k},\qquad
+ \delta_R(E)=\min_{O\in O(N)}\gamma_N(E\mathbin\triangle OK_R).
+\]
+There exist $c,\eta>0$ depending only on $N,k,\mathcal R$ such that,
+for every $R\in\mathcal R$ and every even set $E$ of finite Gaussian
+perimeter with $\gamma_N(E)=F_k(R)$ and $\delta_R(E)<\eta$,
+\begin{equation}\label{out-local}
+ P_\gamma(E)-P_\gamma(K_R)\ge c\,\delta_R(E)^2.
+\end{equation}
+\end{theorem}
+
+For $k=N$, La Manna proved this estimate throughout the larger range
+$0<R<\sqrt{N+1}$, locally uniformly in $R$
+(\emph{Local minimality of the ball for the Gaussian perimeter},
+Theorem~1). The lower restriction for the cylindrical argument comes
+from quadratic variations in the free coordinates.
+
+\begin{proof}
+If the assertion fails, take a sequence with $R\in\mathcal R$,
+$0<\delta_R(E)\to0$ and
+$P_\gamma(E)-P_\gamma(K_R)\le o(1)\delta_R(E)^2$.
+We suppress the index. All constants below are uniform in $R$.
+Write $K=K_R$, $\gamma=\gamma_N$ and use coordinates
+\[
+ x=(r\theta,z),\qquad \diff\gamma=f(r)\,\diff r\,\diff\pi,\qquad
+ f=\rho_k,\qquad f_0=f(R)=P_\gamma(K).
+\]
+Here $\pi$ is normalized area on $S^{k-1}$ times $\gamma_{N-k}$,
+with equal weights on $S^0$ and with absent factors omitted.
+
+\smallskip\noindent
+\emph{Choosing the axis.}
+First rotate to realize the minimum, which exists by compactness and
+continuity in measure. If $k<N$, the matrix $\int_K xx^\top\,\diff\gamma$
+has eigenvalues $F_k(R)-Rf_0/k$ on the first $k$ coordinates and
+$F_k(R)$ on the remaining ones, by integration of
+$(rf)'=(k-r^2)f$. Replacing $K$ by $E$ perturbs this matrix in operator
+norm by at most $\sqrt{3\delta_R(E)}$, by Cauchy--Schwarz in each unit
+direction. The gap is bounded below. Thus the eigenspace for the
+$k$ lowest eigenvalues tends to the first coordinate plane, and a further
+rotation tending to the identity aligns them. In these coordinates, with $A=E\mathbin\triangle K$ and
+$u=\1_E-\1_K$, we have
+\begin{equation}\label{loc-modes}
+ d=\gamma(A)\to0,\qquad
+ \int u\,r\theta_i z_j\,\diff\gamma=0
+ \quad(1\le i\le k,\ 1\le j\le N-k).
+\end{equation}
+Indeed, a rotation tending to the identity changes $K$ by $o(1)$ in
+measure uniformly in $R$, by compactness of $\mathcal R$ and the null
+measure of each boundary. We still have $d\ge\delta_R(E)$.
+
+\smallskip\noindent
+\emph{Radial flux and tails.}
+Set
+\[
+ a=1+(k-1)/R^2,\qquad
+ \Lambda=\begin{cases}\min(2k/R^2,2)&k\ge2,\\ 2&k=1.\end{cases}
+\]
+Choose $0<\beta<1/2$ so that $a+2\beta<\Lambda$ on $\mathcal R$.
+Let $\tau=\min(|r-R|,1)$, $\Phi=\tau^2$, $e_r=(\theta,0)$ and
+$X=\chi(r)(1-\beta\Phi)e_r$, where $0\le\chi\le1$ is smooth,
+compactly supported in $(0,\infty)$ and one near $\mathcal R$.
+Use the outward normal $\nu$ of $E$ and its Gaussian perimeter measure
+$\diff\sigma_E$. For $\operatorname{div}_\gamma Y=\operatorname{div}Y-x\cdot Y$,
+we use $\int_E\operatorname{div}_\gamma Y\,\diff\gamma
+=\int Y\cdot\nu\,\diff\sigma_E$. This follows by multiplying the
+test field by the Gaussian density in the distributional derivative
+formula for $\1_E$ (Ambrosio, Fusco and Pallara,
+\emph{Functions of Bounded Variation and Free Discontinuity Problems},
+Theorem~3.59). Bounded locally Lipschitz fields with integrable
+Gaussian divergence follow by smooth approximation on compact sets
+and cutoffs tending to one with uniformly vanishing gradients.
+
+Put
+\[
+ D=\int(1-X\cdot\nu)\,\diff\sigma_E,\quad
+ G=\int_A\tau\,\diff\gamma,\quad M=D+G,\quad
+ T=\int_A\Phi\,\diff\gamma .
+\]
+The field agrees with the normal of $K$ on its boundary.
+Its Gaussian divergence is bounded and near $R$ equals
+$(k-1)/R-R-(a+2\beta)(r-R)+O((r-R)^2)$.
+Since $\int u\,\diff\gamma=0$ and $u$ has the sign of $r-R$ on $A$,
+\begin{equation}\label{loc-flux}
+ P_\gamma(E)-P_\gamma(K)
+ =D+\int u\operatorname{div}_\gamma X\,\diff\gamma
+ =D-(a+2\beta)G+O(T).
+\end{equation}
+In particular $M\to0$, since $T\le G\le d$ and the excess is bounded
+above by $o(1)$.
+
+In fact $T=o(M)$. The function $w=\Phi\1_A=\Phi\sgn(r-R)u$
+has Gaussian total variation at most $D/\beta+2G$. Indeed the
+Lipschitz multiplier vanishes on $\partial K$, its gradient is bounded
+by $2\tau$, and $\beta\Phi\le1-X\cdot\nu$ on $\partial^*E$.
+Apply the BV coarea formula (Ambrosio, Fusco and Pallara,
+Theorem~3.40, (3.33), integrated against the Gaussian density on
+increasing balls). Each positive superlevel of $w$ has mass at most $d$.
+Ordinary Gaussian isoperimetry, in the normalization of La Manna,
+equation~(1), therefore gives
+\[
+ D/\beta+2G\ \ge\ \int_0^1 P_\gamma(\{w>s\})\,\diff s
+ \ \ge\ T\inf_{0<v\le d} I_{\rm hs}(v)/v .
+\]
+Here $I_{\rm hs}(v)$ is the perimeter of a half-space of mass $v$.
+For $v=\gamma_1([y,\infty))$ we have
+$I_{\rm hs}(v)=\int_y^\infty s\,\diff\gamma_1(s)\ge yv$,
+so the infimum tends to infinity. Thus outside any fixed shell $|r-R|<\eps<1$ the mass of $A$
+is at most $T/\eps^2=o(M)$.
+
+\smallskip\noindent
+\emph{Signed displacement.}
+Fix $\eps>0$ small enough that $2\eps<\min(1,\min\mathcal R)$.
+Take $0\le\zeta(r)\le1$ smooth, equal to one on $|r-R|\le\eps$
+and zero for $|r-R|\ge2\eps$, with $|\zeta'|\le C/\eps$. Put
+\[
+ q(\theta,z)=\int_0^\infty u\zeta f\,\diff r,\qquad
+ \bar q=\int q\,\diff\pi,\qquad Q=\int q^2\,\diff\pi .
+\]
+Then $\|q\|_\infty\le C\eps$, $q(-\theta,-z)=q(\theta,z)$ and
+$\bar q=o(M)$ by equal mass and the tail bound. By \eqref{loc-modes},
+\[
+ \left|\int q\theta_i z_j\,\diff\pi\right|
+ =\left|\int u(\zeta-r/R)\theta_i z_j\,\diff\gamma\right|
+ \le C_\eps \sqrt T\,\|(1+r)z_j\|_{L^2(\gamma)}=o(\sqrt M).
+\]
+Here $|\zeta-r/R|\le C_\eps\tau(1+r)$. Throughout, little-oh terms
+allow fixed $\eps$, whereas the constants multiplying powers of $\eps$
+are independent of it.
+
+We claim that
+\begin{equation}\label{loc-ray}
+ G\le \frac{1+C\eps}{2f_0}Q+C\eps^2 D+o(M).
+\end{equation}
+On the interval $B=(R-\eps,R+\eps)$ first replace $\zeta$ by $\1_B$
+in $q$, giving $q_0$. Suppose the section of $E$ on a ray in $B$ agrees
+almost everywhere with $(R-\eps,s)$, where $|s-R|=h\le\eps$.
+This includes the empty and full sections. Then $|q_0|=(f_0+O(\eps))h$ and the contribution to $G$
+in $B$ is $(f_0+O(\eps))h^2/2$. On any other ray it is at most
+$C\eps^2$.
+
+To bound the measure of the latter rays, put $\nu_r=\nu\cdot e_r$.
+In the coordinates $(r,\theta,z)$ on $B$ the signed radial derivative
+of $\1_E$ against $\diff r\,\diff\pi$ is
+$-(\nu_r/f)\,\diff\sigma_E$, by testing with $(g/f)e_r$.
+Its positive part has mass at most $D/\inf_B f$ since
+$(-\nu_r)_+\le1-X\cdot\nu$.
+In particular, for each $0\le g\le1$ in $C_c^1(B)$ the function
+$-\int_B\1_E g'\,\diff r$ times $\diff\pi$ is bounded above by the
+projection of this positive measure. The same bound holds for the
+supremum over $g$ by taking a countable dense family and partitioning
+the base according to successive finite maxima. If the section is not an
+initial segment up to null sets, its indicator has Lebesgue points of
+values zero and one in that order. Approximating the indicator of
+the interval between them by smooth cutoffs shows that this supremum
+is at least one. This bounds the exceptional measure by $C D$.
+Finally $\int|q-q_0|\,\diff\pi=o(M)$, and both functions are bounded.
+Adding the exterior of $B$ proves \eqref{loc-ray}.
+
+\smallskip\noindent
+\emph{A potential on the boundary.}
+On the product with measure $\pi$ let
+\[
+ L=R^{-2}\Delta_S+\Delta_z-z\cdot\nabla_z,\qquad
+ |\nabla_*\psi|^2=R^{-2}|\nabla_S\psi|^2+|\nabla_z\psi|^2 ,
+\]
+omitting angular derivatives on $S^0$. Write $H_s=e^{sL}$. To test
+against smooth fields only, take $0<t<b<\infty$ and put
+$\psi=\int_t^b H_s(q-\bar q)\,\diff s$. Then
+$-L\psi=H_tq-H_bq$. Uniformly in $t,b$ we have
+\begin{equation}\label{loc-energy}
+ \int|\nabla_*\psi|^2\,\diff\pi\le Q/\Lambda+o(M),
+ \qquad \|\nabla_*\psi\|_\infty\le C\eps .
+\end{equation}
+
+Indeed, for $k\ge2$ the products of spherical harmonics of degree
+$\ell$ and Hermite polynomials of total degree $p$ have eigenvalues
+$\mu=\ell(\ell+k-2)/R^2+p$ for $-L$. These follow from the polar
+Laplacian and the Hermite generating function
+$\exp(v\cdot z-|v|^2/2)$. They form a complete system by harmonic
+decomposition of polynomials on the sphere and density of Gaussian
+polynomials (orthogonality to all of them forces the entire Laplace
+transform to vanish). Only even $\ell+p$ occur. Apart from constants
+and the mixed space spanned by $\theta_i z_j$, every such eigenvalue
+is at least $\Lambda$. On $S^0$ the two component means agree by
+evenness. The angular constant pairs with even $p$ and the sign
+with odd $p$, of which only $p=1$ is exceptional.
+The mixed projection has squared norm $o(M)$ by the moment estimate.
+Each positive eigenvalue contributes its squared coefficient in $q$
+times $(e^{-t\mu}-e^{-b\mu})^2/\mu$ to the energy, proving the first
+bound. In particular $H_bq\to\bar q$ in $L^2(\pi)$ as $b\to\infty$.
+
+For the second bound keep the entire bounded source.
+Differentiating the free Gaussian average of
+$q(\theta,e^{-s}z+\sqrt{1-e^{-2s}}\,y)$ in a unit direction, by
+integration by parts in $y$, gives the bound
+$C\|q\|_\infty e^{-s}/\sqrt{1-e^{-2s}}$. The angular heat flow is a
+supremum contraction and conversely the free average contracts angular
+derivatives. For spherical heat $h_s$ alone, the maximum principle
+applied to $h_s^2+2sR^{-2}|\nabla_S h_s|^2$ gives
+$R^{-1}\|\nabla_S h_s\|_\infty\le\|h_0\|_\infty/\sqrt{2s}$.
+Indeed the infinitesimal coordinate rotations commute with the heat
+flow and the sum of their squared derivatives is $|\nabla_S h_s|^2$,
+so the displayed function is a subsolution. One may start at positive
+time and let that time decrease to zero. For $s\ge1$ the bound improves
+to $C e^{-c_0s}\|h_0\|_\infty$ after subtracting the spherical mean.
+To see this, use the spectral gap followed by half a unit of heat
+flow from $L^2$ to the supremum norm and half a unit for the gradient.
+The middle bound follows by Cauchy--Schwarz since the sum of squares
+of an orthonormal basis in each degree is constant by rotation invariance
+and equals the multiplicity, which grows at most polynomially.
+All these derivative bounds are integrable in time on their respective
+ranges, proving \eqref{loc-energy}.
+
+\smallskip\noindent
+\emph{Tangential flux.}
+The field
+\[
+ Z=-\zeta\big((r/R^2)\nabla_S\psi,\nabla_z\psi\big)
+\]
+is tangent to the radial levels and has Gaussian divergence
+$\zeta(H_tq-H_bq)$. Subtracting its zero flux on $K$ gives
+\[
+ \int Z\cdot\nu\,\diff\sigma_E=\int q(H_tq-H_bq)\,\diff\pi .
+\]
+By Cauchy--Schwarz the square of the left side is at most
+$2D\int|Z|^2\,\diff\sigma_E$, since
+$1-\nu_r^2\le2(1-X\cdot\nu)$ on the support of $Z$.
+
+To estimate this boundary integral, write $W=|\nabla_*\psi|^2$.
+Then $|Z|^2\le(1+C\eps)\zeta^2 W$. In $\int\zeta^2W\,\diff\sigma_E$
+inserting $\nu_r$ costs at most $C\eps^2D$ by \eqref{loc-energy}
+and $1-\nu_r\le2(1-X\cdot\nu)$. The signed integral is a radial flux,
+so
+\[
+ \int\zeta^2 W\nu_r\,\diff\sigma_E
+ =f_0\int W\,\diff\pi
+ +\int u\big[(\zeta^2)'+((k-1)/r-r)\zeta^2\big]W\,\diff\gamma .
+\]
+In $B$ the last term costs at most $C\eps\int W\,\diff\pi$ by
+radial integration. In the transition region it costs $o(M)$ by the
+tail bound at fixed $\eps$. Consequently
+\[
+ \int|Z|^2\,\diff\sigma_E\le
+ (f_0+C\eps)Q/\Lambda+C\eps^2D+o(M).
+\]
+We can now let $t\downarrow0$ and $b\to\infty$ in the scalar pairing
+for each set, using $L^2$ convergence. This gives
+\[
+ (Q-\bar q^2)^2\le
+ 2D\big[(f_0+C\eps)Q/\Lambda+C\eps^2D+o(M)\big].
+\]
+Write $A_0=(f_0+C\eps)/\Lambda$. Since $\bar q^2=o(M)$ and $D\le M$,
+the upper quadratic root gives
+\[
+ Q\le A_0D+\sqrt{(A_0^2+C\eps^2)D^2+o(M^2)}+o(M)
+ \le (2f_0/\Lambda+C\eps)D+o(M).
+\]
+By \eqref{loc-ray}, $G\le(1/\Lambda+C\eps)D+o(M)$. Choose $\eps$
+so small that $(a+2\beta)(1/\Lambda+C\eps)$ stays uniformly below
+one. Then $M\le C D+o(M)$, and \eqref{loc-flux} gives
+$P_\gamma(E)-P_\gamma(K)\ge c_1 M$ for some $c_1>0$ eventually.
+Finally $\gamma\{\tau\le s\}\le Cs$ for $s<1$, since $f$ is bounded.
+Taking $s=d/(2C)$ gives $G\ge s(d-Cs)=d^2/(4C)$, contradicting
+the choice of sequence.
+\end{proof}

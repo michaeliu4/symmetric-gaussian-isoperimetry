@@ -1,0 +1,9 @@
+# G140 independent composition and polynomial checks
+
+The split between the two angular ranges matters:
+- At \(x\le .10\), the stationary comparison interpolates **normalized** discrete-node slopes \(D=d/Z\). The deficit \(1-Z\) still leaves \((1-Z)(4-Dw/g)\ge .06\Delta^2\) because \(w<3g\) and \(D\le1.003\).
+- For \(.10<x\le .20\), use the real-angle comparison at \(z=x\) and freeze \(M\) at .10. Here R169 is used with the actual B061 tilt \(|\gamma/b-1|<.004\), not merely the weaker generic tilt estimate. No node-chord error is charged to T140. Below .10 use the discrete V97 coefficient .720, which dominates the common .655 angular coefficient and .80 exponent.
+- The polynomial in (140.2) is exactly divisible by \((t-1)^2\). Rebuilt both transforms of the quintic in BigInt (six coefficients, three Bernstein v slots, both D endpoints, both halves: 72 tests). In the upper half the one negative coefficient is covered by the positive quadratic \(.502-1.54y+5.63y^2\); its discriminant is negative. Run the sibling JavaScript file for the exact-rational computation and rounded table.
+- Cold checked the radial/angular payment. At the last subunit interval, \(R_1(.7/.9935)>.0048318\) while \((.289+.020-.263+.00065)\times .077<.00360\); the other three intervals have the asserted positive margin. At \(s=1.6\) the radial reserve divided by \(s^3\) exceeds .015398, and the variance charge divided by \(s^3\) is below .011442. Monotonicity extends the estimates to the entire tail. Reflections separately cold-passed this composition and T140; the R168 and R169 exact outputs are archived with their author proof.
+
+Together with G139, this rules out a genuine compact convex T133 positive maximum in the explicitly small-pressure range satisfying \(x\le .20\) at **every** boundary point. No conclusion applies to a mixed or high-\(x\) boundary. No external refereeing/priority asserted.

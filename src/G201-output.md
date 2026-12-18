@@ -1,0 +1,514 @@
+left derivative 1.9780957497271225
+branch -1 0 (7, 6, 24) 9.999745664556546e-07 1.1708775883324888e-07
+branch -1 1 (7, 6, 27) 1e-06 5.234783707621444e-07
+left derivative 1.976737504521223
+branch 1 0 (7, 6, 24) 9.999962063231187e-07 1.1710424949985168e-07
+branch 1 1 (7, 6, 27) 1e-06 5.235078093368385e-07
+
+k 17 .512
+tail 0 3.826632142434957e-12
+tail 1 3.8255537794227725e-12
+start 2
+result 2 0 50043 2 15
+result 2 1 50016 6 39
+result 2 2 50010 6 39
+result 2 3 50015 7 41
+start 3
+result 3 0 50269 2 28
+result 3 1 50042 6 50
+result 3 2 50004 6 80
+result 3 3 50010 9 132
+start 1
+result 1 0 50001 8 100
+result 1 1 50006 6 78
+result 1 2 50130 6 66
+result 1 3 50203 6 56
+k 17 .5066
+start 2
+result 2 0 50008 3 19
+result 2 1 50019 6 39
+result 2 2 50002 8 53
+result 2 3 50001 8 61
+start 3
+result 3 0 50135 2 28
+result 3 1 50092 6 46
+result 3 2 50008 8 102
+result 3 3 50003 8 184
+start 1
+result 1 0 50001 7 84
+result 1 1 50002 7 76
+result 1 2 50042 6 66
+result 1 3 50015 5 52
+k 18 .512
+start 2
+result 2 0 50531 2 15
+result 2 1 50062 6 33
+result 2 2 50001 6 29
+result 2 3 50212 5 21
+start 3
+result 3 0 50184 2 32
+result 3 1 50227 6 50
+result 3 2 50020 6 74
+result 3 3 50009 6 98
+start 1
+result 1 0 50064 6 64
+result 1 1 50605 5 44
+result 1 2 50221 2 36
+result 1 3 50869 2 36
+k 18 .5066
+start 2
+result 2 0 50003 3 21
+result 2 1 50037 6 35
+result 2 2 50018 6 33
+result 2 3 50057 4 25
+start 3
+result 3 0 50065 3 34
+result 3 1 50006 6 56
+result 3 2 50019 6 84
+result 3 3 50002 7 104
+start 1
+result 1 0 50001 6 62
+result 1 1 50013 4 46
+result 1 2 50001 3 38
+result 1 3 51800 3 34
+k 19 .512
+start 2
+result 2 0 50430 2 15
+result 2 1 50229 2 15
+result 2 2 50199 2 15
+result 2 3 50121 2 13
+start 3
+result 3 0 50033 2 32
+result 3 1 50165 2 36
+result 3 2 50038 2 40
+result 3 3 50190 6 54
+start 1
+result 1 0 51424 2 32
+result 1 1 50314 2 34
+result 1 2 50610 2 32
+result 1 3 52985 1 30
+k 19 .5066
+start 2
+result 2 0 50053 3 21
+result 2 1 50046 4 23
+result 2 2 50026 3 21
+result 2 3 50181 3 17
+start 3
+result 3 0 50020 3 36
+result 3 1 50060 3 48
+result 3 2 50003 4 64
+result 3 3 50014 5 68
+start 1
+result 1 0 50124 3 36
+result 1 1 50030 3 32
+result 1 2 50811 2 30
+result 1 3 68502 1 24
+k 20 .512
+start 2
+result 2 0 50085 2 15
+result 2 1 50432 2 13
+result 2 2 66774 2 11
+result 2 3 6188736 1 9
+start 3
+result 3 0 50027 2 30
+result 3 1 50516 2 34
+result 3 2 50092 2 38
+result 3 3 50319 2 34
+start 1
+result 1 0 52723 2 28
+result 1 1 61352 1 24
+result 1 2 53698 1 26
+result 1 3 50849 1 26
+k 20 .5066
+start 2
+result 2 0 50103 3 19
+result 2 1 50080 3 17
+result 2 2 51393 2 15
+result 2 3 56569 2 11
+start 3
+result 3 0 50059 3 38
+result 3 1 50010 3 42
+result 3 2 50039 3 46
+result 3 3 50047 4 48
+start 1
+result 1 0 50140 2 26
+result 1 1 56054 2 24
+result 1 2 54607 1 22
+result 1 3 60486 1 22
+k 21 .512
+start 2
+result 2 0 911112 1 9
+result 2 1 3301063 1 9
+result 2 2 9427251 1 9
+result 2 3 21530747 1 9
+start 3
+result 3 0 62225 1 24
+result 3 1 2704921 1 24
+result 3 2 51461 1 24
+result 3 3 50856 1 24
+start 1
+result 1 0 67498 1 22
+result 1 1 55228 1 24
+result 1 2 50632 1 24
+result 1 3 52105 1 24
+k 21 .5066
+start 2
+result 2 0 50068 2 15
+result 2 1 51473 2 13
+result 2 2 1636917 1 9
+result 2 3 11170799 1 9
+start 3
+result 3 0 50050 2 32
+result 3 1 50026 2 36
+result 3 2 50604 2 40
+result 3 3 50187 2 32
+start 1
+result 1 0 50404 2 22
+result 1 1 51612 1 20
+result 1 2 51764 1 22
+result 1 3 54785 1 22
+
+tail 0 3.826632142434957e-12
+tail 1 3.8255537794227725e-12
+start 2
+result 2 0 50139 4 21
+result 2 1 50018 5 31
+result 2 2 50016 6 37
+result 2 3 50200 5 21
+start 3
+result 3 0 52473 1 20
+result 3 1 51288 5 18
+result 3 2 50026 6 70
+result 3 3 50001 6 104
+start 1
+result 1 0 50045 8 92
+result 1 1 51583 6 40
+result 1 2 235849 0 10
+result 1 3 3238632 0 10
+start 1
+result 1 0 51946 3 15
+coefficient 0.126385778562043
+coefficient 0.12418259375568039
+coefficient 0.14118845078940037
+coefficient 0.1445568424685576
+k 18
+start 2
+result 2 0 51896 4 19
+result 2 1 50020 4 11
+result 2 2 52518 4 11
+result 2 3 3302552 0 3
+start 3
+result 3 0 50712 1 16
+result 3 1 50020 4 30
+result 3 2 50053 5 68
+result 3 3 50075 6 70
+start 1
+result 1 0 50405 6 72
+result 1 1 1097508 0 10
+result 1 2 3565124 0 10
+result 1 3 12160608 0 10
+k 19
+start 2
+result 2 0 1121765 0 3
+result 2 1 1110359 0 3
+result 2 2 3989787 0 3
+result 2 3 13191285 0 3
+start 3
+result 3 0 1198700 0 8
+result 3 1 1197360 0 8
+result 3 2 50244 4 20
+result 3 3 50019 5 34
+start 1
+result 1 0 1784965 0 10
+result 1 1 3483870 0 10
+result 1 2 10871527 0 10
+result 1 3 24899449 0 10
+k 20
+start 2
+result 2 0 2587430 0 3
+result 2 1 4238906 0 3
+result 2 2 12013133 0 3
+result 2 3 26412689 0 3
+start 3
+result 3 0 2652145 0 8
+result 3 1 3877211 0 8
+result 3 2 316740 0 8
+result 3 3 50820 4 22
+start 1
+result 1 0 3406481 0 10
+result 1 1 9012117 0 10
+result 1 2 21377075 0 10
+result 1 3 40567237 0 10
+k 21
+start 2
+result 2 0 4520669 0 3
+result 2 1 10310686 0 3
+result 2 2 22864561 0 3
+result 2 3 42199905 0 3
+start 3
+result 3 0 4618520 0 8
+result 3 1 7756856 0 8
+result 3 2 5537457 0 8
+result 3 3 4071976 0 8
+start 1
+result 1 0 7097977 0 10
+result 1 1 17271959 0 10
+result 1 2 34371365 0 10
+result 1 3 58467440 0 10
+left derivative 1.9780957497271225
+branch -1 0 (7, 6, 24) 9.999745664556546e-07 1.1708775883324888e-07
+branch -1 1 (7, 6, 27) 1e-06 5.234783707621444e-07
+left derivative 1.976737504521223
+branch 1 0 (7, 6, 24) 9.999962063231187e-07 1.1710424949985168e-07
+branch 1 1 (7, 6, 27) 1e-06 5.235078093368385e-07
+
+k 17 .512
+tail 0 3.826632142434957e-12
+tail 1 3.8255537794227725e-12
+start 2
+result 2 0 50043 2 15
+result 2 1 50016 6 39
+result 2 2 50010 6 39
+result 2 3 50015 7 41
+start 3
+result 3 0 50269 2 28
+result 3 1 50042 6 50
+result 3 2 50004 6 80
+result 3 3 50010 9 132
+start 1
+result 1 0 50001 8 100
+result 1 1 50006 6 78
+result 1 2 50130 6 66
+result 1 3 50203 6 56
+k 17 .5066
+start 2
+result 2 0 50008 3 19
+result 2 1 50019 6 39
+result 2 2 50002 8 53
+result 2 3 50001 8 61
+start 3
+result 3 0 50135 2 28
+result 3 1 50092 6 46
+result 3 2 50008 8 102
+result 3 3 50003 8 184
+start 1
+result 1 0 50001 7 84
+result 1 1 50002 7 76
+result 1 2 50042 6 66
+result 1 3 50015 5 52
+k 18 .512
+start 2
+result 2 0 50531 2 15
+result 2 1 50062 6 33
+result 2 2 50001 6 29
+result 2 3 50212 5 21
+start 3
+result 3 0 50184 2 32
+result 3 1 50227 6 50
+result 3 2 50020 6 74
+result 3 3 50009 6 98
+start 1
+result 1 0 50064 6 64
+result 1 1 50605 5 44
+result 1 2 50221 2 36
+result 1 3 50869 2 36
+k 18 .5066
+start 2
+result 2 0 50003 3 21
+result 2 1 50037 6 35
+result 2 2 50018 6 33
+result 2 3 50057 4 25
+start 3
+result 3 0 50065 3 34
+result 3 1 50006 6 56
+result 3 2 50019 6 84
+result 3 3 50002 7 104
+start 1
+result 1 0 50001 6 62
+result 1 1 50013 4 46
+result 1 2 50001 3 38
+result 1 3 51800 3 34
+k 19 .512
+start 2
+result 2 0 50430 2 15
+result 2 1 50229 2 15
+result 2 2 50199 2 15
+result 2 3 50121 2 13
+start 3
+result 3 0 50033 2 32
+result 3 1 50165 2 36
+result 3 2 50038 2 40
+result 3 3 50190 6 54
+start 1
+result 1 0 51424 2 32
+result 1 1 50314 2 34
+result 1 2 50610 2 32
+result 1 3 52985 1 30
+k 19 .5066
+start 2
+result 2 0 50053 3 21
+result 2 1 50046 4 23
+result 2 2 50026 3 21
+result 2 3 50181 3 17
+start 3
+result 3 0 50020 3 36
+result 3 1 50060 3 48
+result 3 2 50003 4 64
+result 3 3 50014 5 68
+start 1
+result 1 0 50124 3 36
+result 1 1 50030 3 32
+result 1 2 50811 2 30
+result 1 3 68502 1 24
+k 20 .512
+start 2
+result 2 0 50085 2 15
+result 2 1 50432 2 13
+result 2 2 66774 2 11
+result 2 3 6188736 1 9
+start 3
+result 3 0 50027 2 30
+result 3 1 50516 2 34
+result 3 2 50092 2 38
+result 3 3 50319 2 34
+start 1
+result 1 0 52723 2 28
+result 1 1 61352 1 24
+result 1 2 53698 1 26
+result 1 3 50849 1 26
+k 20 .5066
+start 2
+result 2 0 50103 3 19
+result 2 1 50080 3 17
+result 2 2 51393 2 15
+result 2 3 56569 2 11
+start 3
+result 3 0 50059 3 38
+result 3 1 50010 3 42
+result 3 2 50039 3 46
+result 3 3 50047 4 48
+start 1
+result 1 0 50140 2 26
+result 1 1 56054 2 24
+result 1 2 54607 1 22
+result 1 3 60486 1 22
+k 21 .512
+start 2
+result 2 0 911112 1 9
+result 2 1 3301063 1 9
+result 2 2 9427251 1 9
+result 2 3 21530747 1 9
+start 3
+result 3 0 62225 1 24
+result 3 1 2704921 1 24
+result 3 2 51461 1 24
+result 3 3 50856 1 24
+start 1
+result 1 0 67498 1 22
+result 1 1 55228 1 24
+result 1 2 50632 1 24
+result 1 3 52105 1 24
+k 21 .5066
+start 2
+result 2 0 50068 2 15
+result 2 1 51473 2 13
+result 2 2 1636917 1 9
+result 2 3 11170799 1 9
+start 3
+result 3 0 50050 2 32
+result 3 1 50026 2 36
+result 3 2 50604 2 40
+result 3 3 50187 2 32
+start 1
+result 1 0 50404 2 22
+result 1 1 51612 1 20
+result 1 2 51764 1 22
+result 1 3 54785 1 22
+
+tail 0 3.826632142434957e-12
+tail 1 3.8255537794227725e-12
+start 2
+result 2 0 50139 4 21
+result 2 1 50018 5 31
+result 2 2 50016 6 37
+result 2 3 50200 5 21
+start 3
+result 3 0 52473 1 20
+result 3 1 51288 5 18
+result 3 2 50026 6 70
+result 3 3 50001 6 104
+start 1
+result 1 0 50045 8 92
+result 1 1 51583 6 40
+result 1 2 235849 0 10
+result 1 3 3238632 0 10
+start 1
+result 1 0 51946 3 15
+coefficient 0.126385778562043
+coefficient 0.12418259375568039
+coefficient 0.14118845078940037
+coefficient 0.1445568424685576
+k 18
+start 2
+result 2 0 51896 4 19
+result 2 1 50020 4 11
+result 2 2 52518 4 11
+result 2 3 3302552 0 3
+start 3
+result 3 0 50712 1 16
+result 3 1 50020 4 30
+result 3 2 50053 5 68
+result 3 3 50075 6 70
+start 1
+result 1 0 50405 6 72
+result 1 1 1097508 0 10
+result 1 2 3565124 0 10
+result 1 3 12160608 0 10
+k 19
+start 2
+result 2 0 1121765 0 3
+result 2 1 1110359 0 3
+result 2 2 3989787 0 3
+result 2 3 13191285 0 3
+start 3
+result 3 0 1198700 0 8
+result 3 1 1197360 0 8
+result 3 2 50244 4 20
+result 3 3 50019 5 34
+start 1
+result 1 0 1784965 0 10
+result 1 1 3483870 0 10
+result 1 2 10871527 0 10
+result 1 3 24899449 0 10
+k 20
+start 2
+result 2 0 2587430 0 3
+result 2 1 4238906 0 3
+result 2 2 12013133 0 3
+result 2 3 26412689 0 3
+start 3
+result 3 0 2652145 0 8
+result 3 1 3877211 0 8
+result 3 2 316740 0 8
+result 3 3 50820 4 22
+start 1
+result 1 0 3406481 0 10
+result 1 1 9012117 0 10
+result 1 2 21377075 0 10
+result 1 3 40567237 0 10
+k 21
+start 2
+result 2 0 4520669 0 3
+result 2 1 10310686 0 3
+result 2 2 22864561 0 3
+result 2 3 42199905 0 3
+start 3
+result 3 0 4618520 0 8
+result 3 1 7756856 0 8
+result 3 2 5537457 0 8
+result 3 3 4071976 0 8
+start 1
+result 1 0 7097977 0 10
+result 1 1 17271959 0 10
+result 1 2 34371365 0 10
+result 1 3 58467440 0 10

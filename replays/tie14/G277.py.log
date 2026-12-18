@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "replays/tie14/G277.py", line 67, in <module>
+    run()
+  File "replays/tie14/G277.py", line 20, in run
+    l,U,sg,w,T,hc,mu,sp,cut,vr=row(".26824 .2714 .671 .657 .967 .145 1.4 .110 7.7 3.161")
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "replays/tie14/G277.py", line 4, in row
+    def row(v):return [Kxy(QQ(x)) for x in v.split()]
+                           ^^^^^
+  File "python3.12/site-packages/sympy/polys/domains/domain.py", line 381, in __call__
+    return self.new(*args)
+           ^^^^^^^^^^^^^^^
+  File "python3.12/site-packages/sympy/polys/domains/domain.py", line 372, in new
+    return self.dtype(*args)
+           ^^^^^^^^^^^^^^^^^
+  File "flint/types/fmpq.pyx", line 85, in flint.types.fmpq.fmpq.__init__
+  File "flint/types/fmpz.pyx", line 105, in flint.types.fmpz.fmpz.__init__
+ValueError: invalid string for fmpz

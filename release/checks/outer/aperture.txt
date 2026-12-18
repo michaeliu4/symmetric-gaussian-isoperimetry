@@ -1,0 +1,9 @@
+R121 all 39 pressure floors and circumradius obstructions PASS
+R123a 176 eigenvalue and curvature ceilings PASS
+k=4 entire pressure union PASS, 96 rows {'G085': 11, 'G087': 13, 'G088': 16, 'G089': 5, 'G090': 8, 'S097': 24, 'V066': 5, 'V067': 7, 'V069': 7}
+k=5 entire pressure union PASS, 126 rows {'G092': 6, 'G093': 18, 'G094': 26, 'G095': 20, 'G096': 28, 'S101': 22, 'V070': 6}
+k=6 entire pressure union PASS, 139 rows {'G098': 5, 'G099': 12, 'G100': 16, 'G102': 59, 'S105': 13, 'S106': 29, 'V072': 3, 'V073': 2}
+k=7 entire pressure union PASS, 113 rows {'G103': 5, 'G104': 28, 'G105': 9, 'G106A': 22, 'G106B': 19, 'G106C': 15, 'S094': 7, 'V074': 2, 'V075': 2, 'V076': 4}
+k=8 entire pressure union PASS, 215 rows {'G107': 4, 'G108': 12, 'G109': 19, 'G110': 7, 'G113A': 4, 'G113B': 3, 'G115': 12, 'G116A': 13, 'G116B': 18, 'G116C': 12, 'S097': 9, 'V077': 2, 'V078': 3, 'V81A': 21, 'V81B': 18, 'V82A': 10, 'V82B': 11, 'V82R23': 11, 'V82R24': 12, 'V82R25': 14}
+All 215 support joins PASS {'122': 100, '129c': 57, '129a': 14, '129b': 37, '129d': 7}
+All 215 curvature ceilings PASS {'R123a': 51, 'R130': 164}

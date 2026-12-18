@@ -1,0 +1,18 @@
+The reciprocal tails T208--T210 require one correction in the
+fixed-point calculation. For $s\ge2.65$ the constant in the height
+difference is
+\[
+ 1.28-.35\,(2.65)\bigl(1-.125\,(2.65)\bigr)
+ =42223/64000=.659734375.
+\]
+Rounding this number to eight decimal places before conversion
+misses it by more than twenty units of the $2^{-32}$ grid.
+We instead enclose the four decimal inputs separately and evaluate
+the expression by interval operations, as in B200.
+The corrected checks in \nolinkurl{checks/additional} cover the same
+$12,18,12$ rows with $2856,2634,72792$ visits, respectively, including
+$1/s=0$. They require signed 128-bit products, checked conversion to
+signed 64-bit endpoints, positive divisors and arithmetic without
+overflow. Integer comparisons certify square roots and both fractional
+powers. A floating-point choice of a supporting slope is used only
+after the resulting dyadic slope passes the interval test.

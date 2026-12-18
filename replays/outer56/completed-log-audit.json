@@ -1,0 +1,123 @@
+{
+  "non_knot_rows": 256,
+  "non_knot_programs": [
+    {
+      "file": "G092-chi5-high-rank-replay.py",
+      "rows": 6,
+      "price_rows": 0,
+      "minimum_displayed_angular_margin": 1.01165053598993e-05,
+      "output_sha256": "6462504c6fe303be1b162f04e5f4d6487028fe51bb2dfe79be9e5d6d420dcbdc"
+    },
+    {
+      "file": "G098-chi6-ranks-30-34-replay.py",
+      "rows": 5,
+      "price_rows": 0,
+      "minimum_displayed_angular_margin": 1.0961139577054747e-05,
+      "output_sha256": "a361c5e8ba5a90d43704da096ad2ab2f8468916bd7d67e916dd370701ccee470"
+    },
+    {
+      "file": "V073-chi6-rank-13-middle-replay.py",
+      "rows": 2,
+      "price_rows": 2,
+      "minimum_displayed_angular_margin": 1.0088310702046038e-05,
+      "output_sha256": "7fcc3f54ad3b071594b29f4b49a39dea799cd1a6d234ec1ddb92682455fbedf4"
+    },
+    {
+      "file": "S101-chi5-ranks-7-9-replay.py",
+      "rows": 22,
+      "price_rows": 22,
+      "minimum_displayed_angular_margin": 1.0021489649018803e-05,
+      "output_sha256": "d7db6d306a3710f1db82faa0a2e72fc503be333dba4ea9143d4eba953a61530a"
+    },
+    {
+      "file": "S105-chi6-ranks-8-9-replay.py",
+      "rows": 13,
+      "price_rows": 13,
+      "minimum_displayed_angular_margin": 1.000016580478381e-05,
+      "output_sha256": "e837b1a8339486b50a8cd1ac877f7ace7f7a21ea67d0abe8bb49f3510c086a11"
+    },
+    {
+      "file": "S106-chi6-ranks-10-12-replay.py",
+      "rows": 29,
+      "price_rows": 29,
+      "minimum_displayed_angular_margin": 1.0011050137031475e-05,
+      "output_sha256": "9640b7d4ac32422d80cefe2bd5c035fed3dfc26e15742a237f62b250d3aa2e5a"
+    },
+    {
+      "file": "G096-chi5-ranks-10-12-replay.py",
+      "rows": 28,
+      "price_rows": 28,
+      "minimum_displayed_angular_margin": 1.001985777702075e-05,
+      "output_sha256": "1a42b890b97efc1a52aa72b08dfb6c796ad6ed9100552f98586f2cafb04d021a"
+    },
+    {
+      "file": "G095-chi5-ranks-13-14-replay.py",
+      "rows": 20,
+      "price_rows": 20,
+      "minimum_displayed_angular_margin": 1.0039016305714059e-05,
+      "output_sha256": "01625d25a6769f22af8552095755dda273cba1b6706a2e74716e9f5f763ed6ae"
+    },
+    {
+      "file": "G094-chi5-ranks-15-18-replay.py",
+      "rows": 26,
+      "price_rows": 26,
+      "minimum_displayed_angular_margin": 1.0079028512491933e-05,
+      "output_sha256": "4a869f7ea35e6c37b379048fc3000b0fc08a495661110aafd33e0a94c9f89842"
+    },
+    {
+      "file": "G093-chi5-ranks-19-22-replay.py",
+      "rows": 18,
+      "price_rows": 0,
+      "minimum_displayed_angular_margin": 1.0210127489245042e-05,
+      "output_sha256": "6b51211ea974d4189e552748b3f23411556b0c6da2e00cbca297556270787701"
+    },
+    {
+      "file": "G102-chi6-ranks-13-14-complementary-replay.py",
+      "rows": 13,
+      "price_rows": 13,
+      "minimum_displayed_angular_margin": 1.0012533876134637e-05,
+      "output_sha256": "fab40910ed3ccf71ae0b15a2f71802cb4833d95e94a4feb8e8c1562d2d93b6c8"
+    },
+    {
+      "file": "G102-chi6-ranks-15-16-replay.py",
+      "rows": 16,
+      "price_rows": 16,
+      "minimum_displayed_angular_margin": 1.004973402354791e-05,
+      "output_sha256": "b09605a5ac2b9d718afb8be060111d8356b7712751188b8f5b62aa7affc2c5ed"
+    },
+    {
+      "file": "G102-chi6-ranks-17-18-replay.py",
+      "rows": 18,
+      "price_rows": 18,
+      "minimum_displayed_angular_margin": 1.0022669329345729e-05,
+      "output_sha256": "9dc284b7d02227df50ab51bdc10cd12d56499a3cc3c2f39ed26999e320138b7e"
+    },
+    {
+      "file": "G102-chi6-ranks-19-20-replay.py",
+      "rows": 12,
+      "price_rows": 12,
+      "minimum_displayed_angular_margin": 1.0013644807824347e-05,
+      "output_sha256": "c41ae6e9f8310e425fec0fd59d333df8a5dbeaa945f96f1a0709ab29c630dc7a"
+    },
+    {
+      "file": "G100-chi6-ranks-21-23-replay.py",
+      "rows": 16,
+      "price_rows": 16,
+      "minimum_displayed_angular_margin": 1.0062952267236147e-05,
+      "output_sha256": "d8fc26cbe7fbd30ce9667505f327e481f16edfc17d81087197f4d43290612179"
+    },
+    {
+      "file": "G099-chi6-ranks-24-29-replay.py",
+      "rows": 12,
+      "price_rows": 12,
+      "minimum_displayed_angular_margin": 1.0008667943571543e-05,
+      "output_sha256": "ac1dc6c393896d8ae9a1c3566f27d23f3da07494c057a6991bb8267623b103aa"
+    }
+  ],
+  "V070_strips": 6,
+  "V070_blocks": 220576,
+  "V072_original_exit": 0,
+  "V072_strips": 3,
+  "V072_blocks": 78432,
+  "total_contact_rows": 265
+}

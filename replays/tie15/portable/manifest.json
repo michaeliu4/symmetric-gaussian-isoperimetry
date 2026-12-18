@@ -1,0 +1,32 @@
+[
+  {
+    "name": "V219.py",
+    "original_sha256": "4d9fac5480fe5eb6f267d0dc8b39a05636443ba5d87eb848592db3cd7059b5d3",
+    "repaired_sha256": "2fedc2df70c08f725a6d0a11ef2cb6fe6423fe27039b290a6bc79f20a28ef121",
+    "change": "Only integer zero in z0 replaced by q(0); standard-library Fraction retained."
+  },
+  {
+    "name": "V222a.py",
+    "original_sha256": "c6e18b80f8e1d7e971d49bae124da63f4910078ef0e9814bab8a186d9be8ab97",
+    "repaired_sha256": "0c51a572e4e2693162f7faf5c8087030525689931fe03e7a95de787628dd9122",
+    "change": "Only integer zero in z0 replaced by q(0); standard-library Fraction retained."
+  },
+  {
+    "name": "V222b.py",
+    "original_sha256": "e455286e86e1a5a140c7caed80a32d7da2898743123a8eef58d075251672ddbe",
+    "repaired_sha256": "a3ccfe87404d444db9a9d30798e455e81b5fbfccce10b92dd982a8a9402d777c",
+    "change": "Only integer zero in z0 replaced by q(0); standard-library Fraction retained."
+  },
+  {
+    "name": "V225a.py",
+    "original_sha256": "044018ae53cb466c463a46ee166dbdb52280b85f17a471302bc5c25990165ff1",
+    "repaired_sha256": "934430e24f05000ef454aa0decd3ce15188b1ffa472268fb135b890ad4e37503",
+    "change": "Only integer zero in z0 replaced by q(0); standard-library Fraction retained."
+  },
+  {
+    "name": "V225b.py",
+    "original_sha256": "e6f0a30bf0ee197bb06f49302905ef78b00ada8452c21b5e29e6d2285996fe0b",
+    "repaired_sha256": "33a04387885043220d9c51e8be7dc4036e4d3f84a0cacbc7576519ec2b463161",
+    "change": "Only integer zero in z0 replaced by q(0); standard-library Fraction retained."
+  }
+]

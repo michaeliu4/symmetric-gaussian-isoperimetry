@@ -1,0 +1,3 @@
+# Effective dimension 27: author-complete, independent replay tracked separately
+
+The written S98zzzl/V209 argument and author exact outputs are preserved here under the actual positive 16/17 T133 hypotheses. Variations and Reflections cold-read the central/tail proof relative to V208/V209, and the coordinator and independent peers reproduced S98zzzl. V209's authored run covers 370 rows, 103,710 terminal pieces, and the frozen .040 centering charge. The independent exceptional replay status at delivery is recorded in the hourly report; source preservation is not a claim of its completion. V210 is a necessary-geometry aperture for n28–30 and does not exclude those ranks.

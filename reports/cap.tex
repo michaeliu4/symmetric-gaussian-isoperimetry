@@ -1,0 +1,249 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}[proposition]{Corollary}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Var}{\operatorname{Var}}
+\title{Dimension bounds at symmetric Gaussian contacts}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+
+The dimension below is the dimension of the compact convex factor, rather
+than the dimension of its boundary or of a larger ambient product. The
+first bound uses ordinary even stability in that factor. A sharper
+bound of $48$, needed for the proposed finite reduction, is a separate
+input and is not proved in this module.
+
+\begin{proposition}\label{prop:dimension}
+Let $K\subset\R^n$, $n\ge2$, be a compact centrally symmetric convex body
+with nonempty interior and smooth boundary $\Sigma$. Suppose its outward
+Gaussian mean curvature is
+\[
+ H-x\cdot\nu=-b,\qquad b>0,
+\]
+and its second variation is nonnegative on all even, mean-zero normal
+variations. Then
+\begin{equation}\label{eq:dimension}
+ (n+1)b^2\le4.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Normalize Gaussian surface measure on $\Sigma$ to be a probability
+measure, and write $\E$ for expectation. Put
+\[
+ u=x\cdot\nu,\quad U=\E u,\quad q=|A|^2,\quad Q=\E q,\quad d=n-1,
+\]
+where $A=d\nu$ is the shape operator, extended by zero on the normal
+line. Convexity gives $A\ge0$ and $H=u-b\ge0$; in fact $U>b$ since a
+compact boundary cannot have identically zero mean curvature. Define
+\[
+ \mathcal L=\Delta_\Sigma-x^\top\cdot\nabla_\Sigma+1+q,
+ \qquad \mathcal Q(f,g)=-\E(f\mathcal Lg).
+\]
+The assumed stability says $\mathcal Q(f,f)\ge0$ for every even $f$ with
+$\E f=0$.
+
+We use centered vector fields to retain information about all $n$
+ambient directions. Weighted integration by parts and the product rule
+give
+\begin{equation}\label{eq:vector}
+ F:=\E(x\otimes\nu)=\E A+b\E(\nu\otimes\nu),\qquad
+ \mathcal L((x\cdot v)\nu)=2Av+b(v\cdot\nu)\nu.
+\end{equation}
+For completeness, the drift Laplacian sends $x$ to $-x+b\nu$ and
+$\nu$ to $-q\nu$. For the matrix identity, integrate the weighted
+divergence of $\nu_j\nabla_\Sigma x_i$; the resulting integrand is
+$A_{ij}-x_i\nu_j+b\nu_i\nu_j$. The matrix $F$ is symmetric positive
+definite. Indeed $b>0$ and $\E(\nu\otimes\nu)$ is positive definite,
+since every normal direction occurs on a compact convex boundary.
+
+Let $v$ be a unit eigenvector of $F$, with eigenvalue $t>0$, and set
+$f=(x\cdot v)\nu$ and $s=\E(v\cdot\nu)^2$. Then
+\[
+ \E f=tv,\qquad \E(f\cdot\mathcal Lf)=bt,\qquad
+ \E(v\cdot\mathcal Lf)=2t-bs.
+\]
+Each component of $f-tv$ is even and has mean zero. Componentwise
+stability and self-adjointness therefore imply
+\[
+ 0\le-\E\bigl[(f-tv)\cdot\mathcal L(f-tv)\bigr]
+     =(3-Q)t^2-bt(1+2s).
+\]
+Divide by $t$ and sum over an orthonormal eigenbasis of $F$. Since
+$\tr F=U$ and the corresponding $s$'s sum to one,
+\begin{equation}\label{eq:trace}
+ (n+2)b\le(3-Q)U.
+\end{equation}
+
+The support identity $\mathcal Lu=2u-b$, applied to $u-U$, gives
+\[
+ 0\le\mathcal Q(u-U,u-U)
+   =U^2(1-Q)-bU-2\Var(u).
+\]
+Cauchy--Schwarz applied to $H$ now yields
+\begin{equation}\label{eq:bounds}
+ \frac{(U-b)^2}{d}\le Q\le1-\frac bU.
+\end{equation}
+Because $U>b$, this implies $U(U-b)\le d$. Let $r>b$ solve
+$r(r-b)=d$. Thus $U\le r$.
+
+On $[b,r]$ the function
+\[
+ f(y)=y\left(3-\frac{(y-b)^2}{d}\right)
+\]
+has decreasing derivative, with $f'(r)=b/r>0$. Combining
+\eqref{eq:trace} and \eqref{eq:bounds} gives
+\[
+ (n+2)b\le f(U)\le f(r)=2r+b,
+ \qquad \frac br\le\frac2{n+1}.
+\]
+Finally, writing $z=b/r$,
+\[
+ b^2=d\frac{z^2}{1-z}
+ \le(n-1)\frac{4/(n+1)^2}{1-2/(n+1)}=\frac4{n+1}.
+\]
+\end{proof}
+
+\begin{corollary}\label{cor:trace}
+In the setting of Proposition~\ref{prop:dimension}, put
+\[
+ a=U^{-1},\quad y=a/b,\quad B=ab,\quad
+ L=\frac{1-B-Q}{b^2},\quad \Pi=I-\nu\otimes\nu.
+\]
+Then $L\ge0$ and
+\begin{align}
+ (n+1)B&\le2+b^2L,\label{eq:correcttrace}\\
+ \E|A-a\Pi|^2&\le(2y-1)(1-B)-b^2(1-y)L.\label{eq:variance}
+\end{align}
+If $b>1/4$, then $n\le62$.
+\end{corollary}
+\begin{proof}
+The sign of $L$ follows from \eqref{eq:bounds}. Multiplying
+\eqref{eq:trace} by $a$ gives \eqref{eq:correcttrace}. The exact identity
+\[
+ \E|A-a\Pi|^2=da^2-1+B-b^2L
+\]
+and $da^2\le2y-B(2y-L)$ give \eqref{eq:variance}. Finally,
+$n+1\le4/b^2<64$, so the integer $n$ is at most $62$.
+\end{proof}
+
+\subsection*{The knot index and four elementary refinements}
+For an integer $i\ge1$, let $F_i$ and $\rho_i$ be the distribution
+function and density of the $\chi_i$ law. Set
+\[
+ R_i(m)=F_i^{-1}(m),\qquad j_i(m)=\rho_i(R_i(m)),\qquad
+ b_i(m)=-j_i'(m)=R_i(m)-\frac{i-1}{R_i(m)}.
+\]
+The next statement separates the hypotheses supplied by the global
+profile argument from the numerical consequences proved here.
+
+\begin{proposition}\label{prop:knots}
+Suppose $J=\inf_{i\ge1}j_i$ is concave on $(1/2,1)$, its adjacent
+crossings $\tau_k$ are strictly decreasing, and its right-hand branch
+at $\tau_k$ is $j_k$. Suppose an actual contact has a core satisfying
+Proposition~\ref{prop:dimension}, and
+\[
+ k\ge9,\qquad n\ge k+1,\qquad
+ b_{k+1}(\tau_k)<b<b_k(\tau_k),\qquad b>\tfrac14.
+\]
+Then $9\le k\le16$. At $k=9,10,11,12$, respectively,
+\[
+ n\le34,\quad38,\quad42,\quad46.
+\]
+If it is separately known that every such contact has $n\le48$, these
+four refinements exclude exactly $32$ of the $284$ pairs
+$9\le k\le16$, $k+1\le n\le48$.
+\end{proposition}
+
+\begin{proof}
+The exact scalar enclosures used here are
+\[
+ b_{17}(\tau_{17})<.24568<\tfrac14
+\]
+and the strict lower bounds in Table~\ref{tab:bounds}. For $k\ge17$,
+ordering of the crossings and concavity of $J$ imply
+\[
+ b<b_k(\tau_k)\le b_{17}(\tau_{17})<\tfrac14,
+\]
+a contradiction. For each of the four remaining rows displayed in the
+table, $b>b_0$, so \eqref{eq:dimension} gives $n<4/b_0^2-1$ and the
+claimed integer cap. The counts are
+\[
+ \sum_{k=9}^{16}(48-k)=284,\qquad
+ (48-34)+(48-38)+(48-42)+(48-46)=32.
+\]
+\end{proof}
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}crrc@{}}
+\toprule
+$k$ & lower endpoint for $\tau_k$ & upper endpoint for $\tau_k$ & $b_0$\\
+\midrule
+9  & .564966709 & .564966719 & .33492\\
+10 & .561438664 & .561438674 & .31766\\
+11 & .558424322 & .558424332 & .30281\\
+12 & .555810854 & .555810864 & .28985\\
+17 & .546534 & .546537 & ---\\
+\bottomrule
+\end{tabular}
+\caption{Exact rational crossing enclosures. In the first four rows,
+$b_{k+1}(\tau_k)>b_0$; the last row yields
+$b_{17}(\tau_{17})<.24568$.}\label{tab:bounds}
+\end{table}
+
+\subsection*{Verification of the scalar enclosures}
+Here is an exact arithmetic procedure for the finite assertions used in
+Proposition~\ref{prop:knots}. Write
+\[
+ c_i=\frac{2^{1-i/2}}{\Gamma(i/2)},\qquad
+ \rho_i(r)=c_i r^{i-1}e^{-r^2/2}.
+\]
+For $x\ge0$, the Taylor polynomial of odd degree $79$ lies below
+$e^{-x}$ and the polynomial of even degree $80$ lies above it. Multiply
+these bounds by $c_i r^{i-1}$, and integrate term by term to obtain
+\[
+ c_i\sum_{j=0}^{79}
+ \frac{(-1)^j r^{i+2j}}{2^j j!(i+2j)}
+ \ \le F_i(r)\le\
+ c_i\sum_{j=0}^{80}
+ \frac{(-1)^j r^{i+2j}}{2^j j!(i+2j)}.
+\]
+For even $i$, $c_i$ is rational. For odd $i$, it is
+$\sqrt{2/\pi}/(i-2)!!$. Enclose $\pi$ with the alternating arctangent
+series and Machin's identity, and verify by squaring that
+\[
+ .79788456080286535587989211986876
+ <\sqrt{2/\pi}<
+ .79788456080286535587989211986877.
+\]
+All polynomial sums used below are positive, so these directed
+normalization bounds preserve their inequality directions.
+
+At each endpoint $m$ in Table~\ref{tab:bounds}, bracket
+$R_k(m)$ and $R_{k+1}(m)$ by rational numbers using the displayed CDF
+bounds. The density decreases beyond its mode $\sqrt{i-1}$; all radius
+brackets here lie beyond the respective modes. Thus density bounds at
+the extreme radii give $j_k-j_{k+1}>0$ at the lower mass and
+$j_k-j_{k+1}<0$ at the upper mass. The minimum certified positive
+density gaps for the five rows are, respectively, greater than
+\[
+ 2.94\cdot10^{-11},\quad2.40\cdot10^{-11},\quad
+ 2.10\cdot10^{-11},\quad1.86\cdot10^{-11},\quad3.06\cdot10^{-9}.
+\]
+Since $r\mapsto r-(i-1)/r$ is strictly increasing, the lower radius
+at the lower mass gives each $b_0$ bound. At the upper mass for $k=17$,
+the radius upper bound is $4.124722434772$, which gives the required
+upper pressure. The accompanying exact rational script records every
+CDF, density and pressure comparison. These finite calculations prove
+the scalar enclosures, while the profile and contact hypotheses remain
+those explicitly stated in Proposition~\ref{prop:knots}.
+
+\end{document}

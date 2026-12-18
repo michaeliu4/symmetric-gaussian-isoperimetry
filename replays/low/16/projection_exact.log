@@ -1,0 +1,14 @@
+n 17 coordinate-orthogonal lower bound 1.494118556792873
+n 18 coordinate-orthogonal lower bound 1.5391879553181156
+n 19 coordinate-orthogonal lower bound 1.5148024639376219
+n 20 coordinate-orthogonal lower bound 1.515791950059453
+n 21 projection 0.008028158822498594 loss 0.00481927047154453 gap 1.5351807295284554
+n 22 projection 0.0084574796553256 loss 0.005472959738549764 gap 1.5405270402614502
+n22 S98zzzg low fraction 0.007835330237701593
+n 22 low projection loss 0.004723577619554112 relative fraction 0.006452974890101245
+n 23 low projection loss 0.005592110443204784 relative fraction 0.00769203637304647
+n 24 low projection loss 0.006497314799593961 relative fraction 0.009011532315664301
+n 25 low projection loss 0.007473470411312915 relative fraction 0.010452406169668412
+n 26 low projection loss 0.006247022428159206 relative fraction 0.00893708501882576
+n 27 low projection loss 0.006917611183328315 relative fraction 0.009996547952786582
+All floor/projection assertions: PASS

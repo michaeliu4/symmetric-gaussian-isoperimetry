@@ -1,0 +1,14 @@
+compiled T208
+compiled T209
+compiled T210
+compiled R201
+compiled R202
+compiled B200-finite
+compiled B200-tail
+{"program": "T208", "arguments": ["0", "5"], "exit": 0, "seconds": 0.4480716250000114}
+{"program": "T209", "arguments": ["0", "5"], "exit": 0, "seconds": 0.29241354199984926}
+{"program": "T210", "arguments": ["0", "5"], "exit": 0, "seconds": 0.7545066249986121}
+R202-low.out 10 167 counts [3675250, 1034470, 803160, 26] matches 10
+R202-low.out 20 167 counts [5662160, 1574646, 1256444, 26] matches 20
+R202-low.out 30 167 counts [8789844, 1970127, 2424810, 26] matches 30
+R202-low.out 40 167 counts [11885912, 2884212, 3058764, 26] matches 40

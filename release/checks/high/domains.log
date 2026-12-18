@@ -1,0 +1,17 @@
+78 distinct (k,n) pairs, expected branches and trace corrections
+k=14, n starting 15: 5 slabs, 10 distinct rectangles, 21 exceptional rows
+k=15, n starting 16: 5 slabs, 14 distinct rectangles, 132 exceptional rows
+k=15, n starting 21: 12 slabs, 40 distinct rectangles, 1034 exceptional rows
+k=15, n starting 26: 14 slabs, 37 distinct rectangles, 700 exceptional rows
+k=16, n starting 17: 4 slabs, 8 distinct rectangles, 6 exceptional rows
+k=16, n starting 18: 5 slabs, 12 distinct rectangles, 9 exceptional rows
+k=16, n starting 19: 5 slabs, 13 distinct rectangles, 30 exceptional rows
+k=16, n starting 20: 8 slabs, 20 distinct rectangles, 80 exceptional rows
+k=16, n starting 21: 10 slabs, 25 distinct rectangles, 105 exceptional rows
+k=16, n starting 22: 14 slabs, 34 distinct rectangles, 203 exceptional rows
+k=16, n starting 23: 15 slabs, 41 distinct rectangles, 252 exceptional rows
+k=16, n starting 24: 15 slabs, 41 distinct rectangles, 252 exceptional rows
+k=16, n starting 25: 13 slabs, 42 distinct rectangles, 342 exceptional rows
+k=16, n starting 26: 13 slabs, 41 distinct rectangles, 370 exceptional rows
+k=16, n starting 27: 13 slabs, 41 distinct rectangles, 370 exceptional rows
+Closed coverage established, 3906 initial exceptional rows.

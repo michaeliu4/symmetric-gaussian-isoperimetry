@@ -1,0 +1,26 @@
+T201c independently regenerated all104 nonempty chamber/branch boxes; outward decimal inputs contain exact rational restrictions.
+All four radial wedge ceilings verified; the two radial-arm cuts overlap the exact crossing.
+R196 0.024388186666666666
+R198 0.07216029424438289
+R199/B201 0.003982102185287781
+B201 distinct high support 0.005207102185287781
+R200 short 0.005209386666666667
+R200 middle 0.018839346666666666
+R200 lift 0.022795306666666668
+T202 pure 0.05865
+B200 pure tail 0.064225
+T206 low unrestricted quadratic minimum 0.0025845800449149823
+T206 high unrestricted quadratic minimum 0.0017781207090150786
+ALL COVERAGE AND DISTINCT-SLOT CHECKS PASSED
+R196 all 104 sector labels present
+R197 all 52 sector labels present
+R198 all 216 sector labels present
+R199 all 162 sector labels present
+R200 all 504 sector labels present
+R201 all 196 sector labels present
+T206 all 112 sector labels present
+R198 p.18 rational power bracket passed
+R198 p-.70 rational power bracket passed
+R198 1.015 rational power bracket passed
+R198 1.18 rational power bracket passed
+Power-tail remainder ceilings passed

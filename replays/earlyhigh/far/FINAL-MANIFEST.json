@@ -1,0 +1,161 @@
+{
+  "source_ref": "base-edition",
+  "files": [
+    {
+      "path": "original/B190-tail.py",
+      "bytes": 1853,
+      "sha256": "9853f7b936e859de43dadfdde9ca610cc953bc06d9961c75c37d700f22e200d6",
+      "blob_sha1": "ca8424ac58a2fa12e306e95a90f80f0f8f29b930"
+    },
+    {
+      "path": "original/B190.md",
+      "bytes": 5714,
+      "sha256": "746db1efbfc6003e2d580c0aa5109bbe51e827ac8ac05a1e9ed16bfd77d63bd7",
+      "blob_sha1": "9bdeb8ecfbd744f50cb189efc54bfe3c2a03d390"
+    },
+    {
+      "path": "original/B193-shoulder.py",
+      "bytes": 3633,
+      "sha256": "89489b4c3cd6bddbb3453852feb0f03196cb7d2fff2c622ef9b17116a748e56c",
+      "blob_sha1": "36922e5f36cbaf8be8d180bec98baa2c3a81e351"
+    },
+    {
+      "path": "original/B193.md",
+      "bytes": 5101,
+      "sha256": "fd89a4e58121edb8eac105fd86a8fb1a274fb564dcd7207576b61312e2bc7e88",
+      "blob_sha1": "13355811d9c94495c0e93725f533a0f4a7119846"
+    },
+    {
+      "path": "original/B194-shoulder.py",
+      "bytes": 3929,
+      "sha256": "f3f58c3e699f5adc6dc2e6cbc712a9c370bda89ee7f2a511e9071853553288e1",
+      "blob_sha1": "534e94771c71bda5c727a84eb9cb7cd599d93296"
+    },
+    {
+      "path": "original/B194.md",
+      "bytes": 2177,
+      "sha256": "543bca3f998dd613ca1dfafdf4dc090b3a6f764529b41c41016305ce20410d77",
+      "blob_sha1": "522fe62a9ba59b2d977ac6ca6607f4e6e18edcfd"
+    },
+    {
+      "path": "original/B197-carrier.py",
+      "bytes": 3911,
+      "sha256": "b308e2400aba0dd197790e42f4e25ccc1bba1d5595228d5348b5a653963c00bc",
+      "blob_sha1": "de9e83b0404434ca5e877cf9d052f91d0e07e7df"
+    },
+    {
+      "path": "original/B197-dual.py",
+      "bytes": 1250,
+      "sha256": "b558442c8cb7bfb9dbd0fd7656cb6bc0bdbd4e4a1d0d6073c18e7227e4077c09",
+      "blob_sha1": "41c1b1a1a7366c3ab9727571eb8c9d656dfee199"
+    },
+    {
+      "path": "original/B197-uplift-24.py",
+      "bytes": 2845,
+      "sha256": "954bf1f9a61923cb43ac710171416fac67cb7f89bf2455a64917d7515cf50a29",
+      "blob_sha1": "7a42f855ac63149d5c7c8899be09cebe174a8fd3"
+    },
+    {
+      "path": "original/B197-uplift-25.py",
+      "bytes": 2585,
+      "sha256": "68cb77a3cb12271034ea907f68233d394615b95a3101a24039c27b96541eb0d6",
+      "blob_sha1": "8b57027b35dacda2c879667fb64fe9de20f96561"
+    },
+    {
+      "path": "original/B197-uplift-40.py",
+      "bytes": 1851,
+      "sha256": "d0aa2f21197586f9906d3a4cb606d31a62c9c072736b4c4c8234550430b0eeab",
+      "blob_sha1": "289e20f3039c009e3c6481fb7c4069dc4baa670f"
+    },
+    {
+      "path": "original/B197.md",
+      "bytes": 5168,
+      "sha256": "a8f01269c9a12276b48cacf35b2e52c3af3b944d29ebfc6189d923a87e7a00a8",
+      "blob_sha1": "78eec902abcd0a412e781a7ec4a27a81fc254d06"
+    },
+    {
+      "path": "original/B197.py",
+      "bytes": 6495,
+      "sha256": "9cb805f3c62aad72430e1ac74044374d944a9b8c75bb921d5d0ef4bd77f9a1be",
+      "blob_sha1": "698e68e22aabcd6451995cb24118c5d0e9230d1e"
+    },
+    {
+      "path": "original/B199-dual.py",
+      "bytes": 1332,
+      "sha256": "322b1ebf3e880cce9861a32e96db59fbf8d6850b9ee185664862fb8d1642f28b",
+      "blob_sha1": "d63ff2509efa4c8f5dcadfa21e13610927eec48a"
+    },
+    {
+      "path": "original/B199-low50.py",
+      "bytes": 6505,
+      "sha256": "c4fe6d18605c0fdae69730f2d5f7f5fc0b15ade31f67165f9da9bd6d156773f7",
+      "blob_sha1": "9ffdebec7cbf583f39be8c1ba7876eb3d61e85d8"
+    },
+    {
+      "path": "original/B199.md",
+      "bytes": 2272,
+      "sha256": "bf1edc34b8afd0685b746810fd41794befe5e565d0a9d6489306db3b0213ac6d",
+      "blob_sha1": "89a62bd0045d05aaf2f029af668073b245328d67"
+    },
+    {
+      "path": "original/R248.md",
+      "bytes": 4257,
+      "sha256": "602f60db16509b4a6415189830de4b5cd175de3fae5d82734f21b65d8c4ce74f",
+      "blob_sha1": "453ff09feed1032bd790acae97a32698c6a48a0e"
+    },
+    {
+      "path": "original/R294.md",
+      "bytes": 8805,
+      "sha256": "2554efceae5b7f6f1bd307b92a09d51228c528d3c041cfc238fe8178422a76e6",
+      "blob_sha1": "1b86fb8670946603db5086e1da990938cff5108a"
+    },
+    {
+      "path": "B193-shoulder-flint.py",
+      "bytes": 4059,
+      "sha256": "1bb0ec5b57da94f967ecd6507344bebd2a9f5f45a17317c9f5c7acd934fcb388",
+      "audit_owned": true
+    },
+    {
+      "path": "B194-shoulder-flint.py",
+      "bytes": 4479,
+      "sha256": "df15b8a5eb1fab3a69a7749d554f5a9db14df6a1d90f507136b6f09b158e127c",
+      "audit_owned": true
+    },
+    {
+      "path": "B197-caps-only.py",
+      "bytes": 1295,
+      "sha256": "2eb42e5b0a7da3e65cdace2db13d7e278cc955e81ec63a5ef98f1064cb185f52",
+      "audit_owned": true
+    },
+    {
+      "path": "B197-dual-corrected.py",
+      "bytes": 1256,
+      "sha256": "32abddfb55de4636dee0e71975e868658052cabdf13e18552999d07ca381dd90",
+      "audit_owned": true
+    },
+    {
+      "path": "B199-dual-corrected.py",
+      "bytes": 1338,
+      "sha256": "a9b785868b3d5e37dd3c552220f4f75e1e376ee2a416b041805272b5e736820b",
+      "audit_owned": true
+    },
+    {
+      "path": "carrier-identity.py",
+      "bytes": 614,
+      "sha256": "484aa45b8e4fdbd74ba3dc1cf4d104774b2d53de53f0fa444084f47986e30134",
+      "audit_owned": true
+    },
+    {
+      "path": "check_outputs.py",
+      "bytes": 2435,
+      "sha256": "09166e1d25579efcb9864761203e6d6e1f5f2e16fb7e92d1aee3ac661122fec1",
+      "audit_owned": true
+    },
+    {
+      "path": "interfaces.py",
+      "bytes": 8052,
+      "sha256": "e797cf182cf0da5c89d264491661bb597404f97a183de0185768cf5f887c4372",
+      "audit_owned": true
+    }
+  ]
+}

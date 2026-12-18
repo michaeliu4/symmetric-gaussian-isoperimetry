@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "replays/outer34/final_interfaces.py", line 24, in <module>
+    cols=line.strip('|').split('|');assert len(cols)==ncols
+                                           ^^^^^^^^^^^^^^^^
+AssertionError

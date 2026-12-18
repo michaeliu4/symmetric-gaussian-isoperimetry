@@ -1,0 +1,57 @@
+[
+  {
+    "name": "V074-CHI7-RANK-EIGHT-AND-EXACT-KNOT.md",
+    "sha": "2e753bee57659161a2e067351d67bb814bf5eebe",
+    "url": "V074-CHI7-RANK-EIGHT-AND-EXACT-KNOT.md"
+  },
+  {
+    "name": "V075-CHI7-RANK-NINE-SIGNED-TRACE-CREDIT.md",
+    "sha": "5e3c6096a5384ca5a61f8c150c111ceec971c4a7",
+    "url": "V075-CHI7-RANK-NINE-SIGNED-TRACE-CREDIT.md"
+  },
+  {
+    "name": "V076-CHI7-RANK-TEN-SHIFTED-SPECTRAL-VARIANCE.md",
+    "sha": "ab24a65d18cf43b023fb49c800a23911e30be4fd",
+    "url": "V076-CHI7-RANK-TEN-SHIFTED-SPECTRAL-VARIANCE.md"
+  },
+  {
+    "name": "V074-chi7-rank-8-replay.py",
+    "sha": "8f63bfd092754eb143a0cd6fc336c6ba6200043c",
+    "url": "V074-chi7-rank-8-replay.py"
+  },
+  {
+    "name": "V074-chi78-independent-knot.py",
+    "sha": "4e8c903246715f482974c22d4d659b62e63ef8e9",
+    "url": "V074-chi78-independent-knot.py"
+  },
+  {
+    "name": "V075-chi7-rank-9-independent.js",
+    "sha": "3d4a3ff5d7dcfe4e0d6e91cfe371d54e4a69b096",
+    "url": "V075-chi7-rank-9-independent.js"
+  },
+  {
+    "name": "V076-chi7-rank-10-replay.py",
+    "sha": "8849ce4dd900c30f45e40b8d9d99efd32c944e00",
+    "url": "V076-chi7-rank-10-replay.py"
+  },
+  {
+    "name": "R117-118-chi7-support-replay.js",
+    "sha": "c6ff145f9c23123dce137a63f3962ff34ddb2ce3",
+    "url": "R117-118-chi7-support-replay.js"
+  },
+  {
+    "name": "R119-chi7-hazard-caps-replay.py",
+    "sha": "be9b887539cb476d2d4094cc0b7c7803cb7bc634",
+    "url": "R119-chi7-hazard-caps-replay.py"
+  },
+  {
+    "name": "R119a-chi7-lower-pressure-replay.py",
+    "sha": "a1b9611adea4f86acae0f7988e8bdb3310f3c0b3",
+    "url": "R119a-chi7-lower-pressure-replay.py"
+  },
+  {
+    "name": "R117-119-CHI7-SUPPORT-AND-CURVATURE-APERTURE.md",
+    "sha": "732e37c726d5816f8f97baa9dd01a49acae47f25",
+    "url": "R117-119-CHI7-SUPPORT-AND-CURVATURE-APERTURE.md"
+  }
+]

@@ -1,0 +1,96 @@
+[
+  {
+    "file": "G090-rational-sign-replay.py",
+    "original": "G090-rational-sign-replay.original.py",
+    "execution": "G090-rational-sign-replay-flint.py",
+    "backend": "python-flint 0.9.0",
+    "adapter": "flint_adapter34.py",
+    "validation": "flint-overlap-validation.json"
+  },
+  {
+    "file": "V067-rational-sign-replay.py",
+    "original": "V067-rational-sign-replay.original.py",
+    "execution": "V067-rational-sign-replay-flint.py",
+    "backend": "python-flint 0.9.0",
+    "adapter": "flint_adapter34.py",
+    "validation": "flint-overlap-validation.json"
+  },
+  {
+    "file": "V069-rational-sign-replay.py",
+    "original": "V069-rational-sign-replay.original.py",
+    "execution": "V069-rational-sign-replay-flint.py",
+    "backend": "python-flint 0.9.0",
+    "adapter": "flint_adapter34.py",
+    "validation": "flint-overlap-validation.json"
+  },
+  {
+    "file": "V066-rational-sign-replay-2.py",
+    "original": "V066-rational-sign-replay-2.python-rationals.py",
+    "backend": "SymPy gmpy"
+  },
+  {
+    "file": "V062-rational-sign-replay-1.py",
+    "original": "V062-rational-sign-replay-1.python-rationals.py",
+    "backend": "native exact fmpq_poly",
+    "execution": "V062-rational-sign-replay-1-native.py",
+    "validation": "../ten/ring-backend-validation.md",
+    "adapter": "flint_ring.py"
+  },
+  {
+    "file": "V063-rational-sign-replay-2.py",
+    "original": "V063-rational-sign-replay-2.python-rationals.py",
+    "backend": "native exact fmpq_poly",
+    "execution": "V063-rational-sign-replay-2-native.py",
+    "validation": "../ten/ring-backend-validation.md",
+    "adapter": "flint_ring.py"
+  },
+  {
+    "file": "V064-rational-sign-replay-2.py",
+    "original": "V064-rational-sign-replay-2.python-rationals.py",
+    "backend": "native exact fmpq_poly",
+    "execution": "V064-rational-sign-replay-2-native.py",
+    "validation": "../ten/ring-backend-validation.md",
+    "adapter": "flint_ring.py"
+  },
+  {
+    "file": "V065-replay-1.py",
+    "original": "V065-replay-1.python-rationals.py",
+    "backend": "SymPy gmpy"
+  },
+  {
+    "file": "V059-adapted.py",
+    "original": "V059-adapted.python-rationals.py",
+    "backend": "native exact fmpq_poly",
+    "execution": "V059-adapted-native.py",
+    "validation": "../ten/ring-backend-validation.md",
+    "adapter": "flint_ring.py"
+  },
+  {
+    "file": "V061-independent.py",
+    "original": "V061-independent.python-rationals.py",
+    "backend": "native exact fmpq_poly",
+    "execution": "V061-independent-native.py",
+    "validation": "../ten/ring-backend-validation.md",
+    "adapter": "flint_ring.py"
+  },
+  {
+    "file": "T093-rational-sign-replay.py",
+    "original": "T093-rational-sign-replay.original.py",
+    "execution": "T093-rational-sign-replay-gmp.py"
+  },
+  {
+    "file": "T094-rational-sign-replay.py",
+    "original": "T094-rational-sign-replay.original.py",
+    "execution": "T094-rational-sign-replay-gmp.py"
+  },
+  {
+    "file": "T095-rational-sign-replay.py",
+    "original": "T095-rational-sign-replay.original.py",
+    "execution": "T095-rational-sign-replay-gmp.py"
+  },
+  {
+    "file": "S097-chi4-ranks-seven-nine-replay.py",
+    "original": "S097-chi4-ranks-seven-nine-replay.original.py",
+    "execution": "S097-chi4-ranks-seven-nine-replay-gmp.py"
+  }
+]

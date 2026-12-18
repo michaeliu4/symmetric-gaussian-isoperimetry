@@ -1,0 +1,4 @@
+Z constant Bernstein margin 0.001370295197119064
+n slope Bernstein margin 0.0029886613749753694
+D slope Bernstein margin 0.0002291591745812808
+All S20 changing-fit rational tangent bounds pass.

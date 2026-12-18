@@ -1,0 +1,97 @@
+[
+  {
+    "path": "replays/cap/inverse/R296.log",
+    "bytes": 124,
+    "sha256": "e18cf703c0c74bb74173de599f7bcc5a2162f25958bfc25fa93ee24672d5be5c"
+  },
+  {
+    "path": "replays/cap/inverse/R296.py",
+    "bytes": 1137,
+    "sha256": "5806ec6117d479d928debdaab468ab2d384c941515235decd8d128201620bab2"
+  },
+  {
+    "path": "replays/cap/inverse/independent-inverse.json",
+    "bytes": 535,
+    "sha256": "a905bf205496125ca5e6f34352bca0f9c2d928f3ec629701468c0bbee362c3e0"
+  },
+  {
+    "path": "replays/cap/inverse/independent-inverse.log",
+    "bytes": 980,
+    "sha256": "91b7319098aa6ed6840a23492749266dd8f885646ef398a66e5ac481664fe364"
+  },
+  {
+    "path": "replays/cap/inverse/independent-inverse.py",
+    "bytes": 5539,
+    "sha256": "8bc34a11e7776a8ce3cedd65320ec1813016e96b3d68fb5c0c85ddb5526aa4ef"
+  },
+  {
+    "path": "reports/inverse.md",
+    "bytes": 18315,
+    "sha256": "d95986b262314d18f1deee9bab1de2add8728de33981739c9b7ad3875de71e6a"
+  },
+  {
+    "path": "src/R192.md",
+    "bytes": 8687,
+    "sha256": "058a8b5bdafb63683bee2ae5b0487cd83d94dd27633a1d489892cec72528f7bf"
+  },
+  {
+    "path": "src/R193-COMPLEMENTARY-INVERSE-MOMENT-K16.md",
+    "bytes": 7447,
+    "sha256": "973a9c9e4df575ad5e0fada7666be8118b6e06a562c7d99ee287bdd99214fad8"
+  },
+  {
+    "path": "src/R193.md",
+    "bytes": 7986,
+    "sha256": "faaa11681aa997217a42f1b872ef515c507f92bfff0ee4126dfc7636b1962407"
+  },
+  {
+    "path": "src/R193a.md",
+    "bytes": 1441,
+    "sha256": "9b97518566f81b1f374e11cd07b9a3e8468a7ce512f137de952d1cc8e1d8bb3c"
+  },
+  {
+    "path": "src/R245-HERMITIAN-SQUARE.md",
+    "bytes": 3761,
+    "sha256": "16b3da9bc495cc9cbe3b76405bbba63672695bc94bd0a22f2f28861c16c74930"
+  },
+  {
+    "path": "src/R273-RECIPROCAL-LIFT-SPECTRAL-TANGENT.md",
+    "bytes": 5509,
+    "sha256": "338311fc492c90c1f943d0d7c152a580ebc9c2a2fb71e4ba4ead5ff791ffdca4"
+  },
+  {
+    "path": "src/R279-WEIGHTED-NORMAL-WIDTH-ODE.md",
+    "bytes": 5076,
+    "sha256": "ae7a8ce9d19b47b8224961f9d26e04d7c0b5aab1dadc98230f97cb4a6b52297c"
+  },
+  {
+    "path": "src/R296.md",
+    "bytes": 8484,
+    "sha256": "4dedfc5e44c3fabea724dfe464ad7be93a9326bfff6c5debe248a2c04904bf01"
+  },
+  {
+    "path": "src/R296.py",
+    "bytes": 1137,
+    "sha256": "5806ec6117d479d928debdaab468ab2d384c941515235decd8d128201620bab2"
+  },
+  {
+    "path": "src/R300.md",
+    "bytes": 4599,
+    "sha256": "c54d80e109218ed9472b115c42517af5b55511678f6f3a4b61e94624aba50e2e"
+  },
+  {
+    "path": "src/S98zzv.md",
+    "bytes": 6715,
+    "sha256": "3c76667f9842dbf42e262a4e66b577354e770e8b23ae231ce6eb558f4ce942f3"
+  },
+  {
+    "path": "src/S98zzw.md",
+    "bytes": 5527,
+    "sha256": "60c5cbc4819f022581be1698e6b61d90d482965758e71cea712a1d5c564f940a"
+  },
+  {
+    "path": "src/T134-SIMULTANEOUS-EXTERIOR-MOMENT-DEFECT.md",
+    "bytes": 5541,
+    "sha256": "9da2374b7e17a56a987a16514b689992e1d601b96ce2c4e4f15e189a556150fc"
+  }
+]

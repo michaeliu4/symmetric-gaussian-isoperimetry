@@ -1,0 +1,60 @@
+{
+  "source_commit": "base-edition",
+  "files": [
+    {
+      "file": "R072-MODERATE-RANK-THREE-CIRCUMRADIUS.md",
+      "bytes": 3712,
+      "sha256": "07e761ea6db9e4faed8cd7e797e05840f44e9db0b7d2fb02282ef82ecd170f64"
+    },
+    {
+      "file": "R075-RANK-FOUR-SUPPORT-AT-DISK-CONTACT.md",
+      "bytes": 4088,
+      "sha256": "01f4dbdd148422a2702b7ad2989c7c3562de487eb4cf48a7c800f6d4f6f05777"
+    },
+    {
+      "file": "R077-RANK-FIVE-SIX-SEVEN-CIRCUMRADIUS.md",
+      "bytes": 3296,
+      "sha256": "eed54ab61c4c82a047e9976cec3150ccf7eef9e93fa3aa3d2c7b58b2060229bb"
+    },
+    {
+      "file": "R079-LOWER-DISK-ARC-LONG-POLE-BOUNDS.md",
+      "bytes": 2365,
+      "sha256": "3795bbe347c970c551f2ca33d99ae188922b6dc6778e95629c49527201359e92"
+    },
+    {
+      "file": "check.out",
+      "bytes": 2551,
+      "sha256": "ac4f2ddb02545cf13315ed0786adb478f49b409a419c6989a52ce07a32b33015"
+    },
+    {
+      "file": "check.py",
+      "bytes": 4050,
+      "sha256": "797b93dca125f9ad75cfed8649f658faf9e2312149ef883972377a985685cc5e"
+    },
+    {
+      "file": "checks.json",
+      "bytes": 8893,
+      "sha256": "3f1c2fb8e11e165e8d8d0f5c48cbcbc6fa778642498bb1d249efbc8784766b1d"
+    },
+    {
+      "file": "coupled.out",
+      "bytes": 1082,
+      "sha256": "2a706d3388c9749c1cda3a0a9af23fcb4c49e77f69bf253d4792f77d8d937800"
+    },
+    {
+      "file": "coupled.py",
+      "bytes": 1691,
+      "sha256": "d51b962b5ed0e4a13d1a78426b61fc0d2811137db8147062feb1ebc54ad6817d"
+    },
+    {
+      "file": "short.out",
+      "bytes": 233,
+      "sha256": "468661300e6beafc281c21d2d1b1866738167a0ea8e797d65af74da585cbe38a"
+    },
+    {
+      "file": "short.py",
+      "bytes": 1394,
+      "sha256": "04a468a71bbc9f6f738de49c9cfa1612a6e8f8691d5a6a934357424b263aa5b6"
+    }
+  ]
+}

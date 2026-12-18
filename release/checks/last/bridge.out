@@ -1,0 +1,9 @@
+Manuscript file references found 61
+Moment bounds and mean window pass
+Lift, decrement and V176 output checks pass
+B189-mean 12 reported minima exceed 62229/5000000
+B204-high2 16 reported minima exceed 3929/500000
+Mean and radial bounds pass
+Selector endpoints, low-ratio polynomial and six recorded rows pass
+Height envelopes and noncommuting clip bounds pass
+Twenty-equal-slot pure G229 lower margin and three R203 margins pass

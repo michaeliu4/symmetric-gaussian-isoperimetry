@@ -1,0 +1,32 @@
+0.347 1.022 202 10 0.1277609858255926 0.0004791810851218959
+0.347 1.035 278 11 0.10161827280778875 0.000347950941397302
+0.347 1.045 482 12 0.049751036897760316 0.00021149378477030835
+0.347 1.055 577 13 0.028888611299241855 1.781752079536968e-05
+0.347 1.06 792 15 0.0404962188086386 2.0310370401601037e-05
+0.347 1.065 785 15 0.0246982445586477 2.9377910422227126e-05
+0.347 1.066 878 16 0.030785959600404766 1.065584980490894e-05
+0.347 1.067 870 16 0.03317766977589011 1.0423803033624379e-05
+0.347 1.068 825 16 0.03214885797274793 1.4137390320380648e-05
+0.347 1.069 797 16 0.023295140581733147 1.611500843603963e-05
+0.347 1.07 835 16 0.023561030841235387 1.100436400611854e-05
+Traceback (most recent call last):
+  File "replays/earlylow/S99ya-flint.py", line 141, in <module>
+    n,l,A,J=run(*map(q,[a,b,p,t,m,B,u,v,j,y]));print(p,m,n,l,float(A),float(J))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "replays/earlylow/S99ya-flint.py", line 134, in run
+    y,z=[run(*box,m,B,U,V,J0,Y,dep+1) for box in (lhs,rhs)]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "replays/earlylow/S99ya-flint.py", line 134, in run
+    y,z=[run(*box,m,B,U,V,J0,Y,dep+1) for box in (lhs,rhs)]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "replays/earlylow/S99ya-flint.py", line 134, in run
+    y,z=[run(*box,m,B,U,V,J0,Y,dep+1) for box in (lhs,rhs)]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  [Previous line repeated 7 more times]
+  File "replays/earlylow/S99ya-flint.py", line 125, in run
+    H,G=check(*Z,*map(float,param),q=float,sqrup=lambda z:z**.5)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "replays/earlylow/S99ya-flint.py", line 39, in check
+    R1=q(.17)-min(q(.46),D*t**4/rl**6)*J0
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

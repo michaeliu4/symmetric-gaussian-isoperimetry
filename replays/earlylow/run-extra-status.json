@@ -1,0 +1,32 @@
+[
+  {
+    "file": "S99w-decimal.py",
+    "exit": 0,
+    "seconds": 78.67
+  },
+  {
+    "file": "G286-decimal.py",
+    "exit": 0,
+    "seconds": 38.78
+  },
+  {
+    "file": "G287-decimal.py",
+    "exit": 0,
+    "seconds": 40.97
+  },
+  {
+    "file": "R236-decimal.py",
+    "exit": 0,
+    "seconds": 76.75
+  },
+  {
+    "file": "additional-scalars.py",
+    "exit": 1,
+    "seconds": 0.05
+  },
+  {
+    "file": "S99o0.py",
+    "exit": 0,
+    "seconds": 15.2
+  }
+]

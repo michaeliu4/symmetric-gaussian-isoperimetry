@@ -1,0 +1,39 @@
+// Exact χ5 radius replay: short support signed test + long pole quartic, integral Bernstein.
+const packed={"h78":[[0.37,2.73,0.92265],[0.38,2.66,0.92265],[0.39,2.58,0.92265],[0.4,2.48,0.92265],[0.41,2.4,0.92265],[0.42,2.31,0.92265],[0.43,2.23,0.92265],[0.44,2.15,0.92265],[0.45,2.07,0.92265],[0.46,1.99,0.92265],[0.47,1.91,0.92265],[0.48,1.85,0.92265],[0.49,1.79,0.92265],[0.502,1.706,0.92265]],"h78z":[[14283428453,22051991014,10144988346,36453735610,68808712083,-621440631094,1751640845825,-2500000000000,1809440361628,-531527157505,14570,688202587,-7054991283,20638986900,-10986732362],[13506554635,19183280007,12618835077,6034394511,150892796399,-762914754079,1867020351804,-2500000000000,1742715181136,-498130608994,5178,458060661,-5132093146,16419240851,-9109396187],[12582021698,17114371790,6138275561,13862470714,133948518663,-743968936671,1858698445918,-2500000000000,1734456453921,-490867642902,1421,435598743,-3742092730,7452745708,4852956731],[11458745160,13926328891,9742060027,-30339450638,279626469063,-1016361936206,2091360601633,-2500000000000,1603232275789,-429296001598,6076,303402908,-2465357545,3818299118,7321491935],[10625931830,11713728706,12533831574,-60230536426,356721699195,-1122235725902,2161091346433,-2500000000000,1573453397055,-416083403372,3704,103436561,-98417744,-5010335411,18326027152],[9711202103,9949682343,7958190834,-48935435546,355933172106,-1185943382291,2249168126859,-2500000000000,1507670266636,-382619161974,5316,343704898,-3121707956,7524598634,-890777961],[8951390028,8315408907,8923677644,-65245047291,411303420247,-1286881929814,2332308478567,-2500000000000,1464038409796,-362558654559,3738,310407556,-2835154271,6950077340,-1247960119],[8221420091,7120361381,6561122903,-65429066761,434557507753,-1356083930817,2401836283068,-2500000000000,1421203283195,-341861627266,3093,486953097,-4367364163,11549774639,-7425501923],[7523192563,5973919230,5898796295,-67233707013,437410734715,-1359024876707,2405828013253,-2500000000000,1415100728514,-338085224819,3303,370570249,-3243698688,8070595683,-3734057952],[6856200215,5077371951,2684986342,-51519940536,390057177071,-1261143184770,2246904511880,-2325317647581,1307277209612,-309528634002,4496,495002533,-4588152547,13077972251,-11114255258],[6220206404,3884645003,6841079777,-77566256447,460160661411,-1365879008216,2330191670347,-2342860231935,1287261725355,-298942577693,6741,360628299,-3260358333,8787027712,-6121591974],[5779441750,3049568227,10489213228,-101084661711,530227528253,-1497157724595,2500000000000,-2486914656392,1357144608331,-313609744208,2902,241098057,-2067489798,4864653539,-1399563421],[5349825112,3184679072,618474911,-52601712402,409492878121,-1301789749162,2253561198233,-2260669637726,1233381850312,-283334138922,323,606536947,-5427095266,15544384275,-15025666226],[4761684783,2319052603,4089243529,-71888650805,453541538108,-1347799648618,2259130126097,-2220676187596,1192727972555,-270502686122,3273,471878521,-4167283732,11627262025,-10506866355]],"long":[[6,0.4492,11.3],[7,0.4382,12.5],[8,0.4293,13.6],[9,0.422,14.6],[10,0.4157,15.6],[11,0.4104,16.5],[12,0.4057,17.4],[13,0.4016,18.3],[14,0.3979,19.1],[15,0.3945,19.9],[16,0.3915,20.7],[17,0.3888,21.5],[18,0.3863,22.2],[19,0.384,22.9],[20,0.3818,23.7],[21,0.3798,24.3],[22,0.378,25],[23,0.3762,25.7],[24,0.3746,26.3],[25,0.3731,27],[26,0.3716,27.6],[27,0.3703,28.2],[28,0.369,28.8]]}; const load=k=>packed[k];
+const I=n=>BigInt(n),z=[0n],one=[1n],gcd=(a,b)=>{while(b!==0n){let t=a%b;a=b;b=t}return a<0n?-a:a},lcm=(a,b)=>a/gcd(a,b)*b;
+const norm=(p,d)=>{let q=d;for(let a of p){q=gcd(a,q);if(q===1n)break}return {p:q>1n?p.map(x=>x/q):p,d:d/q}};
+function num(a,d=1n){if(typeof a=="number"&&!Number.isInteger(a))return norm([I(Math.round(a*1e12))],I(d)*10n**12n);return typeof a==="object"?a:norm([I(a)],I(d))}
+const sc=(c,A)=>mul(num(c),A);
+function plus(...aa){let ar=aa.map(x=>num(x)),d=ar.reduce((w,x)=>lcm(w,x.d),1n),p=Array(Math.max(...ar.map(x=>x.p.length))).fill(0n);for(let x of ar){let k=d/x.d;for(let i=0;i<x.p.length;i++)p[i]+=x.p[i]*k}return norm(p,d)}
+function mul(...aa){let p=[1n],d=1n;for(let x of aa){let a=num(x),q=Array(p.length+a.p.length-1).fill(0n);for(let i=0;i<a.p.length;i++)for(let j=0;j<p.length;j++)q[i+j]+=p[j]*a.p[i];p=q;d*=a.d}return norm(p,d)}
+function pw(a,n){return mul(...Array(n).fill(a))}
+function der(a){return norm(a.p.slice(1).map((x,j)=>x*I(j+1)),a.d)}
+function int(a){let d=1n;for(let i=1;i<=a.p.length;i++)d=lcm(d,I(i));return norm([0n,...a.p.map((v,i)=>v*(d/I(i+1)))],a.d*d)}
+let ch=Array(75).fill(0).map((x,i)=>{let p=[1n];for(let j=1;j<=i;j++)p.push(p.at(-1)*I(i-j+1)/I(j));return p}),cache={};
+function bm(a,b,d){let key=[a,b,d].join(",");if(cache[key])return cache[key];let A=I(Math.round(1000*a)),B=I(Math.round(1000*b)),L=ch[d].reduce(lcm,1n),p=ch[d].map((x,i)=>ch[d].map((w,j)=>{let y=0n;for(let k=Math.max(0,j-d+i);k<=Math.min(i,j);k++)y+=ch[i][k]*ch[d-i][j-k]*A**I(j-k)*B**I(k);return y*1000n**I(d-j)*(L/w)}));return cache[key]={p,d:L*1000n**I(d)}}
+function bern(a,l,r,d=64){let B=bm(l,r,d);if(a.p.length>d+1)throw "degree"+a.p.length;return {p:B.p.map(x=>a.p.reduce((y,z,j)=>y+z*x[j],0n)),d:B.d*a.d}}
+function ratios(B){let d=B.reduce((v,q)=>lcm(v,q.d),1n);return B.map(x=>x.p.map(y=>y*(d/x.d)))}
+
+function chk77(row,lower){
+let [b0,R,ppos]=load('h78')[row],Rs=I(Math.round(R*1e3)),u=num(1000000n,Rs*Rs),j=num(1000n,Rs),V=load('h78z')[row].map(x=>num(x,10n**10n)),A=V.slice(0,10),H=V.slice(10,15);H.push(sc(-1,plus(...H)));
+let mn=[1e9,1e9,1e9,1e9],z0=0;
+for(let ix=0;ix<4;ix++){let w=plus(...H.slice(0,5).map((a,i)=>mul(a,norm([...Array(i).fill(0n),...Array(5-i).fill(1n)],1n)))),hh=bern(w,ix*.25,(ix+1)*.25,14);mn[3]=Math.min(mn[3],...hh.p.map(y=>Number(y*10n**14n/hh.d)/1e14));}
+for(let [idx,[sign,b,p,q]]of [[1,lower?.369:b0,ppos,0],[-1,lower?.369:b0,.895,841]].entries()){
+ let a=Array.from({length:11},()=>Array(4).fill(0)),add=(k,l,...v)=>a[k][l]=plus(a[k][l],mul(...v));add(0,0,R,R);add(0,2,1);add(0,1,-b,R);
+ let fac=1n;for(let i=0;i<=10;i++){fac*=I(2*i+1);add(i,1,-p,pw(R,2*i+1),num(1n,fac),i===10&&sign===1?1.6:1)}
+ for(let i=1;i<=10;i++){add(i,0,A[i-1],R,R);add(i,1,A[i-1],-R,b);add(i,2,A[i-1],2*i+1);add(i-1,0,A[i-1],-2*i-1)}
+ for(let i=1;i<=6;i++){let h=H[i-1],k=2*i+1;add(i-1,1,h,u,k,2*i);add(i,3,h,u,-k,2*i);add(i,1,h,q-k);add(i,2,h,k,b,j); if(sign<0)add(i+1,3,h,-841)}
+ for(let tri=0;tri<2;tri++){let m=tri?24:9,B=Array.from({length:11},()=>Array(m+1).fill(0));for(let i=0;i<=10;i++)for(let j=0;j<4;j++)if(2*i+2>=j)B[i][tri?2*i+2-j:j]=sc(sign**j,a[i][j]);let ds=B.flat().reduce((d,x)=>lcm(d,num(x).d),1n),BB=B.map(row=>row.map(x=>num(x).p[0]*(ds/num(x).d)));
+ for(let X=0;X<8;X++){let M=bm(X*.125,(X+1)*.125,14),Z=M.p.map(ww=>BB[0].map((_,k)=>BB.reduce((z,V,i)=>z+ww[i]*V[k],0n)));
+ for(let [l,r] of [[0,.50],[.50,.78],[.78,.90],[.90,.96],[.96,1]]){let W=bm(l,r,m),den=M.d*W.d*ds;
+ for(let w of W.p)for(let z of Z){let n=z.reduce((q,v,i)=>q+v*w[i],0n);mn[idx]=Math.min(mn[idx],Number(10n**14n*n/den)/1e14)}}}
+ }
+}return mn}
+
+
+for(let i=0;i<packed.h78.length;i++){let lo=[0,1,3].map(k=>Math.min(chk77(i,false)[k],chk77(i,true)[k]));if(lo[0]<=.00032||lo[1]<=.00032||lo[2]<=3e-8)throw Error(JSON.stringify([i,lo]));console.log(JSON.stringify(["short",i+1,lo]));}
+const x=norm([0n,1n],1n);let mi=Infinity;
+for(let [n,b,L] of packed.long){let X=mul(x,x),Y=mul(X,num(100n,I(Math.round(10*L))**2n)),B=plus(3,sc(-1,mul(num(1,n-1),pw(plus(x,-b),2)))),V=plus(1,mul(2,Y)),F=plus(mul(b,b,V,plus(V,sc(-1,mul(B,Y)))),sc(-1,mul(Y,plus(1,sc(-1,Y)),B,B)));
+ let m=Infinity;for(let l=0;l<Math.sqrt(n+1);l+=.25)if(l+.25>b){let h=bern(F,l,l+.25,12);if(h.p.some(p=>1000000n*p<=56n*h.d))throw Error([n,l]);m=Math.min(m,...h.p.map(p=>Number(p*10n**13n/h.d)/1e13));}
+ mi=Math.min(mi,m);console.log(JSON.stringify(["long",n,m]));}
+console.log("All χ5 short and long support signs passed; min long",mi);

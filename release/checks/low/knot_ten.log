@@ -1,0 +1,20 @@
+cell 1 cumulative controls 1032 max depth 0
+cell 2 cumulative controls 2064 max depth 0
+cell 3 cumulative controls 3096 max depth 0
+cell 4 cumulative controls 4128 max depth 2
+cell 5 cumulative controls 5160 max depth 2
+cell 6 cumulative controls 6192 max depth 2
+cell 7 cumulative controls 7224 max depth 2
+cell 8 cumulative controls 8256 max depth 2
+cell 9 cumulative controls 9288 max depth 2
+cell 10 cumulative controls 10320 max depth 2
+cell 11 cumulative controls 11352 max depth 2
+cell 12 cumulative controls 12384 max depth 2
+cell 13 cumulative controls 13416 max depth 2
+cell 14 cumulative controls 14448 max depth 2
+cell 15 cumulative controls 15480 max depth 2
+cell 16 cumulative controls 16512 max depth 2
+cell 17 cumulative controls 17544 max depth 2
+cell 18 cumulative controls 18576 max depth 2
+cell 19 cumulative controls 19608 max depth 2
+PASS: all 19 radial cells and 32 structural zeros checked

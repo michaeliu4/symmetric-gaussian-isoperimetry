@@ -1,0 +1,3 @@
+Compiler Apple clang version 16.0.0 (clang-1600.0.26.6)
+Rejected 6 nonfinite/maximal arguments and all 4 injected exceptions.
+Exact checks passed {'out': 24, 'box': 36, 'ops': 592, 'reciprocal_pass': 550, 'reciprocal_reject': 42, 'matrix': 137, 'matrix_reject': 59, 'positive': 78}

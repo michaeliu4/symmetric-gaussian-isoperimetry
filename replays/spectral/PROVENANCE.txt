@@ -1,0 +1,1 @@
+Byte copies of src originals fetched by parent from commit base-edition; no changes. Mathematical sign certificates, not geometry enumeration.

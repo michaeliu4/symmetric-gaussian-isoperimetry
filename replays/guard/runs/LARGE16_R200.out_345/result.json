@@ -1,0 +1,114 @@
+{
+  "platform": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "compiler": {
+    "command": [
+      "/usr/bin/c++",
+      "--version"
+    ],
+    "exit": 0,
+    "seconds": 0.015742125000542728,
+    "stdout": "Apple clang version 16.0.0 (clang-1600.0.26.6)\nTarget: arm64-apple-darwin24.6.0\nThread model: posix\nInstalledDir: toolchain/usr/bin\n",
+    "stderr": ""
+  },
+  "header_sha256": "5a0dac7fc76ccf3dea818da64ccb07439e53cc7e2936eae17d9f280c434a5228",
+  "flags": [
+    "-std=c++20",
+    "-O3",
+    "-ffp-contract=off",
+    "-fno-fast-math",
+    "-frounding-math",
+    "-ftrapping-math"
+  ],
+  "job": {
+    "id": "LARGE16:R200.out:345",
+    "program": "R200-large",
+    "args": [
+      "20040",
+      "0",
+      ".18",
+      ".12",
+      ".56",
+      ".25819888974",
+      ".25820",
+      "-.0153333333334",
+      "0",
+      "0",
+      "0.2",
+      "900000",
+      "3.4",
+      "2.5",
+      "5",
+      "1.55",
+      ".5"
+    ],
+    "locator": "R200.out",
+    "original_expected": [
+      "1",
+      "255",
+      "88",
+      "40",
+      "7"
+    ],
+    "expected": null,
+    "scope": "effective n28\u201348 only; R292 a<=.22039"
+  },
+  "source": "replays/midhigh/large16/R200-large.cpp",
+  "source_sha256": "45f42fc38eeddad2912641662ba5229d8ee12d0ec99677f538894d77aec50cb3",
+  "manifest_sha256": "a292d7baaf299f31f2442782426b23be6a8e1549fd6e3694ce9fe64bc0fbae0e",
+  "wrapper_sha256": "e70426f64b4f77361be8bfd8a05479f99f8bd2e04e4db1849ac419a2c776aa4a",
+  "compile": {
+    "command": [
+      "/usr/bin/c++",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-frounding-math",
+      "-ftrapping-math",
+      "-Ireplays/midhigh/large16/shim",
+      "replays/guard/runs/LARGE16_R200.out_345/wrapper.cpp",
+      "-o",
+      "replays/guard/runs/LARGE16_R200.out_345/guarded"
+    ],
+    "exit": 0,
+    "seconds": 1.0406727500012494,
+    "stdout": "",
+    "stderr": ""
+  },
+  "pass": true,
+  "replay": {
+    "command": [
+      "replays/guard/runs/LARGE16_R200.out_345/guarded",
+      "20040",
+      "0",
+      ".18",
+      ".12",
+      ".56",
+      ".25819888974",
+      ".25820",
+      "-.0153333333334",
+      "0",
+      "0",
+      "0.2",
+      "900000",
+      "3.4",
+      "2.5",
+      "5",
+      "1.55",
+      ".5"
+    ],
+    "exit": 0,
+    "seconds": 0.10294375000012224,
+    "stdout": "1 255 40 88 7 -1:127 0.002073\n",
+    "stderr": "AFFINE_GUARD {\"environment_ok\":true,\"invalid\":false,\"division_by_zero\":false,\"overflow\":false,\"certificate_exit\":0}\n"
+  },
+  "diagnostics": {
+    "environment_ok": true,
+    "invalid": false,
+    "division_by_zero": false,
+    "overflow": false,
+    "certificate_exit": 0
+  },
+  "baseline_non_time_match": true
+}

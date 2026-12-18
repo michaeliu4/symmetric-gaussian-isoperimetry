@@ -1,0 +1,40 @@
+V207 source 206d51a2106a382b9d78b59cce6c4619219d692a90862401de16e44840cb2b77
+V207 roots 25 leaves 2751
+V207 roots 50 leaves 3612
+V207 roots 75 leaves 14528
+V207 roots 100 leaves 20872
+V207 roots 125 leaves 27719
+V207 roots 150 leaves 32726
+V207 roots 175 leaves 37088
+V207 roots 200 leaves 39209
+V207 roots 225 leaves 45274
+V207 roots 250 leaves 46594
+V207 roots 275 leaves 50261
+V207 roots 300 leaves 50868
+V207 roots 325 leaves 53433
+V207 roots 350 leaves 54506
+V207 roots 370 leaves 54945 max_depth 22 {'ordinary': 34198, 'empty': 534, 'linked': 20213}
+V207 A minimum on non-discarded boxes in [7405740905419,7405740905420) / 10^16 root 62 path 110000110110110110011
+V207 H minimum on non-discarded boxes in [100061973001,100061973002) / 10^16 root 62 path 110000111100011
+V207 recomputed records sha256 236b738215b659f9580b515f25489405814e0c9469ea4cd0558cbf2d260022b1
+V207 PASS including every per-root minimum, depth, leaf count and tree hash
+V209 source e70d6af560962f4e31b997c1d83834688b9f86c4d0df075fadb3f99124ecf6eb
+V209 roots 25 leaves 2949
+V209 roots 50 leaves 4430
+V209 roots 75 leaves 24915
+V209 roots 100 leaves 31902
+V209 roots 125 leaves 43172
+V209 roots 150 leaves 54729
+V209 roots 175 leaves 64184
+V209 roots 200 leaves 67956
+V209 roots 225 leaves 76758
+V209 roots 250 leaves 78978
+V209 roots 275 leaves 95049
+V209 roots 300 leaves 95916
+V209 roots 325 leaves 101855
+V209 roots 350 leaves 102973
+V209 roots 370 leaves 103710 max_depth 24 {'ordinary': 45524, 'empty': 651, 'linked': 57535}
+V209 A minimum on non-discarded boxes in [7305035546831,7305035546832) / 10^16 root 52 path 1011001010101
+V209 H minimum on non-discarded boxes in [100033747268,100033747269) / 10^16 root 63 path 100101010101000
+V209 recomputed records sha256 286b402bb505d1c26858ade261813563a98ecaa0f72bd691613441bbc017900d
+V209 PASS including every per-root minimum, depth, leaf count and tree hash

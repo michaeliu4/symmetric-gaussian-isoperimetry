@@ -1,0 +1,3 @@
+# Status correction on S98zp
+
+The archived alternative bottom-rank route is provisional. A cold read found a missing factor \(1/p^2\) on the cross term in §§2 and 4. The corrected term is \(B(1-p^5+B\vartheta p^2/2)/p^2\) in the worker's notation. Do not cite the downstream coercivity sign or exclusion until the corrected inequalities are checked. This affects neither the B115 exclusion through pressure .15 nor the independently checked dimension-139 witness theorem; neither depends on S98zp.

@@ -1,0 +1,9 @@
+Selected early records PASS, including G073, old disk continuations and V061
+k=4 all 96 row receipts PASS
+V070 6 strips 220576 initial j tests
+V072 3 strips 78432 initial j tests
+V074 2 strips 61920 initial j tests
+V076 4 strips 140352 initial j tests
+S094 7 strips 306240 initial j tests
+S097 9 strips 424560 initial j tests
+k=5–8 all 38 additional strips PASS

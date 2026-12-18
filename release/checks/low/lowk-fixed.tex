@@ -1,0 +1,797 @@
+\section{The contacts at ranks nine through thirteen}\label{lk-section}
+
+We give the remaining comparisons at the five crossings
+$\tau_{k,k+1}$, $9\le k\le13$.  Throughout this section a contact means
+an \emph{actual strict positive maximizing contact} of the paired-hazard
+argument \texttt{T133}.  Its essential factor has dimension $n=d+1$,
+is smooth, compact, centrally symmetric and convex, and satisfies
+$H=u-b$, where $u=y\cdot\nu$ and $b>0$.  Ordinary even stability is
+always assumed.  Tests using an additional Gaussian coordinate are used
+only for a genuine dimension-free minimizer.  They are not asserted for
+a minimizer in an arbitrarily prescribed dimension.
+
+We use the common analytic inputs: the pressure and reference-radius
+comparison, the angular and spectral lemmas, the normal-regression
+identities, and the exterior transport comparison.  The statements below
+verify their specialized applications and joins.  They do not independently
+establish attainment, regularity, or the dimension-$48$ reduction.
+Module identifiers refer to the frozen proof supplement at commit
+\texttt{052ccab7d4670c06691e453177a0812cf66a13cd}; the arithmetic repairs
+described in Section~\ref{lk-arithmetic} are part of the certificates used here.
+
+\subsection{Dimensions and notation}\label{lk-coverage}
+
+The elementary inequality $(n+1)b^2\le4$, combined with the lower chord
+pressures $.33492,.31766,.30281,.28985$, gives respectively
+$n\le34,38,42,46$ for $k=9,10,11,12$.  For $k=13$ we retain the
+separately supplied cap $n\le48$.  Thus the intervals requiring exclusion
+are
+\begin{equation}\label{lk-bands}
+ (k,n)=(9,10\!:\!34),\ (10,11\!:\!38),\ (11,12\!:\!42),\
+ (12,13\!:\!46),\ (13,14\!:\!48).
+\end{equation}
+The last cap is a hypothesis of this finite list, not a consequence of the
+elementary inequality alone.  Here and below $r\!:\!s$ denotes all integers
+from $r$ to $s$.
+
+Let $\E$ denote normalized Gaussian surface integration, extend the shape
+operator $A$ by zero in the normal direction, and put
+\begin{equation}\label{lk-moments}
+ a=(\E u)^{-1},\quad D_*=da^2+ab-1,\qquad
+ \Lambda=1-ab-\E|A|^2,\qquad L_{\rm c}=\Lambda/b^2,
+ \qquad T=b^{-1}\E\tr\bigl(A(A-a\Pi)^2\bigr),
+\end{equation}
+where $\Pi=I-\nu\nu^\top$.  The strict nonround branch has $D_*>0$.
+If $\Lambda=0$, centered support stability gives
+$\E(au-1)^2=0$, so the support function is constant and the core is a
+centered ball.  This closes that branch before division by $\Lambda$.
+The corresponding zero normal-regression error reduces to the same case
+by \texttt{T223}.
+
+The complete assignment of the bands in \eqref{lk-bands} is as follows.
+The two columns in the first table use their own pressure intervals.
+\begin{center}\small
+\begin{tabular}{ccl}
+\toprule
+$k=9$: $n$&$k=10$: $n$&Proof modules\\
+\midrule
+$10$&---&\texttt{B237}, prescribed-ten bridge\\
+$11\!:\!12$&$11\!:\!13$&\texttt{B247}, \texttt{S99z}\\
+$13$&$14$&\texttt{B246}, \texttt{R234}, \texttt{R332}, \texttt{G286--288}, \texttt{R236}\\
+$14$&$15$&\texttt{B243}, \texttt{S99w}, \texttt{R331}\\
+$15$&$16$&\texttt{B241}, \texttt{S99u}, \texttt{R329}\\
+$16$&$17$&\texttt{B236}, \texttt{R326}, \texttt{S99s}, \texttt{R327}\\
+$17$&$18$&\texttt{B234}, \texttt{R324}, \texttt{S99q}, \texttt{R325}\\
+$18$&$19$&\texttt{B233}, \texttt{R322}, \texttt{S99p}, amended \texttt{R323}\\
+$19$&$20$&\texttt{B231}, \texttt{R320}, \texttt{S99o}, \texttt{R321}\\
+$20$&$21$&\texttt{B230}, \texttt{R318}, \texttt{S99n}, \texttt{R319}\\
+$21$&$22$&\texttt{B228}, \texttt{R316}, amended \texttt{S99m}, \texttt{R317}\\
+$22\!:\!23$&$23$&\texttt{B225}, \texttt{S99l}, \texttt{R315}\\
+$24\!:\!34$&$24\!:\!38$&\texttt{B223}, \texttt{R312--313}, \texttt{S99k}, \texttt{R314}\\
+\bottomrule
+\end{tabular}
+\end{center}
+\begin{center}\small
+\begin{tabular}{ccl}
+\toprule
+$k$&$n$&Proof modules\\
+\midrule
+$11$&$12\!:\!14; 15; 16\!:\!24$&\texttt{B242}; \texttt{B245}; \texttt{B244}\\
+$12$&$13\!:\!15; 16; 17\!:\!24$&\texttt{B242}; \texttt{B245}; \texttt{B244}\\
+$11,12$&$25$&\texttt{B220}, \texttt{S99j}, \texttt{R311a}\\
+$11$&$26\!:\!42$&\texttt{B218}, \texttt{S99i}, \texttt{R311}\\
+$12$&$26\!:\!46$&\texttt{B218}, \texttt{S99i}, \texttt{R311}\\
+$13$&$14\!:\!16; 17; 18\!:\!25$&\texttt{B238}; \texttt{B239}; \texttt{B240}\\
+$13$&$26\!:\!48$&\texttt{B217}, \texttt{S99f/h}, \texttt{R308}\\
+\bottomrule
+\end{tabular}
+\end{center}
+\begin{proposition}[Five changes of rank]\label{lk-five}
+Under the contact hypotheses above and the bound $n\le48$, none of the
+$153$ pairs in \eqref{lk-bands} can occur.
+\end{proposition}
+\begin{proof}
+The two tables partition the five integer intervals, of sizes
+$25,28,31,34,35$.  The mechanism depends on the dimension of the
+compact factor.  In the following table the numbers count pairs.
+A dash denotes an empty class.
+\begin{center}\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Comparison & $k=9$ & $10$ & $11$ & $12$ & $13$ & Total\\
+\midrule
+Prescribed dimension ten &1&---&---&---&---&1\\
+Opposite bounds on the same displacement &21&24&18&22&23&108\\
+Moving field alone &2&3&3&3&3&14\\
+Interior residual alone &1&1&9&8&9&28\\
+Split at $D_*=.125$ &---&---&1&1&---&2\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first row follows from Lemmas~\ref{lk-ten-padding} and
+\ref{lk-prescribed-ten}. Lemmas~\ref{lk-price} and \ref{lk-moving}
+treat the next two rows. Lemma~\ref{lk-joint} treats the last two,
+using Lemma~\ref{lk-moving} on the smaller excess interval.
+\end{proof}
+
+\subsection{The prescribed-ten bridge}\label{lk-ten}
+
+\begin{lemma}\label{lk-ten-padding}
+Assume the value inequality $I_{10}(m)\ge J_{10}(m)$ for $m\ge1/2$.
+A strict positive paired-hazard contact cannot have essential dimension
+at most ten.
+\end{lemma}
+\begin{proof}
+Its paired masses satisfy $v>w$ and
+$I_\infty(v)/(1-v)=J(w)/(1-w)$.  Strict increase of the cylinder hazard
+gives $I_\infty(v)<J(v)$.  Padding the essential factor by full Gaussian
+lines produces a \emph{competitor} in dimension ten with the same mass
+and perimeter.  Consequently
+\[
+ I_\infty(v)\ge I_{10}(v)\ge J_{10}(v)\ge J(v),
+\]
+a contradiction.  No winning all-rank cylinder need fit ten dimensions,
+and no stability assertion is transferred by this padding.
+\end{proof}
+
+\begin{lemma}[Ordinary dimension ten]\label{lk-prescribed-ten}
+For $1/2\le m<1$ one has $I_{10}(m)=J_{10}(m)$.
+\end{lemma}
+\begin{proof}
+Use the reduction in \texttt{B058} with the anchor $\tau_8$. By \eqref{out-value}, $I_{10}=J_{10}$ above and
+including $\tau_8$. Suppose that
+\[
+ g=\max_{1/2\le m\le\tau_8}
+       \frac{J_{10}(m)-I_{10}(m)}{1-8(m-1/2)}>0 .
+\]
+The denominator is positive. At half mass the right derivative
+of this quotient would be at least $8g$ if the maximum were there,
+by the half-mass slope bound (4.8) of the paper. At an interior
+maximum let $P=I_{10}(m)$, $j=J_{10}(m)=j_i(m)$, taking the smaller
+rank at a tie. The right-hand comparison gives
+$0<b\le b_i(m)-8g$, with equality on a smooth branch.
+
+On a smooth branch the touching lower function
+$\zeta=j_i-g(1-8(m-1/2))$ satisfies
+\[
+ -2<P\zeta''=-\frac Pj(2-b_i/R_i)
+       \le -2+b/U-2\Var(u)/U^2 .
+\]
+The last inequality follows by testing with the dilation as in
+(4.3) of the paper, now against the smooth lower support.
+Equation (4.2) excludes $U=0$. Thus $U>0$ and the minimizer is
+convex. At the only interior tie $\tau_9$, we instead use the mixed
+dilation and normal comparison \texttt{R141} to exclude $U<0$.
+Suppose $U<0$. Reversing the normal gives a chamber of
+mass $v_0=1-m$ with positive mean support.  Put
+$\theta_0=b_{10}(m)-8g$.  The two one-sided comparisons imply
+$0\le b-\theta_0\le b_9(m)-b_{10}(m)<.006051$.
+The crossing brackets in \texttt{R140}, $P>.549$ and the definition
+of $g$ give $\theta_0>.265$.  For $0\le T\le.108$ one has
+$v_0+PT<1/2$ and the rank-ten branch supplies
+\[
+ I_{10}(v_0+PT)\ge P(1+\theta_0T-.95T^2).
+\]
+Indeed $R_{10}(m-PTt)\ge R_{10}(m)-Tt>3.064$ for $0\le t\le1$,
+since the radial density increases towards the mode.  On this interval
+the integral Taylor remainder for $j_{10}$ costs at most
+$[.9473+2.35(.108)^2/12]PT^2$ by \texttt{R141}, equation (141.1).
+These are the hypotheses of its mixed variation.  It dilates until
+the normalized mass increment is $.108$ or the scale reaches $1.06$.
+For a final increment below $.01$ it then advances the normal front
+by $.006$.  The proof subtracts the actual gained volume times
+$\theta_0-1.9T$ from the perimeter bound before using monotonicity
+along the uncut rays.  This gives the nonnegative lower bound for
+$D_\sigma$ in \texttt{R141}, Section~4, whereas (141.5) gives
+$D_\sigma<0$ in both stopping cases.  This use of the one-sided
+support avoids differentiating the envelope twice at a corner.
+Hence $U>0$ also at the tie, and the larger chamber is convex
+by the same sign criterion.
+
+For either type of maximum put $x=1/R_i\le1/\sqrt7$.
+For $0\le\beta\le b_i<.38$, differentiating the exterior integral
+of Section~1 gives
+\[
+ -D_\beta(x,\beta)\ge\int_0^\infty t e^{-t^2}(1-.569t)\,\diff t
+ =\tfrac12-.569\sqrt\pi/4>.247 .
+\]
+Indeed $\log(1+xt)/(xt)$ is at most one and at least $1-xt/2$;
+multiplication by $e^{-\beta t}$ loses at most $\beta t$.
+If $U\le R_i$, monotonicity of $D$ and the exterior comparison
+would give
+\[
+ 8(.247)g < D(x,b)-D(x,b_i)
+ \le (1-m)(1/P-1/j)<1.66g ,
+\]
+since $P\ge I_{10}(\tau_7)>.549$ by symmetry, concavity and
+the outer comparison.
+Thus $U>R_i$, contradicting the displayed second derivative bound
+on a smooth branch. At $\tau_9$, a slab is impossible since its pressure
+magnitude exceeds $.67$. If $d$ is the tangent dimension of the
+compact factor, then
+\[
+ (U-b)^2/d\le\E q\le1-b/U,\qquad
+ d\ge U(U-b)>R_9(R_9-b_9)=8 .
+\]
+Here the first two bounds are Cauchy's inequality and (4.2) of
+the paper. Thus $d=9$ and the factor is full-dimensional.
+To see the pressure refinement in \texttt{B063}, put
+$e=b_9-b_{10}$ and $\delta=1-8(m-1/2)$.  If $b\ge b_{10}$ then
+$8g\le e$.  Otherwise the exterior comparison with the rank-ten
+pressure radius gives
+\[
+ b_{10}-b\le \frac{\delta g}{(1-m)c},\qquad
+ \left(8-\frac{\delta}{(1-m)c}\right)g\le e,
+\]
+where $c$ bounds below the derivative of the cylinder hazard with
+respect to pressure. First $c=1/\pi$ gives $b>.33029$ and
+$P/(1-m)>1.2699$.  The derivative is $h(h-b')/(1+9/r^2)$
+at pressure $b'=r-9/r$ and hazard $h$.
+Thus $c=.625$ works on the shorter interval and gives $g<.000971$.
+In particular $.978<P/m<.9791$, as required by
+\texttt{S098T} and \texttt{B067}. Together they yield
+\begin{equation}\label{lk-ten-aperture}
+ .33320<b<.340977,\quad P>.55263,\quad
+ 2.27<u\le |y|<19.3,\quad 3-\E|A|^2<2.133.
+\end{equation}
+With $R=R_{10}(m)$, $F=\E y\nu^\top$, $N=\E\nu\nu^\top$,
+and $M^\circ$ denoting trace removal, the angular estimate is
+\[
+ \|(F-.76N)^\circ\|_F^2\le .0378\,\E|y-R\nu|^2.
+\]
+In \texttt{B067} its negative matrix coefficient requires the
+\emph{lower} Loewner bound from \texttt{S80}; an upper covariance bound
+would have the wrong direction.
+
+On \eqref{lk-ten-aperture}, the rank-ten \texttt{R143} certificate adds
+zero-integral radial and tangential divergences to the perimeter deficit
+and the nonpositive angular comparison.  Its pointwise nonnegative form
+has only the spherical zero set.  Four curvature vertices suffice by
+concavity along each face of the piecewise linear lower bound
+on $|A|^2/H^2$ in \texttt{R143}, and both pressure
+endpoints are included.  Nineteen directed radial cells cover the full
+support interval; the reversed knot cell is essential.  The exact replay
+has $19{,}608$ coefficient tests.  The true knot is enclosed to width
+$10^{-60}$, and the parameter transport preserves the diagonal double
+zero.  The two structural zero coefficients on each knot cell are
+removed analytically, not by discarding adverse coefficients.
+More precisely write $r=|y|$, $L(r)=r^{10}e^{-r^2/2}/384$ and
+$p_*=j_{10}(m)$. The change to angular probability has density $Pu/L$
+relative to normalized boundary area. Thus
+$W(r)=\int_R^r L(s)\,\diff s/s$ has angular mean zero at this mass.
+For the expression $Q$ of \texttt{R143}, (143.1) gives
+$P\E[\min Q/L]\le P-p_*$, where the minimum runs over the four
+curvature vertices. The test after clearing the positive factor is
+\[
+ r^2(r+3)^{24}u\bigl(Q_c-10^{-6}[(r-R_0)^2+r-u]\bigr)\ge0
+\]
+at the reference radius $R_0$, with the polynomial approximations of
+\texttt{R143}, Section~2. Here $Q_c$ includes the pressure chord loss.
+The directed change of variables about $2.27$ in Section~3 moves
+the diagonal zero to the true radius. The jet and parameter errors
+together cost less than $10^{-7}[(r-R_0)^2+r-u]$ in the reference
+coordinates before clearing. Thus $P\ge p_*$, contradicting the
+strict deficit. Only the value assertion of \texttt{S114} is needed.
+\end{proof}
+
+\subsection{Opposing support bounds}\label{lk-opposed}
+
+\begin{lemma}[Opposing displacement bounds]\label{lk-price}
+There is no contact for $k=9,10$ and $n\ge k+5$, for
+$k=11,12$ and $n\ge25$, or for $k=13$ and $n\ge26$ in
+\eqref{lk-bands}.
+\end{lemma}
+\begin{proof}
+With $F=\E y\nu^\top$ and $N=\E\nu\nu^\top$, write
+$r=\tr(\E A^2-N+bNF^{-1}N)/b^2\ge0$ for the scaled normal
+regression error of \texttt{T223}.
+The angular comparison and the inverse comparison have the form
+\[
+ K T\le A_0D_*+J L_{\rm c}+c\sqrt{\omega D_*r},\qquad
+ T\ge hD_*+qL_{\rm c}+\delta r,
+ \quad \delta>0,\quad Kq>J.
+\]
+Completing the square in $\sqrt r$ gives
+\begin{equation}\label{lk-shell}
+ \frac{L_{\rm c}}{D_*}\le
+ \frac{A_0+c^2\omega/(4K\delta)-Kh}{Kq-J}.
+\end{equation}
+The error $r$ in both inequalities is the same error.  The physical
+matrix comparison then improves $D_*$ and $a$, and the resulting bounds
+are returned to \eqref{lk-shell}.  The required floors are
+\emph{numerical-range} floors, including the one for $NF^{-1}$ in
+\texttt{V233}; eigenvalue bounds alone do not justify the signed trace.
+The mean-shape coordinate correction of \texttt{R300} is retained in the
+inverse comparison.  No noncommuting matrix order is squared.
+
+The final contradiction is with an exterior bound
+\begin{equation}\label{lk-exterior}
+ x_{\rm ref}-a<C_1D_*+C_2L_{\rm c}.
+\end{equation}
+The half-reflection in \texttt{R311} cancels the remaining
+$T$ coefficient. In \texttt{R308} the different choice of reflection
+leaves a nonpositive contribution after using $L_{\rm c}<.90T$.  Its negative coefficient of $ab$ must use the
+\emph{lower} bound on $ab$.  For example, at $k=13$ the three bands
+$n=26$, $27\!:\!33$, $34\!:\!48$ give lower displacement ratios
+$>.229,>.247,>.37$, whereas \texttt{R308} gives respectively
+$<.228,<.231,<.241$.
+For $k=11,12$, \texttt{S99i} gives $D_*<.235$, $a<.219$ and
+$L_{\rm c}\le.45D_*$; the matching \texttt{R311} prices are $.238$ and
+$.223$.  At $n=25$, \texttt{S99j} first uses the pressure clock on
+$a>.241$.  Only after entering $a\le.241$ is the shell estimate
+\texttt{G267} applied.  At $n=25$ the final bounds on $(a,D_*,L_{\rm c}/D_*)$ are
+$(.22017,.230,.43910)$ and $(.22308,.259,.42075)$ for $k=11,12$.
+They meet \texttt{R311a}, which gives
+$(x_{\rm ref}-a)/D_*<.226,.206$, respectively. The opposite
+inequalities in both dimension ranges follow by substituting
+$x_{\rm ref}>.28806,.27685$.
+
+The spectral splits also follow actual dimension.  In \texttt{B223}
+the gap $.565$ is used only through $d=34$; the remaining $k=10$ dimensions
+$n=36\!:\!38$ use $.500$.  In \texttt{B218} the split is at $d=35/36$,
+using $.565$ and $.500$.  The $k=13$ band $d=25\!:\!32$ uses $.588$.
+The lower-dimensional refinements use the appropriate rows of
+\texttt{S99o0}; the index of the post-position mode is always
+$d+2=n+1$.  Padding curvature slots does not change the drift dimension
+or this index.
+
+Two repairs in the earlier $k=9,10$ chain must remain explicit.
+First, the unavailable names \texttt{G270a/G270c} are replaced by the
+three narrow substitutions in \texttt{G270-reference-repair}.
+With $(C,\omega,\kappa,\lambda_{\rm shape},A_0)
+=(2.78,4.89,.38,1.33,.30)$, the common \texttt{G267} comparison gives
+\[
+ 1.526T\le .30D_*+J L_{\rm c}+W,
+ \qquad J=.254, .254, .257
+\]
+in, respectively, the \texttt{S99m}, \texttt{R320} and \texttt{R322}
+apertures.  The upper coefficients before rounding are
+$.253226728,.251282841,.256310050$, with positive square remainders.
+This replaces exactly those uses, not an unavailable lemma in arbitrary
+parameters.  The amended final \texttt{S99m} coefficients are $.281,.253$.
+Second, amended \texttt{R323} and its successors split pressure at
+$b=.336$ and $.3188$.  Lower bounds on $x_{\rm ref}$ are obtained from
+\emph{upper} bounds on the lower pressure endpoints.  The lower-pressure
+pieces use their smaller physical $D_*$ ceilings.  For instance the
+$k=9$ lower piece in \texttt{R329} uses
+$.31524-.275>.2652(.15115)$, rather than the upper-piece excess ceiling.
+
+In \texttt{S99p} only the first projection of \texttt{V238} is
+used.  In \texttt{S99q/s}, \texttt{T231}'s normal column replaces
+the residual trace square. The middle cross term of \texttt{V238},
+Section~1, is still available.  In \texttt{S99u/w} the two covariances
+are canceled in a single tilted support square. These rows use the
+trace correction of Section~\ref{supp-trace}.  In addition,
+\texttt{S99w} invokes the spare-line test \texttt{V231.5}, available
+by \eqref{spare}.  The earlier comparison \texttt{S99u} needs only
+ordinary stability.
+
+Here are the final bounds for the two earliest knots. Each triple
+bounds $(a,D_*,L_{\rm c}/D_*)$ from above. A dash means that the
+exterior comparison needs no separate excess bound. Set
+$s=(x_{\rm ref}-a)/D_*$.  The last column gives upper bounds
+on $s$ for $k=9$ and $10$ in that order.  In parentheses the
+low-pressure bound comes first.
+\begin{center}\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+Interior, exterior & $k=9$ & $k=10$ & Upper bounds on $s$\\
+\midrule
+\texttt{S99k, R314}&$(.22521,.238,.49)$&$(.22521,.238,.49)$&$.296, .272$\\
+\texttt{S99l, R315}&$(.23633,.252,.517)$&$(.23183,.256,.491)$&$.286, .255$\\
+\texttt{S99m, R317}&$(.24247,.257,.486)$&$(.23683,.253,.461)$&$.274, .247$\\
+\texttt{S99n, R319}&$(.246,.234,.474)$&$(.240,.230,.442)$&$.275, .244$\\
+\texttt{S99o, R321}&$(.2515,.225,.489)$&$(.2452,.222,.460)$&$.278, .247$\\
+\texttt{S99p, R323}&$(.258,\text{--},.479)$&$(.2509,\text{--},.467)$&$(.2600,.2704),(.2331,.2459)$\\
+\texttt{S99q, R325}&$(.2622,.190,.474)$&$(.2541,.180,.440)$&$.2693,.2386$\\
+\texttt{S99s, R327}&$(.268,.169,.441)$&$(.260,.166,.416)$&$.2746,.2431$\\
+\texttt{S99u, R329}&$(.275,.153,.450)$&$(.266,.148,.418)$&$(.2652,.2755),(.2353,.2428)$\\
+\texttt{S99w, R331}&$(.282,\text{--},.448)$&$(.273,\text{--},.420)$&$(.2500,.2588),(.2121,.2182)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+In \texttt{R315} at $k=10$ the two excess ranges give $.249$
+and $.255$, so the latter suffices. In \texttt{R323} at $k=10$
+the improved low-pressure price requires $a\ge.248$. For
+$a\le.248$ use $.2459$ and $D_*<.188$ on the entire pressure
+interval. In every row compare $x_{\min}-a_{\max}$ with the upper
+bound for $s$ times the smaller available excess ceiling, using
+$D_*\le d a_{\max}^2+b_{\max}a_{\max}-1$ on each pressure part.
+By \texttt{R216} the lower bounds for $x_{\rm ref}$ are $.31524$
+and $.30074$. On the high-pressure parts they improve to $.3181009$
+and $.3037788$, respectively, by the corrected \texttt{R323}.
+The lower displacement strictly exceeds the upper one throughout.
+\end{proof}
+
+\subsection{One moving field near the lowest dimension}\label{lk-frame}
+
+\begin{lemma}[A single field on the boundary]\label{lk-moving}
+No contact occurs in the four rows of the table below, including
+the small-excess part of the two dimensions $d=k+3$ at $k=11,12$.
+\end{lemma}
+\begin{proof}
+Set
+\[
+ N=\E\nu\nu^\top,\quad F=\E A+bN,\quad
+ \Sigma=\E yy^\top=I-N+bF,\quad
+ K=a^{-1}\E[(\nu/p)y^\top]\Sigma^{-1},\quad H_0=Ky-\nu/(ap),
+\]
+and introduce the \emph{pointwise} variables
+\begin{equation}\label{lk-radial-variables}\begin{gathered}
+ B=b/a,\quad \epsilon=a^2,\quad p=au,\quad
+ L=a^2(|y|^2-\E|y|^2),\quad X=a\Pi y,\\
+ D_x=|X|^2=1+D_*+L-p^2,\quad r_0=1+BL/4.\end{gathered}
+\end{equation}
+Thus $L$ is not $L_{\rm c}$, and $B$ is not $ab$.
+The matrix $K$ is fixed on the whole boundary, and $H_0$ is odd and
+orthogonal to every position coordinate.
+
+Use the identity of \texttt{S98zo}, the calculation leading to
+\texttt{S98zr} (zr.3) and the taper in \texttt{S98zzzb} with the
+following new parameters:
+\[
+ (\alpha,\sigma,\rho)=(.85,.90,.17),\qquad
+ \beta=\begin{cases}.16&9\le k\le12,\\ .17& k=13,\end{cases}
+ \qquad
+ \phi=(r_0^{-2}-p^{-2})/(2\epsilon).
+\]
+The radial taper is
+\[
+ \eta(L)=\min(L_+^q/H^{q-1},L_+).
+\]
+The ordinary primitive $\phi$ is unshifted; the additive $\sigma$ shift
+belongs to the odd test.  The constant spectral split $\rho$ is made
+\emph{before} any pointwise Young parameter is selected.  The applications are
+\begin{center}\small
+\begin{tabular}{ccccc}
+\toprule
+$k$&$d$&$(q,H)$&centering allowance&modules\\
+\midrule
+$9,10$&$10\!:\!k+2$&$(4,1.60)$&$.021\E L^2$&\texttt{R333--337}, \texttt{S99z}\\
+$11,12$&$k\!:\!k+2$&$(4,1.50)$&$.018\E L^2$&\texttt{T236}, \texttt{S99v}, \texttt{V245}\\
+$11,12$&$k+3$, $D_*\le.125$&$(4,1.50)$&$.018\E L^2$&\texttt{T238}, \texttt{V245a}\\
+$13$&$13\!:\!15$&$(5,1.30)$&$.014\E L^2$&\texttt{T235}, \texttt{S99t}, \texttt{V243}\\
+\bottomrule
+\end{tabular}
+\end{center}
+We explain the common sign that the programs check.  Write
+$\ell=L/\epsilon$, $\mathcal Z=(p-1)/\epsilon-B\ell/4$ and
+$W=a\nabla\mathcal Z/p^2$.  Form $\epsilon$ times the difference
+of the two sides of (zo.3) in \texttt{S98zo}, with
+$\theta=2(\sigma-r_0^{-2})/B$. Add
+$-B\sigma p^2W\cdot K^{-1}\nu$, whose mean vanishes by (zo.1),
+and subtract the two ordinary Jacobi forms
+\[
+ \epsilon\{\alpha\mathcal Q(p\phi)+\beta\mathcal Q(p\ell)\}.
+\]
+The normalization in (zo.3) uses $\Pi y=X/a$. Integrating the
+weighted divergence of $p^2(L-\eta)\Pi y$ changes the radial
+contribution to
+\[
+\begin{aligned}
+\beta\{&4p^3(L-\eta)X\cdot W+Bp(L-\eta)[L-2(p-1)]\\
+ &+p^2[\eta((2/\epsilon-B/p)L-2BD_*/p)-4\eta'D_x]\}
+\end{aligned}
+\]
+after reserving $2\beta BD_*\E(pL)$ for centering. The signed
+two-mean argument of \texttt{S98zzzc}, Section~3, with (P.3)--(P.5)
+of \texttt{S98zzzp} uses this credit once.  Specifically, if
+$S=D_*/\epsilon$ and $c_i=\E(p^if)/(\epsilon S)$ for
+$f=\phi,\ell$, the cost of $-\epsilon\mathcal Q(pf)$ is at most
+$2\epsilon^3S^2(2c_1c_2-c_1^2)$ before applying its coefficient.
+Indeed $pf-p\E(pf)$ is centered since $\E p=1$. Expanding its
+stability inequality with the Jacobi identity
+$\mathscr L_Jp=2p-ab$ gives
+\[
+ -\mathcal Q(pf)\le4\E(pf)\E(p^2f)
+                   -(2\E p^2+ab)\E(pf)^2.
+\]
+Use $\E p^2\ge1$.  The restrictions in
+(P.1) concern a different pressure interval. Here the scalar bounds
+are those in \texttt{V247}, \texttt{V245}, \texttt{V245a} and
+\texttt{V243}, respectively.  The actual debits are strictly below
+the displayed allowances. In the first row they are at most
+$.06619(.305)\E L^2$, in the next two below $.016\E L^2$, and in the last
+below $.01313\E L^2$.  These are homogeneous bounds, so no lower cutoff
+on a positive $\E L^2$ is introduced.  Zero radial variance forces a
+centered sphere.
+Subtract the allowance in the corresponding row, pointwise as a
+multiple of $L^2$. The resulting expression must therefore have
+\emph{negative} mean. It suffices to show that it has a nonnegative
+lower bound everywhere. The position-orthogonal gaps used before
+the local estimates are $1.676,1.690,1.690,1.688$ in row order,
+with $1.689$ sufficient for the central and tail bounds in
+\texttt{S99v}.  The different values of $\beta$ above are essential
+to matching the actual tests in \texttt{S99t} and \texttt{V243}.
+
+For the joins, $W=AX/(ap^2)-BX/(2p^2)$ and differentiation gives
+\[
+ (\nabla H_0)^\top\nu=\Pi K^\top\nu+W+\frac{B}{2p^2}X,
+ \qquad
+ \Pi\nabla H_0X=\Pi KX-p\left(W+\frac{B}{2p^2}X\right).
+\]
+If $\|K-\kappa I\|\le m_K$, then
+\begin{equation}\label{lk-column-constraint}
+ |\Pi KX-\kappa X|^2+(X\cdot\Pi K^\top\nu)^2\le m_K^2D_x.
+\end{equation}
+Completing the two linked squares gives \texttt{V244}; its longitudinal
+denominator is $R+D_xv+s$, whereas the perpendicular denominator is
+$R+s$.  Alternatively, diagonalize $K^\top K$: the two polar costs use
+$\gamma$ and $1/\gamma$, so the uncompleted component form is concave
+in $\gamma$.  Both endpoints must use the same Young parameter.
+These are alternative lower estimates, not additive savings.
+For example, the parallel quadratic has the form
+$A_1|W_{\parallel}|^2+C W\cdot X+E_1$.
+Thus $A_1>0$ and $4A_1E_1\ge C^2D_x$ suffice together with positivity
+of the perpendicular coefficient. At $D_x=0$, $X=W=0$ and the
+constant comparison is used directly.
+
+For $k=9,10$ the harder middle support interval uses \texttt{V246--248}.
+Writing $Z=K^{-\top}W$ and $P_0=aH_0$, the exact relations
+\begin{equation}\label{lk-bilinear}
+ Z\cdot KX=Z\cdot(P_0+\nu/p)=W\cdot X
+\end{equation}
+preserve the coupling of the two columns.  The same field also contains
+the zero-mean drift
+\[
+ -\operatorname{div}_{\gamma}
+   [\lambda(L)(r_0-p)_+^2\Pi y],\qquad
+ \lambda(L)=\begin{cases}.85,&L\le1.60,\\2.176/L^2,&L\ge1.60.
+ \end{cases}
+\]
+If $x=(r_0-p)_+$, its two contributions are
+$2\lambda xp^2W\cdot X$ and
+$\{\lambda[L/\epsilon-B(p-1)]-2D_x\lambda'\}x^2$.
+Both must be retained; in particular the drift cannot be set to zero
+on the tail.  At fixed $(B,L,p)$, substitute
+$D_*=D_x-1-L+p^2$ and scale tangent variables by $\sqrt{D_x}$.
+After the two square completions, the only nonaffine dependence on
+$D_x$ is a negative quadratic square.  The uneliminated matrix is
+therefore concave in $D_x$.  A \emph{common} witness at both radius
+endpoints suffices, even if the lower endpoint lies outside the physical
+pressure locus.  Interpolating separately optimized Schur complements
+would not be justified.
+
+The first row of the table covers $L\le-.16$ by \texttt{S99y}; on
+$[-.16,.25]$ the split is at $p=.95$.  On $[.25,1.60]$,
+\texttt{V247}, \texttt{V248}, \texttt{T239a}, \texttt{T239} cover
+successively $p\le.90$, $.90\le p\le1.18$, $1.18\le p\le1.35$,
+and $p\ge1.35$.  The last program starts at $L=.58$ because
+$p\ge1.35$ implies $L\ge1.35^2-1.235>.58$.
+The whole $L\ge1.60$ tail is \texttt{S99y}.
+The bounds $L>-1.12$, $p>.347$, and $p^2\le1.235+L$ cover the negative
+and small-support edges.  \texttt{R335--336} provide the raw norm,
+accretivity and shifted norm, and \texttt{T237} the bound on \emph{twice}
+the projected inner product.  The old shifted bound at $1.34I$ also
+follows from \texttt{R336} by the triangle inequality and need not be
+independently assumed.
+
+For $k=11,12$, \texttt{S99v} covers
+$[-.28,.25]\times[.92,1.348]$ and
+$[.25,.45]\times[1.015,1.15]$ in $(L,p)$; \texttt{V245} covers their
+physical complement below $L=1.50$.  Here $L>-1.08$, $p>.35$,
+$p<.96$ when $L\le-.28$, and $p<1.65$ below the tail.
+For $k=13$, the central rectangles are
+$[-.28,.35]\times[.83,1.348]$ and
+$[.35,.50]\times[1.015,1.15]$; \texttt{V243} covers the complement
+through $L=1.30$. In particular \texttt{T235} gives
+$p>.255(1.42)>.362$, the lower endpoint of the complementary
+program. Here $L>-1.041$ and $p<1.572$, with $p<.95$ for
+$L\le-.28$.
+Every edge overlaps.  The tail proofs include both sides of $p=1$ and
+the closed compactification $1/L=0$.
+The tapers are continuous and Lipschitz.  Their derivative joins carry
+no measure: $\nabla L=0$ almost everywhere on a level set.  Local
+completion parameters are never differentiated.
+These estimates give the required nonnegative lower bound throughout,
+contradicting the strict bound on its mean.
+\end{proof}
+
+\subsection{The intervening excess intervals}\label{lk-middle}
+
+\begin{lemma}[Joint comparison]\label{lk-joint}
+There is no contact in any of the following ranges:
+\[
+ \begin{array}{ll}
+ k=9,10 &d=k+3,\\
+ k=11,12& k+3\le d\le23,\\
+ k=13&16\le d\le24 .
+ \end{array}
+\]
+\end{lemma}
+\begin{proof}
+Here the exterior calculation supplies a lower bound on
+$L_{\rm c}$ in a range where discarding it would lose the sign.
+In the notation of \texttt{V239} the residual after the two
+projections is nonpositive. The correction of
+Section~\ref{supp-trace} applies to every such projection.
+For \texttt{R229--230} and \texttt{R232--233} the signs for
+$\epsilon,k,-H_1,-V_1-abH_1$ permit the eliminations, and
+$E_3>0$, $f_0,f_2>0$, $4f_0f_2-f_1^2>0$ control the remaining
+inverse moment by a positive quadratic. These names refer to
+local coefficients, with $k$ here the multiplier in the programs.
+The contradiction reduces to
+\[
+ D_*D_2+L_{\rm c}L_2>0
+\]
+against the nonpositive upper bound.  Each of these four programs
+checks $L_2>0$.  At $k=13$, $n=17$,
+\texttt{G281} gives $D_*>.079$ and $L_{\rm c}>.26D_*$ if
+$a\le.2519$.  \texttt{R229} treats the closed intervals
+$[.251,.2519]$, $[.2519,.255]$, $[.255,.269]$, using that lower support
+only on the first.  Its gap is $.682$.  The current Codazzi
+\texttt{R227} is used with both multiplier derivatives and its trace
+remainder; the change from angular coefficient $5$ to $4.98$ is a trade
+of proved prices, not differentiation of a new multiplier.
+
+For $k=13$, $n=18\!:\!25$, \texttt{G282} gives
+\[
+ x_{\rm ref}-a<.11489D_*+.19710L_{\rm c},\qquad
+ D_*>.104,\qquad
+ L_{\rm c}\ge .385(.104)\frac{.139-D_*}{.035}\quad(D_*\le.139).
+\]
+To see the source of the lower support, let $l$ be the lower
+pressure bound, $d_0$ the least tangent dimension and
+$\alpha(D)$ the positive root of $d_0\alpha^2+l\alpha=1+D$.
+Then $a\le\alpha(D_*)$. If $x_{\rm ref}>x_-$ and
+$x_{\rm ref}-a<eD_*+fL_{\rm c}$, $f>0$, then
+\[
+ L_{\rm c}>[x_--\alpha(D_*)-eD_*]/f.
+\]
+For $d_0=17$ the right side exceeds $.390D_*$ at $.104$, is
+positive at $.139$ and has derivative below $-1.159$ up to
+$.139$. This proves both claims using the upper bound
+$L_{\rm c}<.390D_*$ of \texttt{G282}. The argument in
+\texttt{R232} below is identical with $d_0=k+4$.
+In \texttt{R230}, $D_*D_2(D_*)$ is affine and $L_2$ decreases with
+$D_*$.  Freeze the latter at $.145$.  Positivity at $.104$ with the
+displayed support and at $.139$ without support proves the intervening
+segment; monotonicity covers $[.139,.145]$, followed by the second
+comparison on $[.145,.358]$.  The smaller excess forces $d\le18$
+before the gap $.670$ is used; the larger range uses $.630$ for $d\le24$.
+\texttt{G283}'s moving-coordinate contraction is an alternative to the
+degree-$41$ varying-moment test in \texttt{G282}, not a second exterior
+credit.
+
+For $k=11,12$, \texttt{R231} supplies the normal-pencil bound and
+\texttt{G284--285} give, in the order $k=12,11$,
+\[
+ x_{\rm ref}-a<.1195D_*+.223L_{\rm c},\qquad
+ x_{\rm ref}-a<.1239D_*+.251L_{\rm c}.
+\]
+For $k+4\le d\le23$, \texttt{R232} first gives
+$D_*>D_0$, then the lower support
+\[
+ L_{\rm c}\ge e_0D_0\frac{D_m-D_*}{D_m-D_0},\qquad
+ (D_0,D_m,e_0)=(.1086,.148,.382), (.1115,.159,.410).
+\]
+The same affine argument closes the short-excess regime.  The next
+regime begins at $.15$ or $.16$ and ends at $.24$; the third extends to
+$.485$ or $.543$.  The short regime forces $d\le17$ before the improved
+gap $.676$ is invoked; the others use $.636$ for $d\le23$.
+
+At the exceptional rank $d=k+3$, \texttt{R233} uses the two
+closed intervals $[.125,.146]$ and $[.146,.24]$.  It keeps $D_*=(k+3)a^2+ab-1$ in \emph{all three}
+coupled coefficients on both intervals. For $D_*\ge.24$ use \texttt{R232} III,
+whose dimension assumption at this step is just $d\le23$.
+For $D_*\le.125$, \texttt{T238}/\texttt{V245a} use the unchanged
+moving field of Section~\ref{lk-frame}.  The exterior floors
+$.08428,.08682$ place the actual excess inside the certified
+$[.084,.140]$ window.  The centering floor is $1.959$, not $1.96$.
+In \texttt{T238}'s shifted-matrix calculation the coefficient of the
+mean-shape term changes sign, so its \emph{upper} bound must replace
+the lower bound used by the older shifted estimate.
+
+At $k=9,10$, $d=k+3$, \texttt{R234} supplies the initial
+covariance and operator bounds.  In each row below \texttt{R332}
+excludes the first interval, \texttt{G286} and \texttt{G287} the
+next two, and \texttt{R236} the final three.
+\[
+\begin{array}{c|l}
+9&a\le.289, [.289,.291], [.291,.29215],\\
+ & [.29215,.296], [.296,.302], [.302,.33289],\\
+10&a\le.279, [.279,.280], [.280,.2807],\\
+ & [.2807,.284], [.284,.29], [.29,.31588].
+\end{array}
+\]
+The first and fourth rows of \texttt{R236}'s final table retain both
+derivative corrections and the trace price in \texttt{R235}.
+The angular tail in \texttt{G288} is paid by the \emph{same} signed
+support covariance; the small angular price is not valid in isolation
+on the unbounded tail.  The replacement of $-V_1>0$ by
+$-V_1-abH_1>0$ uses the convexity identity of \texttt{T231}.  In detail, write
+$P=au-1$, $v=\E P^2$, $h=\E LP$, where $L$ is the centered
+radius variable in \eqref{lk-radial-variables}. Then
+\[
+ h-abv=\tfrac12\E\nabla L\cdot\nabla P
+       =a^3\E[(\Pi y)^\top A(\Pi y)]\ge0.
+\]
+For the first two earliest-knot intervals above the \texttt{R332}
+cutoff, \texttt{G286--287} check the two endpoint signs
+$\mathrm{gap}>0$ and
+$\mathrm{gap}+D_* e L_2>0$ when $0\le L_{\rm c}/D_*\le e$.
+For \texttt{R236} use $D_2>0$ and $D_2+eL_2>0$ over the
+corresponding intervals, with its separate inverse moment test.
+The upper bound $e$ comes from \texttt{R234} in every case.
+This covers the last two rows of the count table.
+\end{proof}
+
+\subsection{Exact verification and scope of the conclusion}\label{lk-arithmetic}
+
+The finite checks concern coefficients after the analytic reductions,
+not samples of surfaces.  Positive denominators are established before
+clearing them.  Tensor Bernstein controls prove signs on entire closed
+rectangles; the moving-frame interval verifiers enclose each operation
+and bisect until the requisite quadratic forms are nonnegative.
+Printed numerator controls divided by a denominator's origin value are
+\emph{sign margins}, not uniform lower bounds for the rational function.
+The moment scripts that merely print constants were compared with their
+consumer thresholds; exit status alone was not used as evidence.
+
+The independent replays supply the central/tail checks and all
+complementary sectors.  For $k=13$ these include $274$ central cells
+and $13{,}358$ terminal rectangles in the corrected \texttt{V243}
+complement, including empty rectangles; for $k=11,12$, $545$
+central cells, $62{,}477$ complementary leaves, and the fourth-rank
+checks ($156$ central cells and $9{,}614$ complementary leaves).
+For $k=9,10$, the counts are $939$ central cells, $25$ tail rectangles,
+$7{,}105$ middle leaves and $6{,}185/1{,}193$ adjoining/high-support
+leaves.  The corrected negative and low-support certificates cover all
+$38$ and $50$ base rectangles, respectively; their warm-start replay
+uses $20{,}809$ and $26{,}088$ leaves.  Changing the order of candidate
+auxiliary witnesses changes no acceptance inequality or physical domain.
+
+There is a necessary implementation correction.  In
+\texttt{V243}, \texttt{V245/V245a}, \texttt{S99ya}, \texttt{V247}, and
+\texttt{T239/T239a}, the expression
+\texttt{max(0,...)/2} can return a Python float on its zero branch.
+The corrected certificates use rational zero and division and require
+exact rational or integer acceptance values; their full replays pass.
+A separate portability repair parses decimal strings through an exact
+rational before conversion to the installed \texttt{QQ} backend in
+\texttt{R229--233}, \texttt{R236}, \texttt{S99w}, and
+\texttt{G286--287}.  It changes no coefficient.
+
+The following paths are relative to \texttt{replays/} in the
+accompanying files.  The directory names also index the analytic
+details in \texttt{reports/}. The entries give the principal tests
+and the corrected implementations where names differ. The complete
+lists in the reports include the preliminary moment and spectral
+calculations.
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Directory & Programs or groups of programs\\
+\midrule
+\texttt{ten} & \texttt{R141}, \texttt{B067}, and the two knot tests \texttt{R143}\\
+\texttt{midhigh} & \texttt{independent\_rows.py}, \texttt{R308.py}, \texttt{R311.py}, \texttt{R311a.py}\\
+\texttt{earlyhigh} & \texttt{original/}, \texttt{g270\_repair.py}, \texttt{check\_radial\_logs.py}\\
+\texttt{earlylow} & \texttt{S99u.py}, \texttt{S99w.js}, \texttt{S99w-decimal.py}, \texttt{R329.py}, \texttt{R331.py}\\
+ & \texttt{R332.py}, \texttt{G286-decimal.py}, \texttt{G287-decimal.py}, \texttt{R236-decimal.py}\\
+ & \texttt{S99y.py}, \texttt{S99ya-warm.py}, \texttt{V247-warm.py}, \texttt{V248.py}\\
+ & \texttt{T239a-flint.py}, \texttt{T239-flint.py}\\
+\texttt{midlow} & \texttt{G285.py}, \texttt{R232-portable.py}, \texttt{R233-portable.py}, \texttt{T238.py}\\
+ & \texttt{S99v.py}, \texttt{V245-exact.py}, \texttt{V245a-exact.py}\\
+\texttt{mid13} & \texttt{G280.py}, \texttt{G281.py}, \texttt{G282.py}, \texttt{R229-portable.py}, \texttt{R230-portable.py}\\
+ & \texttt{S99t.py}, \texttt{V243-exact-flint-cached.py}\\
+\bottomrule
+\end{tabular}
+\end{center}
+Use \texttt{earlylow/V246.md} and \texttt{earlylow/V246a.md} for the
+bilinear identities and their scaled version.
+The note \texttt{S80} is contained in \texttt{src/S091-LOEWNER-}\allowbreak
+\texttt{SCALAR-REDUCTION-FOR-ANGULAR-TENSOR.md}.
+  \texttt{S98zzzb} is the
+\texttt{WORKING-CENTERED-FRAME-SCALAR-REDUCTION} file,
+\texttt{S98zzzc} the \texttt{SIGNED-CENTERING-N18} file, and
+\texttt{V197} the \texttt{N21-POLAR-SCHUR} file.  Rank-ten uses
+\texttt{R143-rank-ten-knot-directed-replay.py}, not the unrelated
+centered-Hessian \texttt{R143}.  The current Rank-series
+\texttt{R216}, \texttt{R227}, \texttt{R229--230} and \texttt{R235}
+are not their older high-pressure or \texttt{-h20} namesakes.
+
+Consequently the proof modules, with the stated repairs and shared
+analytic hypotheses, exclude every pair in \eqref{lk-bands}.
+This is the local contact conclusion needed by the main assembly.
+It supplies neither the global dimension cap nor an equality
+classification, and it makes no formal-verification claim.

@@ -1,0 +1,8 @@
+START V075-chi7-rank-9-independent.js
+END {'file': 'V075-chi7-rank-9-independent.js', 'exit': 0, 'seconds': 213.39678835868835, 'cpu': 24.822457}
+START gmp-V076-chi7-rank-10-replay.py
+END {'file': 'gmp-V076-chi7-rank-10-replay.py', 'exit': 0, 'seconds': 648.0202491283417, 'cpu': 93.446551}
+START gmp-S094-chi7-ranks-11-13-replay.py
+END {'file': 'gmp-S094-chi7-ranks-11-13-replay.py', 'exit': 0, 'seconds': 200.14545392990112, 'cpu': 160.17479399999996}
+START fast96.py
+END {'file': 'fast96.py', 'exit': 0, 'seconds': 190.73138523101807, 'cpu': 180.286671}

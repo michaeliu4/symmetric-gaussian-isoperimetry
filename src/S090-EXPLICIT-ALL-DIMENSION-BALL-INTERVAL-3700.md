@@ -1,0 +1,20 @@
+# S090. Ball cylinders minimize through smaller-side mass 0.370 in every dimension at least three
+
+Use notation of [S087](S087-EXPLICIT-ALL-DIMENSION-BALL-INTERVAL-3620.md): \(m\) is the larger Gaussian side, \(c=\tau_{23}=0.646213726671989\ldots\) the exact disk/ball knot, and \(j_3\) the rank-three ball-cylinder perimeter. In every prescribed finite dimension \(N\ge3\), the symmetric Gaussian profile is exactly \(j_3(m)\) for \(.630\le m\le c\). For \(.630\le m<c\) the only minimizing sets are centered round rank-three ball cylinders up to rotation, null sets, and complement if using the smaller-side convention. At \(m=c\) exactly the disk and rank-three ball cylinders tie. In smaller-side mass this proves the ball branch just beyond \(1-c\simeq35.3786\%\) through **37.0%**. No ball-cylinder result is asserted for ambient dimension two.
+
+## Why the rank argument extends
+
+S087 already proves the interval from \(m=.638\) to \(c\). If \(I_\infty<j_3\) anywhere on \([.630,.638)\), its last strict deficit \(m_*\) has \(.630<m_*\le .638\), and \(I_\infty=j_3\) at \(m_*\) and immediately above it. Apply exactly the [bounded-rank compactness and pressure step](G074-RANK-THREE-BALL-ARC-CONTACT-APERTURE.md) of S087 at \(m_*\). The limiting finite-dimensional factor has \(P=j_3(m_*)\), pressure \(0<b\le b_3(m_*)\), is compact convex smooth and ordinarily even-volume-stable, and may be padded with a free line because it is a dimension-free winner. Rank at most two is impossible, and any rank-three contact must be round by [S059](S059-REAL-EFFECTIVE-RANK-RADIAL-TRANSFER.md).
+
+- Rank four is excluded by [V059](V059-RANK-FOUR-BALL-CONTACTS-AT-0628.md) on this interval.
+- Ranks 5–7 are now excluded there by [T094](T094-BALL-ARC-CONTACTS-RANKS-FIVE-TO-SEVEN-AT-0630.md).
+- Ranks 8–9 are now excluded there by [S089](S089-BALL-ARC-CONTACTS-RANKS-EIGHT-NINE-AT-0630.md).
+- Rank 10 is excluded throughout the prospective arc by [S083](S083-BALL-ARC-RANKS-11-14-AND-RANK-10-OUTER-STRIPS.md) and [G077](G077-RANK-TEN-MIDDLE-PRESSURE-BALL-ARC-EXCLUSION.md) combined; ranks 11–16 by S083 and [G076](G076-BALL-ARC-CONTACT-EXCLUSION-RANKS-15-16.md), and ranks at least 17 by G074.
+
+The remaining rank-three round contact has squared radius strictly between 2 and 4. [S051](S051-QUADRATIC-LOCAL-STABILITY-OF-CYLINDERS.md), in the one fixed padded dimension of the convergent sequence, contradicts the approaching strict deficits. This proves the exact dimension-free profile in the new interval; it is attained in every \(N\ge3\). Any prescribed-dimensional equality case is then a dimension-free equality case, so repeat the pressure and rank argument into the exact right side to get uniqueness, including \(m=.630\). The upper tie was already handled in S080/S087.
+
+## Scope and checks
+
+The extension uses new geometric contact estimates: angular covariance of the radial law and the mixed curvature/support divergence, including an additional signed radial–normal tilt. The proof includes independently replayed finite scalar sign tables; it is not an enumeration of bodies, an arithmetic-free proof, or an externally refereed result. T094's fourteen pressure rows and S089's six rows have separately archived scripts and exact outputs; both use the same geometric contact aperture, checked at .630. No projective classification, Chen preprint, or width comparison enters.
+
+The remaining prospective rank-three arc is \(m\in[\tau_{34},.630)\), with \(\tau_{34}=.617634846697151\ldots\). [V061](V061-RANK-FOUR-LOWER-BALL-ARC-SIGN-CERTIFICATE.md) excludes nonround rank four and preserves the possible round tie at the lower endpoint. Higher-rank contacts 5–9 remain to be excluded on the remainder, except that [V062](V062-RANK-FIVE-BALL-CONTACTS-AT-0628.md) excludes rank five for \(m\ge .628\). Thus on \([.628,.630)\) the open ranks are 6–9, and on \([\tau_{34},.628)\) they are 5–9. Finishing this arc alone would not settle higher cylinder branches or the full fixed-dimensional problem, especially near half.

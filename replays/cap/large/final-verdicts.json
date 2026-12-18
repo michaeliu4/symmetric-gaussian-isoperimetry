@@ -1,0 +1,50 @@
+{
+  "R202-low.out": {
+    "successful_rows": 167,
+    "all_first_five_match": true,
+    "aggregate": [
+      47051601,
+      12282139,
+      11243745,
+      34
+    ]
+  },
+  "R202.out": {
+    "successful_rows": 99,
+    "all_first_five_match": true,
+    "aggregate": [
+      12954341,
+      5280363,
+      1196857,
+      37
+    ]
+  },
+  "T208": {
+    "rows": 12,
+    "visits": 2856,
+    "max_depth": 8,
+    "checked_copy_counts_match": true
+  },
+  "T209": {
+    "rows": 18,
+    "visits": 2634,
+    "max_depth": 9,
+    "checked_copy_counts_match": true
+  },
+  "T210": {
+    "rows": 12,
+    "visits": 72792,
+    "max_depth": 16,
+    "checked_copy_counts_match": true
+  },
+  "B197-corrected-dual": {
+    "signs": 28,
+    "least_displayed_margin": 0.1728210332197531,
+    "one_factor_diff_only": true
+  },
+  "B199-corrected-dual": {
+    "signs": 28,
+    "least_displayed_margin": 0.08423578108730079,
+    "one_factor_diff_only": true
+  }
+}

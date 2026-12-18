@@ -1,0 +1,6 @@
+Collecting python-flint
+  Downloading python_flint-0.9.0-cp310-abi3-macosx_11_0_arm64.whl.metadata (23 kB)
+Downloading python_flint-0.9.0-cp310-abi3-macosx_11_0_arm64.whl (7.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.9/7.9 MB 13.1 MB/s  0:00:00
+Installing collected packages: python-flint
+Successfully installed python-flint-0.9.0

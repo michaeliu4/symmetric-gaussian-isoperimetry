@@ -1,0 +1,12 @@
+angular 2 1611/1000 all minors above 2706909/2000000
+angular 16/5 21/10 all minors above 19207051/10000000
+angular 9 559/100 all minors above 2792717/500000
+four knots: CDF, crossing, pressure and reciprocal-radius bounds proved
+iteration 1 upper (L,T,mu,c) 2068441/5000000 1559469/5000000 2095661/5000000 151369/156250 lower g 957321/2000000
+iteration 2 upper (L,T,mu,c) 2786309/10000000 2181303/10000000 385827/1000000 8287597/10000000 lower g 2408461/5000000
+iteration 3 upper (L,T,mu,c) 74277/400000 1486267/10000000 1852453/5000000 1410659/2000000 lower g 241671/500000
+16/17: spectral, relative-tail, tilt, covariance and ratio checks passed
+kernel: scalar concavity, transformed density, tangent, Jensen bounds passed
+terminal 25083/100000 minima rounded down in millionths: 1068238 88766 666
+terminal 2591/10000 minima rounded down in millionths: 856696 137157 3421
+terminal 267/1000 minima rounded down in millionths: 790854 192341 14781

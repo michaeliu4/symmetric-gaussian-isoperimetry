@@ -1,0 +1,3 @@
+Source: T256a.md
+Git blob SHA: 3805267fef8dba672a221b6b3fe920d5e67c2437
+Retrieved 2026-12-17 for independent pressure audit.

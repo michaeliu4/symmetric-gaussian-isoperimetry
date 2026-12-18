@@ -1,0 +1,56 @@
+PASS aperture, error factors, powers, seed padding, R202 sectors, job counts
+PASS argument extraction, original hashes and regenerated sources
+{
+ "complete": false,
+ "totals": {
+  "jobs": 435,
+  "affine_visits": 79340803,
+  "positive": 21701675,
+  "empty": 17968944,
+  "psd_passes": 291404889
+ },
+ "deepest_affine_leaf": 34,
+ "minima": {
+  "det": {
+   "value": 8.487368888068472e-17,
+   "hex": "0x1.87692a7933fffp-54",
+   "id": "R202:1"
+  },
+  "c": {
+   "value": 1.0046889143255931e-05,
+   "hex": "0x1.511e1edf399a6p-17",
+   "id": "R202:1"
+  }
+ }
+}
+Linux only [('R201', 196), ('R202', 1), ('R202-low', 133), ('T201c', 105)]
+Outside the Linux prefix 1422 [('B201-seam', 8), ('B203-seam', 14), ('R196', 104), ('R197', 52), ('R198', 216), ('R199', 162), ('R200', 504), ('R202', 98), ('R202-low', 34), ('T192', 3), ('T193', 2), ('T194', 1), ('T195', 6), ('T197', 8), ('T198', 4), ('T199', 23), ('T199b', 1), ('T200', 42), ('T203', 1), ('T204', 26), ('T205', 1), ('T206', 112)]
+Mac only 1422 [('B201-seam', 8), ('B203-seam', 14), ('R196', 104), ('R197', 52), ('R198', 216), ('R199', 162), ('R200', 504), ('R202', 98), ('R202-low', 34), ('T192', 3), ('T193', 2), ('T194', 1), ('T195', 6), ('T197', 8), ('T198', 4), ('T199', 23), ('T199b', 1), ('T200', 42), ('T203', 1), ('T204', 26), ('T205', 1), ('T206', 112)]
+PASS aperture, error factors, powers, seed padding, R202 sectors, job counts
+PASS argument extraction, original hashes and regenerated sources
+{
+ "complete": true,
+ "totals": {
+  "jobs": 1857,
+  "affine_visits": 175731715,
+  "positive": 53835154,
+  "empty": 34031631,
+  "psd_passes": 793661688,
+  "grid_rows": 108,
+  "grid_visits": 1536874
+ },
+ "deepest_affine_leaf": 42,
+ "minima": {
+  "det": {
+   "value": 6.0719763038498704e-18,
+   "hex": "0x1.c00863b820b7fp-58",
+   "id": "LARGE16:T204.out:13"
+  },
+  "c": {
+   "value": 2.8485112025262333e-08,
+   "hex": "0x1.e95ed8f9c3d7bp-26",
+   "id": "LARGE16:T204.out:17"
+  }
+ }
+}
+PASS complete ledger, 435 Linux plus 1422 Mac

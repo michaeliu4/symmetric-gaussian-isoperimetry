@@ -1,0 +1,8 @@
+§8.4 passed all eight radius, CDF-margin and density brackets.
+C.1 verified crossing bracket and bounds, k = 8
+C.1 verified crossing bracket and bounds, k = 9
+C.1 verified crossing bracket and bounds, k = 10
+C.1 verified crossing bracket and bounds, k = 11
+C.1 verified crossing bracket and bounds, k = 12
+C.1 verified crossing bracket and bounds, k = 17
+C.1 contact counts conditional on reduction and rank bound: 284 total, 32 excluded here, 252 outside this check.

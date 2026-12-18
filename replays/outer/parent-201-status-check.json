@@ -1,0 +1,87 @@
+[
+  {
+    "script": "V81A-chi8-ranks-15-18-replay.py",
+    "rows": 21,
+    "stamps_match": true
+  },
+  {
+    "script": "V81B-chi8-ranks-19-20-replay.py",
+    "rows": 18,
+    "stamps_match": true
+  },
+  {
+    "script": "V82A-chi8-rank-21-replay.py",
+    "rows": 10,
+    "stamps_match": true
+  },
+  {
+    "script": "V82B-chi8-replay.py",
+    "rows": 11,
+    "stamps_match": true
+  },
+  {
+    "script": "V82R23-chi8-replay.py",
+    "rows": 11,
+    "stamps_match": true
+  },
+  {
+    "script": "V82R24-chi8-replay.py",
+    "rows": 12,
+    "stamps_match": true
+  },
+  {
+    "script": "V82R25-chi8-replay.py",
+    "rows": 14,
+    "stamps_match": true
+  },
+  {
+    "script": "G107-chi8-ranks-44-47-replay.py",
+    "rows": 4,
+    "stamps_match": true
+  },
+  {
+    "script": "G108-chi8-ranks-39-43-replay.py",
+    "rows": 12,
+    "stamps_match": true
+  },
+  {
+    "script": "G109-chi8-ranks-35-38-replay.py",
+    "rows": 19,
+    "stamps_match": true
+  },
+  {
+    "script": "G110-chi8-rank-34-replay.py",
+    "rows": 7,
+    "stamps_match": true
+  },
+  {
+    "script": "G113A-chi8-rank-33-replay.py",
+    "rows": 4,
+    "stamps_match": true
+  },
+  {
+    "script": "G113B-chi8-rank-33-replay.py",
+    "rows": 3,
+    "stamps_match": true
+  },
+  {
+    "script": "G115-chi8-26-32-upper-replay.py",
+    "rows": 12,
+    "stamps_match": true
+  },
+  {
+    "script": "G116A-chi8-replay.py",
+    "rows": 13,
+    "stamps_match": true
+  },
+  {
+    "script": "G116B-chi8-replay.py",
+    "rows": 18,
+    "stamps_match": true
+  },
+  {
+    "script": "G116C-chi8-replay.py",
+    "rows": 12,
+    "stamps_match": true
+  }
+]

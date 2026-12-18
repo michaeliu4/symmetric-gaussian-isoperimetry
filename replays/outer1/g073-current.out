@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "replays/outer1/independent_g073.py", line 106, in <module>
+    if kind=='disc':mins[1]=min(mins[1],bern(disc,lo,hi))
+                                        ^^^^^^^^^^^^^^^^
+  File "replays/outer1/independent_g073.py", line 68, in bern
+    aa=[sum((p.a[j]*comb(j,k)*lo**(j-k)*span**k for j in range(k,len(p.a))),I()) for k in range(len(p.a))]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "replays/outer1/independent_g073.py", line 68, in <genexpr>
+    aa=[sum((p.a[j]*comb(j,k)*lo**(j-k)*span**k for j in range(k,len(p.a))),I()) for k in range(len(p.a))]
+                                        ~~~~^^~
+  File "replays/outer1/independent_g073.py", line 37, in __pow__
+    for _ in range(n):out=out*a
+                          ~~~^~
+  File "replays/outer1/independent_g073.py", line 28, in __mul__
+    b=I(b);s=[a.lo*b.lo,a.lo*b.hi,a.hi*b.lo,a.hi*b.hi];return I.raw(min(s)//S,ceildiv(max(s),S))
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "replays/outer1/independent_g073.py", line 18, in raw
+    o=I();o.lo=a;o.hi=b;return o
+      ^^^
+  File "replays/outer1/independent_g073.py", line 15, in __init__
+    f=Fraction(str(a if b is None else b));self.hi=ceildiv(f.numerator*S,f.denominator)
+                                                                         ^^^^^^^^^^^^^
+  File "python3.12/fractions.py", line 401, in denominator
+    @property
+
+KeyboardInterrupt

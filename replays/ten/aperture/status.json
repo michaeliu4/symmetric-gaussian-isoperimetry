@@ -1,0 +1,27 @@
+[
+  {
+    "file": "independent_apertures.py",
+    "exit": 1,
+    "seconds": 600.8314852920012
+  },
+  {
+    "file": "support-all-strict.js",
+    "exit": 0,
+    "seconds": 17.300740916001814
+  },
+  {
+    "file": "G076-independent.py",
+    "exit": 0,
+    "seconds": 26.59186425000007
+  },
+  {
+    "file": "S081-independent.py",
+    "exit": 0,
+    "seconds": 8.580563583000185
+  },
+  {
+    "file": "S081-S082-S084-independent.py",
+    "exit": 0,
+    "seconds": 830.2467149590011
+  }
+]

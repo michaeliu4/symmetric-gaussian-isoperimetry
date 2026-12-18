@@ -1,0 +1,37 @@
+[
+  {
+    "tag": "s076",
+    "exit": 0,
+    "seconds": 49.4
+  },
+  {
+    "tag": "g073",
+    "exit": -2,
+    "seconds": 295.1
+  },
+  {
+    "tag": "v057",
+    "exit": 1,
+    "seconds": 29.62
+  },
+  {
+    "tag": "t072",
+    "exit": 0,
+    "seconds": 13.74
+  },
+  {
+    "tag": "g054-s056",
+    "exit": 0,
+    "seconds": 61.16
+  },
+  {
+    "tag": "r060",
+    "exit": 0,
+    "seconds": 44.38
+  },
+  {
+    "tag": "r061",
+    "exit": 0,
+    "seconds": 1253.5
+  }
+]

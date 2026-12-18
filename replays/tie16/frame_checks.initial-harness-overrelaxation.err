@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "replays/tie16/frame_checks.py", line 88, in <module>
+    C,fourth=moment(w,p);lt(tag+' position fourth',fourth,Fmax);lt(tag+' Delta coefficient',(3*q(Fmax)).root(4)*q(q0).root(),c)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "replays/tie16/frame_checks.py", line 48, in lt
+    a,b=q(a),q(b);assert a.h<b.l,(name,a,b,float(a.h),float(b.l));checks.append((name,str(b.l-a.h)))
+                         ^^^^^^^
+AssertionError: ('V194 position fourth', <__main__.I object at 0x107bd4c80>, <__main__.I object at 0x110801790>, 6.6355769473434005, 6.635)

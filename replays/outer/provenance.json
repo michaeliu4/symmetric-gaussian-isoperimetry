@@ -1,0 +1,434 @@
+[
+  {
+    "name": "S053-054-WIDTH-INDEPENDENT-SLAB-INTERVAL.md",
+    "sha": "8aa63dc28589db0811e02040cc6000b7124e2738",
+    "url": "S053-054-WIDTH-INDEPENDENT-SLAB-INTERVAL.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "S051-QUADRATIC-LOCAL-STABILITY-OF-CYLINDERS.md",
+    "sha": "68fe106fafdd79333128734befa37a798204e1f0",
+    "url": "S051-QUADRATIC-LOCAL-STABILITY-OF-CYLINDERS.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V82B-chi8-replay.py",
+    "sha": "c52b1afb3e6d376905abda93a6c997cb11b7879d",
+    "url": "V82B-chi8-replay.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "RANK-R130-pressure-cap-check.js",
+    "sha": "1e8b72d9e8f4a0e2f7a0d9cb58f56bdf23a495a2",
+    "url": "RANK-R130-pressure-cap-check.js",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V074-CHI7-RANK-EIGHT-AND-EXACT-KNOT.md",
+    "sha": "2e753bee57659161a2e067351d67bb814bf5eebe",
+    "url": "V074-CHI7-RANK-EIGHT-AND-EXACT-KNOT.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G116C-chi8-replay.py",
+    "sha": "45349788226245e406f6ac31b2861c8458165cb2",
+    "url": "G116C-chi8-replay.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V078-CHI8-RANK-TEN-CONTACT-EXCLUSION.md",
+    "sha": "5d0fc1859973e13c5fd4139e4f286b06e8b2eec8",
+    "url": "V078-CHI8-RANK-TEN-CONTACT-EXCLUSION.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "R103-104-CHI5-NECESSARY-APERTURE.md",
+    "sha": "2b9d9b40159ed712b59741caf292398474a9cb62",
+    "url": "R103-104-CHI5-NECESSARY-APERTURE.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G108-chi8-exact-aperture-preflight.py",
+    "sha": "022375cb55b74a8236e15b1856ce54f6365c07e0",
+    "url": "G108-chi8-exact-aperture-preflight.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G116-CHI8-LOWER-PRESSURE-RANKS-26-32.md",
+    "sha": "412e6b7cd44d6258b8d06d8a628b99a38048e9c0",
+    "url": "G116-CHI8-LOWER-PRESSURE-RANKS-26-32.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G115-CHI8-UPPER-PRESSURE-RANKS-26-32.md",
+    "sha": "decfc6f415d825c16f845227748e8da26becdc9f",
+    "url": "G115-CHI8-UPPER-PRESSURE-RANKS-26-32.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "S059-REAL-EFFECTIVE-RANK-RADIAL-TRANSFER.md",
+    "sha": "b736ac22d9ecfcfe087054c25d71ec5828ad1e5f",
+    "url": "S059-REAL-EFFECTIVE-RANK-RADIAL-TRANSFER.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "RANK-R121-123a-chi8-aperture-replay.js",
+    "sha": "c4eb005ca79f990efe00c90a0ffb779a7a8f1c31",
+    "url": "RANK-R121-123a-chi8-aperture-replay.js",
+    "ref": "base-edition"
+  },
+  {
+    "name": "RANK-R129D-support-verify.js",
+    "sha": "deb47b4a01a7f205c3c988528da882b61307a9d2",
+    "url": "RANK-R129D-support-verify.js",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G108-chi8-ranks-39-43-replay.py",
+    "sha": "d58896ecb41376b0a9eaae7b8929f1c2ed9c4655",
+    "url": "G108-chi8-ranks-39-43-replay.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V82B-chi8-22-to-25-input-preflight.py",
+    "sha": "075c9dbe1bec48c2d6c22142f67aea5b4d473fd4",
+    "url": "V82B-chi8-22-to-25-input-preflight.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G116B-chi8-replay.py",
+    "sha": "463149f65cdb77105b5eaaddbf72cccfc8e77540",
+    "url": "G116B-chi8-replay.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V82-chi8-rank-21-input-preflight.py",
+    "sha": "80d93ad21d7f49e668676345eda7c2fdfcd3d27a",
+    "url": "V82-chi8-rank-21-input-preflight.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V81B-chi8-ranks-19-20-replay.py",
+    "sha": "dc8f2bfb1035ace548090a1000ad67b671771302",
+    "url": "V81B-chi8-ranks-19-20-replay.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G112-LOW-SUPPORT-GEOMETRIC-MEAN-PREMIUM.md",
+    "sha": "f5ace9f785ae1dea7488222b64abb323bfb4a0af",
+    "url": "G112-LOW-SUPPORT-GEOMETRIC-MEAN-PREMIUM.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V072-CHI6-RANK-SEVEN-AND-EXACT-KNOT.md",
+    "sha": "f8f6f9882b4d99ce339f42e7f6e8ce0e37aed14e",
+    "url": "V072-CHI6-RANK-SEVEN-AND-EXACT-KNOT.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V81C-chi8-exact-spectral-endpoints.py",
+    "sha": "44e2f3c864661c8e83882ff3e56d4fc06dd02697",
+    "url": "V81C-chi8-exact-spectral-endpoints.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "RANK-R129C-TIGHTER-SUPPORT-RANKS-26-34.md",
+    "sha": "e23b159b1d5717ebe9933f1bf8f6a46602943c36",
+    "url": "RANK-R129C-TIGHTER-SUPPORT-RANKS-26-34.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G110-chi8-rank-34-replay.py",
+    "sha": "e711bf93bd61211733b7d6aa3ed9be524d0aa95f",
+    "url": "G110-chi8-rank-34-replay.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "RANK-R130-EXTERIOR-MEAN-CURVATURE-AND-SUPPORT-CAPS.md",
+    "sha": "aeb30e34ef9070028d1ff9e42629f1fe99df828c",
+    "url": "RANK-R130-EXTERIOR-MEAN-CURVATURE-AND-SUPPORT-CAPS.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V076-CHI7-RANK-TEN-SHIFTED-SPECTRAL-VARIANCE.md",
+    "sha": "ab24a65d18cf43b023fb49c800a23911e30be4fd",
+    "url": "V076-CHI7-RANK-TEN-SHIFTED-SPECTRAL-VARIANCE.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G029-OFF-HALF-FINITE-ATTAINMENT.md",
+    "sha": "cf4d51e8bc6edf0e1efce593507e33c90f0055be",
+    "url": "G029-OFF-HALF-FINITE-ATTAINMENT.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G107-CHI8-EXTREME-RANKS-FORTY-FOUR-TO-FORTY-SEVEN.md",
+    "sha": "563f5abcaa7bab82d5aecd9cf9fb25afb8fce230",
+    "url": "G107-CHI8-EXTREME-RANKS-FORTY-FOUR-TO-FORTY-SEVEN.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V077-CHI8-RANK-NINE-AND-EXACT-KNOT.md",
+    "sha": "49be7157a9868d1ee52d8bf17a832fea633d2873",
+    "url": "V077-CHI8-RANK-NINE-AND-EXACT-KNOT.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "T072-rational-audit.js",
+    "sha": "669c098917fcc18b6ca79be5a86b38b9f3e11103",
+    "url": "T072-rational-audit.js",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G109-chi8-ranks-35-38-replay.py",
+    "sha": "fe48fb76abaf967a1d81237b60c04a0fe10efec6",
+    "url": "G109-chi8-ranks-35-38-replay.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G113A-chi8-rank-33-replay.py",
+    "sha": "1994370d40fcdaf7d8a35a63c35180fab5f860e3",
+    "url": "G113A-chi8-rank-33-replay.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V067-CHI4-COMPLETE-RANK-TEN-CONTACT-EXCLUSION.md",
+    "sha": "02b972ace831c307230c30b2bb356d29c19256f9",
+    "url": "V067-CHI4-COMPLETE-RANK-TEN-CONTACT-EXCLUSION.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V071-SUPPORT-DEPENDENT-ANGULAR-TESTS.md",
+    "sha": "516403b71009b0ca0887b0d54ec4059fa583cb9d",
+    "url": "V071-SUPPORT-DEPENDENT-ANGULAR-TESTS.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G110-CHI8-EXCLUDES-RANK-THIRTY-FOUR.md",
+    "sha": "3db7b43973d26b2b147b1eca97ba7799486d6b9e",
+    "url": "G110-CHI8-EXCLUDES-RANK-THIRTY-FOUR.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G107-chi8-ranks-44-47-replay.py",
+    "sha": "cc3bb1d7eb471316cc5ea02468d4aa6c0cc03b0c",
+    "url": "G107-chi8-ranks-44-47-replay.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G116A-chi8-replay.py",
+    "sha": "dc07b7d366cb7d33023022653d00a72d6d8e5497",
+    "url": "G116A-chi8-replay.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G110-chi8-rank-34-input-preflight.py",
+    "sha": "0802bd66964d0ab3716b629ec1757d0841aca5ff",
+    "url": "G110-chi8-rank-34-input-preflight.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G113B-chi8-rank-33-replay.py",
+    "sha": "787f2196c7d1b26490bdf812629384cfa3672373",
+    "url": "G113B-chi8-rank-33-replay.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V82A-chi8-rank-21-replay.py",
+    "sha": "3abae04c0445b2c0c30c11b60ed40077fa702148",
+    "url": "V82A-chi8-rank-21-replay.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G115-chi8-26-32-upper-preflight.py",
+    "sha": "c91ae01f70d62536a186d7f111c078292cda9b90",
+    "url": "G115-chi8-26-32-upper-preflight.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "RANK-R129-129B-exact-support-and-V81-preflight.js",
+    "sha": "ae42b8b6c0229bb7295f9d4295a522e74c1b0d61",
+    "url": "RANK-R129-129B-exact-support-and-V81-preflight.js",
+    "ref": "base-edition"
+  },
+  {
+    "name": "R117-119-CHI7-SUPPORT-AND-CURVATURE-APERTURE.md",
+    "sha": "732e37c726d5816f8f97baa9dd01a49acae47f25",
+    "url": "R117-119-CHI7-SUPPORT-AND-CURVATURE-APERTURE.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "T072-RANK-FOUR-PRESSURE-0848.md",
+    "sha": "8f4bba26c1e68b18654a9c3b36bc3b5aaa7239be",
+    "url": "T072-RANK-FOUR-PRESSURE-0848.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V82R23-chi8-replay.py",
+    "sha": "9958abbc48beb93606d7b2e17d985ad0d2356572",
+    "url": "V82R23-chi8-replay.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "R114-115-CHI6-SHARP-SUPPORT-AND-HAZARD-PRICES.md",
+    "sha": "80509e1a4f28166b48b2cce8738022048ea7f6dd",
+    "url": "R114-115-CHI6-SHARP-SUPPORT-AND-HAZARD-PRICES.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "RANK-R129D-SUPPORT-RANKS-21-25.md",
+    "sha": "99bdab300300b9b989016e3bdef86286b6f43bad",
+    "url": "RANK-R129D-SUPPORT-RANKS-21-25.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "RANK-R129C-short-support-replay.js",
+    "sha": "881ea16b6291c236a34a5a99b09a933b364ac298",
+    "url": "RANK-R129C-short-support-replay.js",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V82R24-chi8-replay.py",
+    "sha": "1342bdb13123881f8c2b5857382659d32e799190",
+    "url": "V82R24-chi8-replay.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G109-chi8-exact-aperture-preflight.py",
+    "sha": "8badacb51491857b331c3859764ea113d117e7fb",
+    "url": "G109-chi8-exact-aperture-preflight.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G113-chi8-rank-33-input-preflight.py",
+    "sha": "332e0e38cd0d72b45f6f0145f965c618680935da",
+    "url": "G113-chi8-rank-33-input-preflight.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G109-CHI8-EXCLUDES-RANKS-THIRTY-FIVE-TO-THIRTY-EIGHT.md",
+    "sha": "bb82c4c76e1a3988376412a0c3fb6aef5f87354c",
+    "url": "G109-CHI8-EXCLUDES-RANKS-THIRTY-FIVE-TO-THIRTY-EIGHT.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V82R25-chi8-replay.py",
+    "sha": "da43c7eccbbd21a94ed16035533c655e13edda06",
+    "url": "V82R25-chi8-replay.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G113-CHI8-EXCLUDES-RANK-THIRTY-THREE.md",
+    "sha": "d158a8cfc2e3f62dc35946a5ea8345a6e7c3576b",
+    "url": "G113-CHI8-EXCLUDES-RANK-THIRTY-THREE.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G115-chi8-26-32-upper-replay.py",
+    "sha": "81c99ea4f5d8ec6078897b7b556a425bd20ef41c",
+    "url": "G115-chi8-26-32-upper-replay.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "RANK-R121-123-CHI8-PROSPECTIVE-APERTURE.md",
+    "sha": "f6741c8784fc4c76b97492907a0e9f3083e5403d",
+    "url": "RANK-R121-123-CHI8-PROSPECTIVE-APERTURE.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V082B-CHI8-EXCLUDES-CONTACT-RANKS-22-TO-25.md",
+    "sha": "f48c3194d938b0fbb63e9c07e2a3d8a9a2c2ad2b",
+    "url": "V082B-CHI8-EXCLUDES-CONTACT-RANKS-22-TO-25.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G108-CHI8-EXCLUDES-RANKS-THIRTY-NINE-TO-FORTY-THREE.md",
+    "sha": "4202549b856a4660c1da2c39207805d417832805",
+    "url": "G108-CHI8-EXCLUDES-RANKS-THIRTY-NINE-TO-FORTY-THREE.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "S097-chi8-ranks-11-14-replay.py",
+    "sha": "0f2a2b64b619502d3a0c75095d27f038961e2b15",
+    "url": "S097-chi8-ranks-11-14-replay.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V082A-CHI8-RANK-21-AUTHOR-CHECKS.md",
+    "sha": "586fd172adfd6381982d8ef987b3492190a63302",
+    "url": "V082A-CHI8-RANK-21-AUTHOR-CHECKS.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "S058-EXACT-SLAB-SWITCH-AND-OPEN-DISK-SIDE.md",
+    "sha": "64ba246202339c6749c0cf2871111ad5828deede",
+    "url": "S058-EXACT-SLAB-SWITCH-AND-OPEN-DISK-SIDE.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V069-CHI4-RANK-SIX-CONTACT-EXCLUSION.md",
+    "sha": "69fcaffda21dcba71d7292978069ce94e5f4b6d8",
+    "url": "V069-CHI4-RANK-SIX-CONTACT-EXCLUSION.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V81A-chi8-ranks-15-18-replay.py",
+    "sha": "a3b11807b98f901ee623516f0a2807378904de35",
+    "url": "V81A-chi8-ranks-15-18-replay.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V075-CHI7-RANK-NINE-SIGNED-TRACE-CREDIT.md",
+    "sha": "5e3c6096a5384ca5a61f8c150c111ceec971c4a7",
+    "url": "V075-CHI7-RANK-NINE-SIGNED-TRACE-CREDIT.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V077-chi8-rank-9-independent.js",
+    "sha": "725dffde63af62dd0684584eeb979a6c28b9e5b8",
+    "url": "V077-chi8-rank-9-independent.js",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G116-chi8-ranks-26-32-lower-preflight.py",
+    "sha": "e276ddce380512ea61a2f18f70cadffa7ebaffbf",
+    "url": "G116-chi8-ranks-26-32-lower-preflight.py",
+    "ref": "base-edition"
+  },
+  {
+    "name": "RANK-R129-129B-TIGHTENED-SHORT-SUPPORT-ROWS.md",
+    "sha": "cae800562a7176edd5071ddd139db663c271c7c5",
+    "url": "RANK-R129-129B-TIGHTENED-SHORT-SUPPORT-ROWS.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "S097-chi8-ranks-11-14-independent.js",
+    "sha": "ff8bf5feb3c0572adc6fc58b44f3ae179d1f31fd",
+    "url": "S097-chi8-ranks-11-14-independent.js",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V078-chi8-rank-10-independent.js",
+    "sha": "25d8b97ce0f960f0386e94eec502e9ef4d311686",
+    "url": "V078-chi8-rank-10-independent.js",
+    "ref": "base-edition"
+  },
+  {
+    "name": "V081-CHI8-EXCLUDES-CONTACT-RANKS-FIFTEEN-THROUGH-TWENTY.md",
+    "sha": "6fbf0c5a789766fabcf9380090c6bf2cb1677db4",
+    "url": "V081-CHI8-EXCLUDES-CONTACT-RANKS-FIFTEEN-THROUGH-TWENTY.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G111-LOGARITHMIC-SUPPORT-VARIANCE-PRICE.md",
+    "sha": "16f1ca78695b22f790203e40dc461022ed70a320",
+    "url": "G111-LOGARITHMIC-SUPPORT-VARIANCE-PRICE.md",
+    "ref": "base-edition"
+  },
+  {
+    "name": "G105-CHI7-FREE-LINE-EXCLUDES-RANKS-FOURTEEN-AND-SIXTEEN.md",
+    "sha": "b0194ce0451bb41e2e207093a61424d7e993aa01",
+    "url": "G105-CHI7-FREE-LINE-EXCLUDES-RANKS-FOURTEEN-AND-SIXTEEN.md",
+    "ref": "base-edition"
+  }
+]

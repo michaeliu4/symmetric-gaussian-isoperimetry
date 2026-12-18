@@ -1,0 +1,30 @@
+{
+  "status": "PASS for assigned k3 and k4 phases relative to shared prerequisites",
+  "completed_owned_queue_jobs": 29,
+  "all_exit_codes_zero": true,
+  "new_final_supplements": [
+    "final_interfaces.py.out",
+    "final_calibrations.py.out"
+  ],
+  "independent_input_report": "../../reports/outer34-aperture.md",
+  "shared_longpole_report": "../../reports/longpole.md",
+  "unresolved_local_gaps": [],
+  "proof_source_corrections": [],
+  "report_sha256": "968fe3522a3394d1c92f49f77da1d7d279cfe758c930052c408b634c5c977c34",
+  "expected_log_line_counts_verified": {
+    "G085-rational-sign-replay.py": 11,
+    "G087-rational-sign-replay.py": 13,
+    "G088-rational-sign-replay.py": 16,
+    "G089-rational-sign-replay.py": 5,
+    "G090-rational-sign-replay.py": 9,
+    "V067-rational-sign-replay.py": 14,
+    "V069-rational-sign-replay.py": 14,
+    "T093-rational-sign-replay.py": 10,
+    "T094-rational-sign-replay.py": 14,
+    "T095-rational-sign-replay.py": 18,
+    "S097-chi4-ranks-seven-nine-replay.py": 24,
+    "S083-rational-sign-replay-1.js": 10,
+    "G077-rational-sign-replay-1.js": 15,
+    "S089-rational-sign-replay-1.js": 9
+  }
+}

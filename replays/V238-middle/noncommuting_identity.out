@@ -1,0 +1,3 @@
+Noncommuting algebraic example: printed minus actual = 112/1005
+This example checks the identity, not realization by a Gaussian minimizer.
+Exact normalized loss identity and C0 decomposition PASS

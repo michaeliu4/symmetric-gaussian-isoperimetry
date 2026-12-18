@@ -1,0 +1,210 @@
+{
+  "scope": "11 effective-dimension pairs, conditional on shared analytic foundations",
+  "environment": {
+    "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:22:19) [Clang 14.0.6 ]",
+    "executable": "python3",
+    "sympy": "1.14.0",
+    "python_flint": "0.9.0",
+    "numpy": "1.26.2"
+  },
+  "successful_jobs": 28,
+  "records": [
+    {
+      "script": "R333.py",
+      "sha256": "8db6223e94032e84773321d4df11dc6e08e2e6fa0bc93124f1f8db164d8acde4",
+      "log": "R333.py.log",
+      "log_sha256": "71006dfc6960f3b7a6327d5ab435d29380548d6b49e4413cd24c2ccd1f9b7cac",
+      "result": "PASS"
+    },
+    {
+      "script": "R334.py",
+      "sha256": "00554eb5a152ce4d2af547946395fa453e955ca57cff1cae4211757f5d2e01b8",
+      "log": "R334.py.log",
+      "log_sha256": "971abf13a4e9120f85f903dcf352875a460444c975791d00fe602f0e2b32acf9",
+      "result": "PASS"
+    },
+    {
+      "script": "R335.py",
+      "sha256": "55a68826dc0981b3e16cbe4af382336e4119319837d42de5a6a60fce1daf5aef",
+      "log": "R335.py.log",
+      "log_sha256": "fa40a49818ebc19aecb8dceaab54ae4d5b68d2fd92fee60e1562b0b61243bb8e",
+      "result": "PASS"
+    },
+    {
+      "script": "R336.py",
+      "sha256": "969bff32a5b9a07a709e67e2a2ce5a00251ce397da2d02a4d2d365ecb10eb11b",
+      "log": "R336.py.log",
+      "log_sha256": "eff7aa4c972c14926d5e9c7ee64261a9cb97c8846b762556b95ba6d703a4a585",
+      "result": "PASS"
+    },
+    {
+      "script": "T237.py",
+      "sha256": "c5869cb6fd68ef5845c4a602bea92aad306b758e6e41d46a9bc80ff268382910",
+      "log": "T237.py.log",
+      "log_sha256": "3c5d69952708f63cc8c3e8d4d261f14fe2962792e2d726cfdd622769eb3de0bb",
+      "result": "PASS"
+    },
+    {
+      "script": "V248.py",
+      "sha256": "c0a79ae94cce9e9576fec359622e9e07555e29a2c177ca7ef9e17d35f5d339d5",
+      "log": "V248.py.log",
+      "log_sha256": "94c0ef40464c436a1be3352b1fa23dc46dd549dfb99793fd64fcdfb2581852b6",
+      "result": "PASS"
+    },
+    {
+      "script": "S99y.py",
+      "sha256": "13d1dc968231a9968c4bccdf76309b0b925be0f14109b20099a216c609fa0071",
+      "log": "S99y.py.log",
+      "log_sha256": "69132f5d697b4e27dff4a07a9e1947e12718c09b72dbce40cb1334ce7a78047f",
+      "result": "PASS"
+    },
+    {
+      "script": "G288.py",
+      "sha256": "f71def268735bf74f9bf36c20566e707750386ad3964343697794718c59301cb",
+      "log": "G288.py.log",
+      "log_sha256": "10eec719fd3dd4258bbaaad9834c0c2b33a920a407b1036de30a26e3fcabf31c",
+      "result": "PASS"
+    },
+    {
+      "script": "S99u.py",
+      "sha256": "376f531a9727fb056c3a10e077afcc15775971da55c4554b5a39236a1e6d51d4",
+      "log": "S99u.py.log",
+      "log_sha256": "6f259bc2b48571aa6bad28b4979221f6752d66129d3589424f8c669a4b1a908c",
+      "result": "PASS"
+    },
+    {
+      "script": "S99w.js",
+      "sha256": "3c96a8f46f0fc01eb09777e20f8cceaae44dab924d7aef3a2b54b6f1066fc75b",
+      "log": "S99w.js.log",
+      "log_sha256": "6513b17e8bb68a6269c50e87b456d345f4adf82441a3a0021a19a6f2da0b1398",
+      "result": "PASS"
+    },
+    {
+      "script": "R329.py",
+      "sha256": "e812e0094f62d35258c42d9b81dfdf0b1d687c28840ecbeb351f62dc0127d391",
+      "log": "R329.py.log",
+      "log_sha256": "359717676cde12f8b4dcf3aaf553d34a2beaeb4be65ebda693e94a40366d8c39",
+      "result": "PASS"
+    },
+    {
+      "script": "R331.py",
+      "sha256": "027f63191e7d9b80d724f89f42a8990850f794a6f24300827e466cb5c651f293",
+      "log": "R331.py.log",
+      "log_sha256": "c9cc0fc2f7011b6e4cfa289437cad24c003e1db22e8a1f9be04847b110715bfc",
+      "result": "PASS"
+    },
+    {
+      "script": "R332.py",
+      "sha256": "6b56af9567f6d7076485248f4287c56a761ff15937e9da0d7c04ff6eb61632ed",
+      "log": "R332.py.log",
+      "log_sha256": "9be63f8c0c67088f30f476bc9b1b8953d6919620790ebc52f66e709a415e0022",
+      "result": "PASS"
+    },
+    {
+      "script": "G286-moments.py",
+      "sha256": "e0c25df058106cae5e782490c2126b272e3828afecdcc905af46f73d82c94124",
+      "log": "G286-moments.py.log",
+      "log_sha256": "470892d7f07bf43f975a8e4e788147512a8ab4ae5e055225c570634ebdd4a67d",
+      "result": "PASS"
+    },
+    {
+      "script": "G287-moments.py",
+      "sha256": "a459d200326ee2c226bb059c0334bf706bf849c3aad44767b89ae372056b87d3",
+      "log": "G287-moments.py.log",
+      "log_sha256": "baa2bcbebd6d963ca30a3af731fc026a0457243e3dbbb723b64f8956618f3aa4",
+      "result": "PASS"
+    },
+    {
+      "script": "G287-radial.py",
+      "sha256": "000c0aab26da250154a7a137bcd71b2b47e14281fc1613e0dd4d7600b747083a",
+      "log": "G287-radial.py.log",
+      "log_sha256": "82314ad1fdc848a0f0841904092dadc8e260bcc9c727448c41673b7e7231f793",
+      "result": "PASS"
+    },
+    {
+      "script": "R235.js",
+      "sha256": "fb5c21c951e31351d171681886a08907e7500d0f21b061f5e0215ecee4e88665",
+      "log": "R235.js.log",
+      "log_sha256": "da175b2c918dd216645b94a1dca8c4635e7db3d88dfe2b5ea7c6932ff29e0fae",
+      "result": "PASS"
+    },
+    {
+      "script": "T239-flint.py",
+      "sha256": "d8f42926011a8a68d970617037ae70334266e73197ad0c58d3111cbda0a70c80",
+      "log": "T239-flint.py.log",
+      "log_sha256": "3f1957d49f1c90a189142cb74b70a4b4c1e065c5fa8460c9e7f157a3c4f895a3",
+      "result": "PASS"
+    },
+    {
+      "script": "T239a-flint.py",
+      "sha256": "44bf7b76f3446916fe0c84392c3c2e7057362132beecb9d5d41e6c982baaaed9",
+      "log": "T239a-flint.py.log",
+      "log_sha256": "17aa0a5ce8b9f5e1ff7fe49e2819809d636b4e1dc6e0cc92db466b1cd48099a5",
+      "result": "PASS"
+    },
+    {
+      "script": "S99ya-warm.py",
+      "sha256": "5095fb7e4c46183a90b5db3e8433e78803b2c194857e2bf411344bc712630f14",
+      "log": "S99ya-warm.py.log",
+      "log_sha256": "6710869131b946b1f96de8cd2a8f1d39885a3e8cf0e40ff60495ee3afff6cf54",
+      "result": "PASS"
+    },
+    {
+      "script": "V247-warm.py",
+      "sha256": "60003a1cca6c46e9d15656a0070f3b980693db0e33b8ddc69363eb5743f36c86",
+      "log": "V247-warm.py.log",
+      "log_sha256": "1ca58d61d51aaf5ff1e0bd92b50fcc92da5aaa3d9b9210e89005908b85f460b4",
+      "result": "PASS"
+    },
+    {
+      "script": "S99w-decimal.py",
+      "sha256": "7ddb9ebebded6f8c4084a3afe61435a0c40afea0acc27ed53b7d1f70c15948c4",
+      "log": "S99w-decimal.py.log",
+      "log_sha256": "db07a27273ddbc0d6270c9d6c881902fe5ec2767434dfd8b98865939ba1bfab6",
+      "result": "PASS"
+    },
+    {
+      "script": "G286-decimal.py",
+      "sha256": "3a5ff55842114ce7df43f249c5c6ca3e5c880a07ebe587f0a6b47360d7b02551",
+      "log": "G286-decimal.py.log",
+      "log_sha256": "8eb77f4e10030d00b801dd47a84755206514165e9840979d1ff7c2f2d0050f84",
+      "result": "PASS"
+    },
+    {
+      "script": "G287-decimal.py",
+      "sha256": "52b8063f4ebad0dadd71600431284de0af63f405624671e156806979d844ab9d",
+      "log": "G287-decimal.py.log",
+      "log_sha256": "6ed6154267ec313a598f76ea4010021808456e608a8e3cfc4eb818cff0251d9e",
+      "result": "PASS"
+    },
+    {
+      "script": "R236-decimal.py",
+      "sha256": "bb7b694eeb2d6f8869edd1cabcf40e757ea048abfd2ee5bebcfe4c245676f01d",
+      "log": "R236-decimal.py.log",
+      "log_sha256": "a03d22469d896f63894284817aa48e57a65db299a15c72b98c6cec18bf500bc1",
+      "result": "PASS"
+    },
+    {
+      "script": "S99o0.py",
+      "sha256": "fc46c4b47a39b761229b7b7c2afcdabfbbeac3617f58a1781d8c138f71952479",
+      "log": "S99o0.py.log",
+      "log_sha256": "2e089fa182d73cd6ffe21665621b64f376e152dae70c18fb8300039330fa330e",
+      "result": "PASS"
+    },
+    {
+      "script": "independent-interfaces.py",
+      "sha256": "260d8378b277c5f14b3714f8958b5414d2350d8375f4009ef338f48ed0c3da3c",
+      "log": "independent-interfaces.log",
+      "log_sha256": "c159e74a091a37306d24c2e0ed90438e7880693152da8a118682dc807cfeb01c",
+      "result": "PASS"
+    },
+    {
+      "script": "additional-scalars.py",
+      "sha256": "6caaeda5168cffb93b3aec376d84a93dd6b861d6d461bd7ab06ab76b00711d28",
+      "log": "additional-scalars.py.log",
+      "log_sha256": "bbcb013e4e96d615c9f5390f86738eaf90062c0955a163c578b77bb9bf046e43",
+      "result": "PASS"
+    }
+  ],
+  "historical_failures": "The original decimal-QQ scripts are incompatible with this backend. The original Fraction zero selectors admit float contamination. See report and RATIONAL-BACKEND.md. The extra-job driver also records an initial syntax error in the independently written additional-scalars.py, fixed and rerun successfully; the final log is authoritative."
+}

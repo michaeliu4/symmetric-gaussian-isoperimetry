@@ -1,0 +1,7 @@
+S12 row 1 PASS
+S12 row 2 PASS
+S12 row 3 PASS
+S12 refined m,r PASS: 0.9662666524323739 0.34776595105928404
+S12 refined m,r PASS: 0.9694604797522346 0.3025743842874585
+S12 operator ceilings: PASS
+T257 large-s sign polynomial and convex cost endpoints: PASS

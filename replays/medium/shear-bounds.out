@@ -1,0 +1,13 @@
+G305 (0, 0, 0, 0) Ca endpoints -0.6302785508813639 -0.41944097091085075
+G305 (1, 0, 0, 0) Ca endpoints -0.6836540713160766 -0.29397424412955453
+G308 (0, 0, 0) Ca endpoints -0.79641828147 -0.27451629762431
+G309 (2, 0, 0) Ca endpoints -0.325962634886952 -0.12367699786358809
+G310 (0, 0, 0) Ca endpoints -0.355338400781952 -0.2991959545726771
+G310 (2, 0, 0) Ca endpoints -0.8833320678058537 -0.7091192324382495
+reciprocal m endpoints passed 0.0324 0.2025
+reciprocal m endpoints passed 0.04 0.2401
+reciprocal m endpoints passed 0.0484 0.221
+reciprocal Lipschitz all-x margin 0.0075496884055950755
+reciprocal Lipschitz all-x margin 0.026990614987080105
+reciprocal Lipschitz all-x margin 0.024988054987080104
+All shear quadratic signs and reciprocal potential scalar bounds passed exactly.

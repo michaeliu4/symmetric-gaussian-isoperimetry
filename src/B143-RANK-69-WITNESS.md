@@ -1,0 +1,7 @@
+# B143. The dimension-69 witness on the independent Gaussian route
+
+Use B141's value-only reduction: a hypothetical deficit in any prescribed dimension causes a strict dimension-free deficit via B058–B059. T133 selects its positive maximizing paired-hazard contact at an adjacent cylinder-rank tie. B115 and B135 exclude pressures through .20, retaining the corrected radial dependence V150. S98s encloses the residual knot indices by \(9\le k\le25\) and pressures by \(.20<b<.349\).
+
+S98zzd now bounds the essential rank of every such actual contact by \(n\le69\): it uses the odd spectral gap S98zzc on \([.20,.22]\) to couple normal/position and curvature/projection regressions, and an ordinary direct variance bound above .22. The covariance task is geometric, not an enumeration of shapes or ranks. The matrix regression controls the gap in the shifted cubic, after which exact scalar inequalities establish the contradiction.
+
+Padding the core with Gaussian free lines into ambient 69 preserves its mass and perimeter. A strict deficit below \(J_\infty\) is in particular a deficit below \(J_{69}\). Conversely the full value theorem contains dimension 69, so this is an equivalence for the value theorem. It is not a proof of dimension 69 or of unrestricted equality cases. B142 is a separate cross-check via the exact equal-hazard inverse-radius ratio and gives the weaker witness dimension 71 without the odd-index regression.

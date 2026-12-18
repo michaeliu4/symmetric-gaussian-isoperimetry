@@ -1,0 +1,11 @@
+price endpoint 8 179/1000 0.04274739155366357 bound 10687/250000
+price endpoint 8 93/50 0.04187830486962589 bound 41879/1000000
+price endpoint 9 177/1000 0.039017898782708664 bound 19509/500000
+price endpoint 9 47/25 0.039346511265548285 bound 39347/1000000
+Exact transfer factors and omega floors passed
+decimal lexemes preserved G103-chi7-ranks-36-40-replay.py 208
+decimal lexemes preserved G104-chi7-ranks-29-35-replay.py 1059
+decimal lexemes preserved G105-chi7-ranks-14-16-replay.py 465
+decimal lexemes preserved G106A-chi7-replay.py 1098
+decimal lexemes preserved G106B-chi7-replay.py 954
+decimal lexemes preserved G106C-chi7-replay.py 756

@@ -1,0 +1,11 @@
+G305 low concave-r Bernstein min 23.464467574795655 coefficients 162 degrees [8, 2, 2, 1]
+G305 low concave-alpha Bernstein min 0.018445586733958127 coefficients 27 degrees [8, 2, 0, 0]
+G305 high concave-r Bernstein min 15.631537651359572 coefficients 162 degrees [8, 2, 2, 1]
+G305 high concave-alpha Bernstein min 0.003727092069823509 coefficients 27 degrees [8, 2, 0, 0]
+G308 full concave-r Bernstein min 35.49810014735318 coefficients 162 degrees [8, 2, 2, 1]
+G308 full increasing-alpha Bernstein min 29.970048355684625 coefficients 72 degrees [8, 3, 1, 0]
+G309 full concave-r Bernstein min 8.897497533281099 coefficients 162 degrees [8, 2, 2, 1]
+G309 full increasing-alpha Bernstein min 14.458217916417688 coefficients 72 degrees [8, 3, 1, 0]
+G310 preliminary concave-r Bernstein min 19.63085298733875 coefficients 54 degrees [8, 2, 0, 1]
+G310 final concave-r Bernstein min 84.69754855473379 coefficients 9 degrees [8, 0, 0, 0]
+All required affine and separate face reductions passed on the printed padded rectangles.

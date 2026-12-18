@@ -1,0 +1,4 @@
+  File "replays/outer1/independent_g071.py", line 75
+    cross=q('.60')*q('1.41')-q('1.34')*(q('.26')+q('.176')*(q('1.675')+q('.77'))-q('.025')*55
+                                       ^
+SyntaxError: '(' was never closed

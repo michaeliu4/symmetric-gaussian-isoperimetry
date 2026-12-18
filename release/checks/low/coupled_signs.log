@@ -1,0 +1,15 @@
+S99n.py rows 4 signs 24 min x 10^9 rounded down 36069
+S99o.py rows 5 signs 30 min x 10^9 rounded down 4725
+S99p.py rows 4 signs 24 min x 10^9 rounded down 37881
+S99q.py rows 4 signs 24 min x 10^9 rounded down 5650
+S99s.py rows 4 signs 24 min x 10^9 rounded down 10914
+S99u.py rows 4 signs 28 min x 10^9 rounded down 1881388
+S99w-decimal.py rows 6 signs 54 min x 10^9 rounded down 1754643
+G286-decimal.py rows 2 signs 20 min x 10^9 rounded down 235587
+G287-decimal.py rows 2 signs 20 min x 10^9 rounded down 274261
+R236-decimal.py rows 6 signs 54 min x 10^9 rounded down 1332809
+R229-portable.py rows 3 signs 30 min x 10^9 rounded down 890344
+R230-portable.py rows 2 signs 21 min x 10^9 rounded down 2791911
+R232-portable.py rows 6 signs 62 min x 10^9 rounded down 380519
+R233-portable.py rows 4 signs 40 min x 10^9 rounded down 1158732
+PASS 455 strict terminal signs and 1089 nonconstant divisors

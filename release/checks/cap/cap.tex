@@ -1,0 +1,922 @@
+\section{The effective dimension above quarter pressure}\label{cp-section}
+
+\begin{proposition}[Dimension of the maximizing factor]\label{cp-proposition}
+At a positive maximum in Theorem~7.1 of the main paper with pressure
+$-b$, $b>1/4$, the compact convex factor of the minimizing set at
+the larger mass has dimension $n\le48$.
+\end{proposition}
+
+We work throughout on that factor. In particular, every subsequent
+restriction on $n$ applies to the minimizer whose exterior integral
+equals the reciprocal of the reference hazard. Write $d=n-1$,
+$k$ for the lower rank at the reference knot and $x$ for the reciprocal
+reference radius. Suppose $n\ge49$. Corollary~7.3 of the main paper
+gives $n\le62$ and $9\le k\le16$, and excludes $k\le12$ in this
+dimension range.
+
+The argument compares two uses of the same curvature variation. The
+stationarity equation limits how far the principal curvatures can
+depart from a common value. The exterior integral requires more
+variation than this limit allows. Only the crossing of ranks 16 and 17
+requires an extra test, which measures the error in predicting the
+normal by a linear function of position. We give the details since the
+bounds on this error involve matrices that need not commute.
+
+All decimal bounds in this section are exact rationals. The accompanying
+verifier \texttt{cap\_verify.py} uses only integer and rational operations.
+We identify its functions at the corresponding steps of the proof.
+References to short identifiers give the source of each method. The
+bounds here use the full interval $49\le n\le62$ in a single argument.
+
+\subsection{Pressure and moment bounds}\label{cp-moments}
+
+\begin{lemma}\label{cp-strips}
+The following three rows cover all possibilities. The last column is a
+strict lower bound.
+\[
+\begin{array}{c|ccc}
+ k& b_0\le b & b\le P & x/b\\\hline
+ 16&.25083&.254&.965\\
+ 15&.25910&.262&.963\\
+ 13,14&.267&.283&.958
+\end{array}
+\]
+In every row $b/2\le a=1/\E u<x<b$, where $u=Y\cdot\nu$.
+\end{lemma}
+\begin{proof}
+At fixed hazard $D(x,b)$ is constant in the notation of
+Lemma~\ref{lem:debit}. Its partial derivatives satisfy $0<D_x<-D_b$.
+Indeed the integrand multiplier for $D_x$ is
+\[
+ \int_0^t\frac{r(b+r)}{(1+xr)^2}\,\diff r
+ \le\frac{t^2}{2(1+xt)}(b+t).
+\]
+Since $\Psi_t\ge b+t$ for $bx\le1$, integration by parts bounds
+$D_x$ by the integral of $t/(1+xt)$ against $e^{-\Psi}\diff t$.
+This is strictly below $-D_b$, whose multiplier is
+$\int_0^t(1+xr)^{-1}\diff r$. Thus $x'(b)>1$ throughout the chord,
+where $x$ lies between the two reciprocal radii. At the upper
+pressure endpoint $R_k^2>k$ by the radius enclosures below, so $x<b$ there and hence throughout.
+Consequently $x/b$ increases. Its lower endpoint is
+$1/(R_{k+1}^2-k)$.
+
+The lower mass endpoints from B158, in order $k=16$
+down to 13, are $.548023$, $.549663$, $.551483$, $.553517$. Each
+upper endpoint is $10^{-6}$ larger. At each bracket endpoint the function
+\texttt{ties} in \texttt{cap\_verify.py} certifies both radius
+enclosures by integrating the odd and even Taylor polynomials of
+degrees 79 and 80 for $e^{-r^2/2}$ in the variable $r^2/2$.
+Both radii are beyond the density modes, so the same polynomials at
+the appropriate endpoints bound the densities in the two crossing
+tests. Single crossing and monotonicity of $r-(j-1)/r$ give the
+displayed pressure bounds. The bounds on $a$ are those of
+Lemma~\ref{lem:debit}.
+\end{proof}
+
+On the smooth strictly convex boundary, extend $A=\diff\nu$ by zero
+on the normal and write $\Pi=I-\nu\nu^\top$. Set
+\[
+ \begin{aligned}
+ p&=au,& y&=a/b,& B&=ab,& s&=|A|,& q&=s^2,\\
+ m&=\E s,& Q&=\E q,& \Lambda&=1-B-Q=b^2L,&
+ \chi&=\tr(A/s)^3,& \theta&=s\chi .
+ \end{aligned}
+\]
+Use the Frobenius norm and intrinsic derivatives of $A$ in
+\[
+\begin{aligned}
+ bT&=\E\tr A(A-a\Pi)^2,& V_A&=\E|A-a\Pi|^2=da^2-1+B-b^2L,\\
+ b^2\kappa&=\E K,\quad K=|\nabla A|^2-|\nabla s|^2,&
+ b^2z&=\E|A^2-\theta A|^2.
+\end{aligned}
+\]
+Let $\mathscr D=\Delta-(\Pi Y)\cdot\nabla$. For even fields put
+\[
+ \mathcal J(f,g)=\mathcal Q(f,g)+2\E fg-B\E f\E g,\qquad
+ j=\mathcal J(\theta,\theta)/b^2,\qquad r_J=\mathcal J(s,s)/b^2 .
+\]
+
+\begin{lemma}[Signed projection and radial variation]\label{cp-radial}
+The form $\mathcal J$ is positive semidefinite. With $t_*=\sqrt{1-B}$
+and $H_*=\E(s-t_*)^2(s+t_*)/b^2$ we have
+\begin{align}
+ T&\le\sqrt{V_Az}+b\sqrt{Lj}+BL,\label{cp-projection}\\
+ r_J&=T-\kappa+B(\Var(s)/b^2-L),&
+ \Var(s)/b^2&\le(\sqrt L+\sqrt{r_J})^2/2,\notag\\
+ \kappa&\le T-(1-B/2)r_J+B\sqrt{Lr_J}-BL/2,&
+ H_*&\le L+\sqrt{Lr_J}.\label{cp-retained}
+\end{align}
+In particular $0\le\kappa\le T-(1-B)r_J$. For $0\le\sigma\le1$,
+\begin{equation}\label{cp-diamond-price}
+\begin{split}
+ \Psi_\sigma&:=b^{-1}\E[(\theta-a)(1+\sigma(q-1))]\\
+ &\le\sigma T+\frac{1-\sigma}{1-B}
+ \left[\frac43\left(\sqrt{V_Az}+\frac b4\sqrt{Lj}\right)
+                      -\frac{T-BL}3\right]-\frac{1-\sigma B}{1-B}BL .
+\end{split}
+\end{equation}
+\end{lemma}
+\begin{proof}
+We expand V117~\S1, R176~(176.1) and S98zzx~(X.2)--(X.3).
+For $f^\circ=f-p\E f$, the equation
+$(\mathscr D+1+q)p=2p-B$ gives
+$\mathcal J(f,f)=\mathcal Q(f^\circ,f^\circ)+2\E(f^\circ)^2$,
+and $\mathcal J(1,1)=\Lambda$. The Simons identity
+$\mathscr D A=(1-q)A-bA^2$ follows by substituting $\tr A=u-b$
+in $\Delta A=\nabla^2\tr A+(\tr A)A^2-qA$ and using Codazzi.
+In particular $\mathscr D s=(1-q)s+K/s-bq\chi$, so for any even $f$
+\begin{equation}\label{cp-ground}
+ \mathcal J(sf,sf)=
+ \E\{q|\nabla f|^2+(bs^3\chi-K)f^2\}-B(\E sf)^2.
+\end{equation}
+Use $f=1$ and $\E(q\theta)=a(1-B)+bT-2a\Lambda$.
+The variance bound follows by writing $s-m=s^\circ+m(p-1)$
+and using $m\le1$. Finally $H_*=t_*L-\mathcal J(s,1)/b^2$,
+which gives \eqref{cp-retained} by Cauchy.
+
+Put $R=\E[(A^2-\theta A):(A-a\Pi)]/b$, $D=\E\theta^\circ(1-p)/b^2$,
+$Z_1=-\mathcal Q(\theta^\circ,1-p)/b^2$ and
+$w=\Var(p)\E\theta/b^2\ge0$. The two positive forms give
+$|Z_1|+2|D|\le\sqrt{Lj}$. Expanding
+$b(T-R)=\E(\theta-a)(q-p+B)$ yields
+$T=R+BL+b(Z_1-D-w)$ and proves \eqref{cp-projection}.
+The identity for $\E(q\theta)$ now gives
+\[
+ \Psi_\sigma=\sigma T+\frac{1-\sigma}{1-B}[R+b(D-w)]
+                        -\frac{1-\sigma B}{1-B}BL .
+\]
+The bracket equals
+$4R/3-(T-BL)/3+b(Z_1+2D-4w)/3$.
+Cauchy on $R$ proves \eqref{cp-diamond-price}.
+\end{proof}
+
+\subsection{One angular estimate for all dimensions under consideration}
+
+\begin{lemma}\label{cp-angular}
+For each pair $(\omega,c_\omega)=(2,1.611),(3.2,2.10),(9,5.59)$,
+\[
+ \E q|\nabla\chi|^2/b^2+\omega z\le c_\omega\kappa .
+\]
+Consequently, for $\mu=\E(q\chi)/Q$,
+\begin{equation}\label{cp-angular-budget}
+ \sqrt j\le\mu\sqrt{r_J}+
+ \sqrt{\frac{2}{2-1.25P}
+   (c_\omega\kappa-\omega z+.766P H_*)}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Here are details of the finite reduction of G170~\S\S1--2,
+G173~\S2 and R269. Put $\alpha=A/s$, $C_{ijl}=\nabla_iA_{jl}$,
+$a_i=\kappa_i/s$ in a principal frame and $g_i=\sum_j a_j C_{ijj}$.
+The tensor $C$ is symmetric. For
+$B_{ijkl}=A_{ik}(\alpha^2)_{jl}-A_{jk}(\alpha^2)_{il}$,
+antisymmetry in $i,j$ and the Gauss equation give
+\[
+ B_{ijkl}\nabla_i\nabla_j A_{kl}
+ =\sum_{ij}\kappa_i^2\kappa_j a_j^2(\kappa_j-\kappa_i)
+ =|A^2-\theta A|^2
+\]
+with repeated indices summed. Integrate by parts using
+$\operatorname{div}_\gamma A=0$ and
+$s(\operatorname{div}_\gamma\alpha^2)_l=(1-2a_l^2)g_l$.
+Thus $b^2z=-\E\mathcal P$, where
+\[
+ \mathcal P=\sum_{ijl}[a_j(a_i+a_l)-a_l^2]C_{ijl}^2
+ -\sum_i g_i^2-2\sum_i g_i\Big(a_i\sum_j a_j^2 C_{ijj}-a_i^2g_i\Big).
+\]
+We verify $c_\omega K+\omega\mathcal P-q|\nabla\chi|^2\ge0$.
+For distinct indices the averaged coefficient of $\mathcal P$
+is at least $-1/3$. For a fixed singleton $i$, put $t=a_i$,
+$h^2=1-t^2$, $v=C_{iii}$, $v_j=C_{ijj}$ for $j\ne i$,
+$R=\sum_{j\ne i}a_jv_j$, $Z=\sum_{j\ne i}a_j^2v_j$.
+With $c=c_\omega$, $D=3c-\omega t^2$, $L'=c+\omega-2\omega t^2$,
+$N=t(L'+\omega t^2)$, this block is
+\begin{align*}
+ &ch^2v^2-2v(NR+\omega t^2Z)
+ +\sum_{j\ne i}(D+4\omega t a_j)v_j^2-L'R^2-2\omega tRZ\\
+ &\hspace{30mm}{}-9[t(t-\chi)v+Z-\chi R]^2 .
+\end{align*}
+The three permutations of $C_{ijj}$ account for $3c$.
+
+Under probabilities $a_j^2/h^2$, replace each $a_j$ by a random
+endpoint of $[0,h]$ of mean $a_j$, keeping $v_j/a_j$ unchanged.
+Then take the conditional means $U,V$ of the latter variable at $0,h$.
+This preserves $R,Z,\chi$ and decreases the positive sum by Jensen,
+since its weight is affine in $a_j$. With $w$ the new mass at $h$,
+\[
+ w=\sum_{j\ne i}(a_j/h)^3\ge1/\sqrt{d-1}\ge1/8,\quad
+ R=h^2[(1-w)U+wV],\quad Z=h^3wV,\quad \chi=t^3+h^3w .
+\]
+The positive sum is replaced by $h^2[(1-w)DU^2+w(D+4\omega th)V^2]$.
+Divide by $h^2$ and take the three leading minors in
+$(v,\sqrt{1-w}\,U,\sqrt w\,V)$. Under
+$t=2u/(1+u^2)$, $h=(1-u^2)/(1+u^2)$, clearing powers $6,8,10$
+of $1+u^2$ gives bidegrees $(12,2),(16,3),(20,3)$.
+On $1/8\le w\le1$, split $0\le u\le1$ at $.476,.420,.350$
+respectively for the three pairs. All Bernstein coefficients of
+all minors exceed $1.35,1.92,5.58$ respectively, by
+\texttt{angular} in the verifier. It uses the elementary transform
+$z^j\mapsto\binom ij/\binom nj$ at index $i$ in degree $n$
+after rescaling each interval. Positive definiteness follows.
+
+Since $1/8\le\chi\le1$, either center $c'=\mu,\E\theta/m$ satisfies
+$\chi(\chi-c')^2\le49/64<.766$. Use \eqref{cp-ground} with
+$f=\chi-c'$ and $s^3\le1.25q+(s-t_*)^2(s+t_*)$, the latter by
+$(s-2t_*)^2\ge0$ and $t_*\le1$. At the second center the left
+side is at least $2\E qf^2$. As $\mu$ minimizes $\E qf^2$,
+the resulting upper bound also holds for this moment at $\mu$.
+Apply \eqref{cp-ground} there once more and the triangle inequality
+for $\mathcal J$ to obtain \eqref{cp-angular-budget}.
+\end{proof}
+
+\subsection{Entering the three rows}\label{cp-entry}
+
+Write $M=\E A$, $S=\E\nu\nu^\top$, $Z=\E A^2$,
+$F=M+bS=\E Y\nu^\top$, $\Sigma=\E YY^\top=I-S+bF$.
+Here and below a transpose on a vector in a matrix product has
+its usual meaning. Gaussian integration by parts with
+$\mathscr D Y=b\nu-Y$ and $\mathscr D\nu=-q\nu$ gives
+$Z=\E q\nu\nu^\top$, $\E qY\nu^\top=M$ and the displayed moments.
+
+\begin{lemma}[Inverse comparison]\label{cp-inverse}
+If $M\succeq gbI$ for $g>0$, then $Z\preceq cM$ for
+$c=a+\sqrt{T/g}$. Whenever $Z\preceq cM$ and $bc<1$,
+\[
+ S\preceq cF,\qquad M\succeq b[2+(1-Q)/(1-bc)]^{-1}I,\qquad
+ L\le T/(1-bc).
+\]
+If also $\operatorname{Sym}(SM^{-1})\succeq m_0 I$ for $m_0\ge0$, the last estimate
+strengthens to
+\begin{equation}\label{cp-paid}
+ b^2T/(1-bc)\ge\Lambda+(1-B)^2(1+bm_0)^2\tr\mathcal R,\qquad
+ \mathcal R=Z-S+bSF^{-1}S\succeq0 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+By the Schur complement on $A^{1/2},A^{3/2}$,
+$\tr (Z-aM)M^{-1}(Z-aM)\le bT$. In an eigenbasis of
+$M^{-1/2}ZM^{-1/2}$ every squared deviation from $a$ has
+weight at least $gb$. As in S98zze~\S1, for any odd vector field $f$
+and $P_f=\E f\nu^\top$ we have
+\begin{equation}\label{cp-odd}
+ \E(|\nabla f|^2-|f|^2)+b\tr P_fF^{-1}P_f^\top\ge0 .
+\end{equation}
+Indeed apply ordinary stability componentwise to
+$(f-P_f F^{-1}Y)\nu^\top$, then expand using the position drift.
+Taking scalar projections of $\nu$ gives $\mathcal R\succeq0$.
+Evaluate on generalized eigenvectors of $S$ against $F$ to get
+$S\preceq cF$, then use \eqref{r27} to bound $M$.
+
+For $\mathcal K(D)=[M(M-bD)^{-1}M-M]/b$ one has
+$\mathcal K(Z-\mathcal R)=S$ since $M-b(Z-\mathcal R)=MF^{-1}M$.
+The inverse tangent formula and scalar division give
+\[
+ \mathcal K(Z)-S\succeq FM^{-1}\mathcal R M^{-1}F,\qquad
+ b\tr (Z-aM)(M-bZ)^{-1}(Z-aM)
+ =\Lambda+(1-B)^2\tr(\mathcal K(Z)-S).
+\]
+The first inequality follows by expanding the inverse difference
+to first order with positive quadratic remainder. For the second
+use $\tr M=(1-B)/a$ and $\tr Z=1-B-\Lambda$. The left side of
+the identity is at most $b^2T/(1-bc)$. Since $FM^{-1}=I+bSM^{-1}$,
+the stated symmetric-part floor gives \eqref{cp-paid}.
+This uses the order of factors in R193a and R300.
+\end{proof}
+
+\begin{lemma}\label{cp-data}
+For the three rows of Lemma~\ref{cp-strips}, let $Y_+,A_+,B_+,V,\mu_+$
+bound $y,a,B,V_A,\mu$ from above and $m_-$ bound $m$ from below.
+With $L\le\ell T$ and $\lambda>\sqrt\ell$, we may take
+\begin{equation}\label{cp-inputs}
+\begin{array}{c|rrrrrrrr}
+ k&Y_+& A_+ &B_+&V&\mu_+&m_-&\ell&\lambda\\\hline
+ 16&.643&.162&.0405&.2661&.420&.940&.89&.944\\
+ 15&.602&.156&.0405&.1875&.390&.950&1.28&1.132\\
+ 13,14&.566&.152&.0405&.1191&.380&.950&1.26&1.123
+\end{array}
+\end{equation}
+\end{lemma}
+\begin{proof}
+First, in the measure of Lemma~\ref{lem:debit} the mean of $t$
+is below $.92$. Indeed, use the joint law proportional to
+$t(1+at)^{-2}e^{-\Psi(z)}$ on $0<t<z$ and put $p_0(z)=az/(1+az)$.
+The conditional mean is at most $2z/3$ by decreasing tilt.
+Dilation of both variables, or integration by parts, gives
+$\E z^j[z\Psi'(z)+2p_0(t)]=(3+j)\E z^j$ for $j=0,2$ under this law.
+As $z\Psi'(z)\ge(2-p_0(z))z^2$, we get $\E z^4\le5\E z^2$, then
+$\E z^2\le3/(2-p_0(\sqrt5))$ by Jensen under the $z^2$ weight.
+Use $a<.283$. Thus $L\le(1+.92/b_0)/2$ by the same lemma.
+
+The trace of \eqref{r27} gives $(n+1)B\le2+b^2L$, hence
+\[
+ V_A\le(2y-1)(1-B)-b^2(1-y)L.
+\]
+If $L\le L_+$ let $Y(l)=(2/b_0^2+l)/50$. Then
+\begin{equation}\label{cp-trace-ceiling}
+\begin{aligned}
+ y&\le Y(L_+),& a&\le b_0Y(L_+),& B&\le(2+P^2L_+)/50,\\
+ V_A&\le\max_{l=0,L_+}\{1-49b_0^2Y(l)+48b_0^2Y(l)^2\}.
+\end{aligned}
+\end{equation}
+For $a$ use monotonicity of $2/b+bL_+$. For $V_A$ the preceding
+bound increases with $y$ and decreases with $b$ on this range.
+After substitution the quadratic is convex in $l$.
+
+For clarity we specify the entire iteration, adapted from S98zzs~(S.3).
+Put $v=.4$, $\omega=3.2$, $C=2.10/(4\omega v)$,
+$H=.766P/(4\omega v)$. At current upper bounds $B_+,\mu_+,V$, set
+\[
+ J_+=H+B_++\frac{2\omega vP^2}{2-1.25P}
+ +\frac{(H+P\mu_++CB_+)^2}{4C(1-B_+/2)}-\frac{Cb_0^2}{4}.
+\]
+Then $(1-C)T\le vV+J_+ L$. Indeed in \eqref{cp-projection} pay
+$vV+z/(4v)$ for the first root. Apply \eqref{cp-angular-budget}
+to the second, spending $1/(4\omega v)$ times its parenthesis and
+$2\omega vP^2L/(2-1.25P)$. The $z$ terms cancel.
+Substitute \eqref{cp-retained}, retain $-CBL/2$,
+and complete the square in $\sqrt{r_J}$.
+
+Start with $\mu_+=1$ and $g=0$. At each step take the upper bounds
+in \eqref{cp-trace-ceiling}, $Q_-=1-B_+-P^2L_+$, and replace $g$
+by the larger of its current value and $Q_-/(3-Q_-)$ by \eqref{r27}.
+Set $T_+=(vV+J_+L_+)/(1-C)$ and $c=A_++\sqrt{T_+/g}$.
+Improve $g,L_+$ by Lemma~\ref{cp-inverse} at these bounds and
+decrease $\mu_+$ if possible using
+$\mu\le[P(T_++Y(L_+))+4/27]/Q_-$ with the old $L_+$,
+since $s^2\le s^3+4/27$ and $\E(q\theta)\le b(T+y)$.
+The function \texttt{bootstrap} checks $J_+>0$, $Pc<1$ and all
+intermediate signs. Forty steps, rounding the bounds and roots
+outwards in units of $10^{-7}$, give strictly
+\[
+\begin{array}{c|rrrrrr}
+ k&L<&T<&\mu<&c<&g>&Q>\\\hline
+ 16&.415&.313&.420&.970&.478&.932\\
+ 15&.279&.219&.386&.829&.481&.940\\
+ 13,14&.186&.149&.371&.706&.483&.944
+\end{array}
+\]
+There is no inference from convergence. The last two rows give
+\eqref{cp-inputs} by \eqref{cp-trace-ceiling} and
+$m^2\ge Q-P^2(\sqrt L+\sqrt{T/(1-B)})^2/2$.
+For the first row the same calculation gives
+\begin{equation}\label{cp-pre}
+ y<.645,\quad a<.162,\quad B<.041,\quad
+ da^2<1.30,\quad L\le1.33T .
+\end{equation}
+Here $da^2\le2y(1-B)+BL$. Lemma~\ref{cp-ratio} below uses
+only these preliminary estimates and the first iteration row.
+After it, use $L\le.89(.313)$ in \eqref{cp-trace-ceiling}
+to finish the first row of \eqref{cp-inputs}.
+\end{proof}
+
+\subsection{The extra normal test at ranks 16 and 17}
+
+\begin{lemma}\label{cp-direction}
+Under the preliminary bounds for $k=16$ just obtained,
+$Z\preceq .73M$ and $S\preceq.73F$.
+\end{lemma}
+\begin{proof}
+The Gram inequality
+$\Sigma-FS^{-1}F=I-(2+b)M-(S-M)S^{-1}(S-M)\succeq0$
+gives $M\preceq U I$ with $U=.445$. The Schur estimate in
+Lemma~\ref{cp-inverse} implies
+$\|Z\|_{\op}\le aU+\sqrt{U bT}<.261$.
+Put $W=A/s+\chi\nu\nu^\top$ and $\bar W=\E(sW)/m$.
+In ambient derivatives the tangent, mixed and normal blocks give
+\[
+ q|\nabla W|^2=K+2|A^2-\theta A|^2+q|\nabla\chi|^2 .
+\]
+For any unit $e$ the function $(W-\bar W)e$ has norm at most one
+since both matrices lie between $0$ and $I$. Apply
+\eqref{cp-ground} to its entries, using $\omega=2$ in
+Lemma~\ref{cp-angular}. With $x_0=\sqrt{r_J}$, we obtain
+\[
+ \E q|(W-\bar W)e|^2/b^2\le
+ N=\frac{2.611(.313-.959x_0^2)+P(.415+.645 x_0)}{1.6825},
+ \quad \Var(s)/b^2\le v_0=(.645+x_0)^2/2.
+\]
+
+Suppose $Ze=c_*Me$, $c_*\ge c=.73$. Write $t=e^\top Ze$,
+$r=|Me|^2/t$. The normalized vector proportional to $M^{1/2}e$
+carries weight $c_*r$ in the spectral proof of Lemma~\ref{cp-inverse}.
+Thus $r\le P(.313)/[c(c-.162)^2]<.338$. The tangent projection
+and square completion give
+\[
+ t\le b^2 N+\frac{|\E(sA)e|^2}{Q-\|Z\|_{\op}} ,
+\]
+since the quadratic in $\bar W e$ in
+$\E|Ae-s\Pi\bar W e|^2$ has matrix $QI-Z$.
+By Cauchy,
+$|\E(sA)e|/\sqrt t\le m\sqrt r+\sqrt{\Var(s)(1-r)}$.
+Use weights $.8,.2$ to square this bound. The chord
+$M^2\preceq(U+gb)M-UgbI$, $g=.478$, bounds $b^2/t$.
+Consequently, as in S98zzj~(J.1),
+\[
+ 1\le\frac{PN}{gU}\left(\frac{U+gP}c-r\right)
+ +\frac{(.932-P^2v_0)r/.8+P^2v_0(1-r)/.2}{.932-.261}.
+\]
+The second ratio increases with the variance for $r<.8$ and
+decreases with $Q$. At $r=0,.338$ the right side is a concave
+quadratic in $x_0$ of maximum below $.96$ by \texttt{rank16}.
+Affinity excludes the whole interval. Transfer to $S$ by
+Lemma~\ref{cp-inverse}.
+\end{proof}
+
+\begin{lemma}[Tail in the normal test]\label{cp-tail}
+Put $\epsilon=a^2$, $t=\epsilon|Y|^2$, $X=a(Y-u\nu)$,
+$l=p-1$ and $J=2.89$. Then
+\[
+ \E|X|^2\le5T,\qquad
+ \E(t-J)_+^i\le c_i\epsilon\E|X|^2,\quad
+ (c_1,c_2,c_3)=(.00008,.000016,.000005).
+\]
+\end{lemma}
+\begin{proof}
+As above, use $|W-\bar W|^2\le4$ by positivity and $|W|^2\le2$.
+Thus
+\[
+ \E q|W-\bar W|^2/b^2\le (2.611\kappa+4P H_*)/1.6825 .
+\]
+The triangle inequality gives
+$\sqrt{\Var(sW)}\le\sqrt{\E q|W-\bar W|^2}+\sqrt{2\Var(s)}$,
+hence $\Var(sW)\le20b^2T$ by \eqref{cp-pre} and
+Lemma~\ref{cp-radial}. In an eigenbasis of $\E(sW)$, take the
+tangent spectral measure of $A$ in direction $e_i$, weighting each
+principal curvature by the squared component of $e_i$ in that
+principal direction, then averaging. Its mass is $\E\Pi_{ii}$,
+its conditional mean $m_i=M_{ii}/\E\Pi_{ii}\ge gb$ for $g=.478$.
+The sum $V_*$ of its unnormalized within-axis variances is at most
+$\E|A-\Pi\E(sW)|^2\le\Var(sW)$. The remainder of $r(r-a)^2$
+at $m_i$ is $(r-m_i)^2(r+2m_i-2a)$. Summing the tangent bounds
+therefore gives $T\ge g V_A-(2y-g)V_*$, as in S98zzq~\S1.
+Now $\E|X|^2=da^2+B-\E p^2\le V_A+\Lambda\le5T$.
+
+For the tails we include R242~\S1 with the present constants.
+Take $\epsilon_0=1.30/(48-.646)>\epsilon$,
+$\lambda=.975/(2\epsilon_0)$, $c=24/\lambda$, $H=1.69$.
+Then $|\nabla t|^2=4\epsilon |X|^2$ and
+$\mathscr D t/2=da^2+Bp-t\le-.975(t-c)$,
+using $Bp\le.025t+.646\epsilon$. For $h(t)=(t-J)_+^i$ set
+\[
+ f(t)=\frac{e^{\lambda t}}{2\epsilon_0t^{24}}
+       \int_t^\infty e^{-\lambda v}v^{23}h(v)\,\diff v\qquad(t\ge H).
+\]
+This is nondecreasing, being a weighted upper-tail average of
+$h(v)/[.975(v-c)]$ with weights $e^{-\lambda v}v^{23}(v-c)$.
+It solves $.975(t-c)f-2\epsilon_0tf'=h$.
+Continue it by $f(H)(t-c)_+/(H-c)$ below $H$. Integrate the
+drift against $f$, using $|\nabla t|^2\le4\epsilon_0t$ above $H$
+and its actual value below. This yields
+$\E h\le2f(H)\epsilon\E|X|^2/(H-c)$.
+In \texttt{rank16}, expand $v^{23}$ at $J$ and bound the exponential
+$e^{-\lambda(J-H)}$ by the reciprocal of the degree-50 exponential
+sum at the positive argument. This gives the three stated constants.
+\end{proof}
+
+\begin{lemma}\label{cp-ratio}
+At $k=16$ the preliminary bounds imply $L\le.89T$.
+\end{lemma}
+\begin{proof}
+We combine the odd test of R244~(244.2) with the centered correlation
+of R266~(266.1)--(266.3). Assume $L\ge.89T>0$. The case $T=0$
+was settled by Lemma~\ref{cp-inverse}. Write $C=SF^{-1}$,
+$C_0=C-aI$ and $\tau=.73P$. We claim $\tr\mathcal R>.40\Lambda$.
+
+First we need Euclidean symmetric-part bounds. With $m_0=.47b$,
+\[
+ \operatorname{Sym}(SM^{-1})\succeq m_0 I,\qquad
+ m_0 I\preceq\operatorname{Sym}C\preceq.86I.
+\]
+Indeed for $H=M,F$ put $D=H^{-1/2}SH^{-1/2}$ and $J'=H^{-1}$.
+The position-normal Gram inequality and $M\succeq m_0 I$ give
+$L'\preceq J'\preceq U'$ with
+\[
+ (L',U')=(D+D^{-1}+bI,I/m_0)
+ \quad\text{or}\quad(D+D^{-1}-bI,(I-bD)/m_0)
+\]
+respectively. For symmetric $W$ a function of $D$ and $r>0$,
+\[
+ 4r\operatorname{Sym}(WJ')\succeq L'(W+rI)^2-U'(W-rI)^2
+\]
+by expanding the two squares in $J'-L'$. Use $W=D-m_0I$, $r=4m_0$.
+On clearing positive factors the right side has sign bounded below
+by that of $(z-1)^2(9-z)$ for $z\in\operatorname{spec}(D/m_0)$,
+and $z\le.73/[(1-\tau)m_0]<9$. For the upper bound take $H=F$,
+$W=.86I-D$, $r=.17$. The scalar ratio $L'/U'$ increases with $b$.
+At $b=.25$ the resulting quartic has positive Bernstein coefficients
+on $[0,.32]$ and $[.32,.73]$. This proves the claims by congruence
+as in \nolinkurl{R245-HERMITIAN-SQUARE.md}, \S\S1--3.
+
+Suppose now $D_0=1+\tr\mathcal R/\Lambda\le1.40$. Then
+\[
+ b\tr C_0FC_0^\top=\Lambda D_0,\qquad
+ \Lambda=\E h+B\E(l^2/p),\qquad h=|\nabla\log p|^2.
+\]
+The second formula follows by integrating
+$\mathscr D\log p=1-q-B/p-h$. Let $\mu_0=.388$, $\zeta=.37$,
+$\eta=1/2$ and
+\[
+ f=-l[(1+\zeta l)\nu+\eta X],\qquad
+ \nu+\mu_0 f=w\nu+\xi X,\quad
+ w=1-\mu_0 l(1+\zeta l),\quad \xi=-\mu_0\eta l .
+\]
+In \eqref{cp-odd} use this last odd field. The result is
+\begin{align}
+ \tr\mathcal R\ge{}&
+ \E[(\mathcal H-1)h]+B\E\frac{(p-w)^2-l^2}{p}
+ -2\mu_0 b\E f^\top C_0\nu-\mu_0^2 b\tr P_f F^{-1}P_f^\top,
+ \label{cp-odd-tilt}\\
+ \mathcal H={}&(w-pw')^2-2p^2(w'-\xi)^2-p^2(t-p^2)(\xi')^2 .\notag
+\end{align}
+Indeed, write the field as $(w-p\xi)\nu+a\xi Y$.
+For $v=w-p\xi$ the first two terms of \eqref{cp-odd} expand to
+the expectation of
+$|\nabla v|^2+(q-1)v^2+t|\nabla\xi|^2-Bp\xi^2
++2\nabla(pv)\cdot\nabla\xi-2Bv\xi$.
+Use the log drift above to replace $(q-1)v^2$ in the integral.
+Expanding the last term of \eqref{cp-odd} then gives
+\eqref{cp-odd-tilt} since $\mu_0 f\cdot\nu=w-1$.
+
+Set $v_0=2\E l^2/\Lambda\le1$ and $A_0=1+\mu_0(1-\zeta)$.
+At $t=J$ the polynomial $(\mathcal H-A_0^2)/p^2$ is a quadratic
+with positive leading coefficient and negative discriminant.
+Also $(p-w)^2=(A_0+\mu_0\zeta p)^2 l^2$.
+The pure regression term is bounded by $\mu_0^2\tau\E|f|^2$
+by $S\preceq.73 F$ and projection onto the normal coordinates.
+At $t\le J$, completing a square bounds $|f|^2$ by
+\[
+ l^2\left[(1-\zeta)^2+\eta^2J+
+ \frac{\zeta^2(1-\zeta)^2}{\eta^2-\zeta^2}\right].
+\]
+Denote half the bracket times $\mu_0^2\tau$ by $P_0$.
+Above $J$ the additional term in $|f|^2$ is at most
+$\eta^2t(t-J)_+$. As $h\le |X|^2/\epsilon$ by convexity,
+$p^2|X|^2\le t^2/4$ and $\E |X|^2/\Lambda<90$,
+the total tail loss divided by $\Lambda$ is at most
+\[
+ 90\mu_0^2\eta^2[(J^2c_1+2Jc_2+c_3)/4+\tau P^2(Jc_1+c_2)]<.0007.
+\]
+
+It remains to bound the mixed term. Put $g_0=\nu^\top C_0\nu$,
+$g=g_0-\E g_0$, $G=bg$, $H=abY^\top C_0\nu$, $W=(G+H)/2$,
+$T_0=1-p$. These fields $G,H,W,T_0$ are centered. Expanding $f$ gives
+\[
+ b\E f^\top C_0\nu/\Lambda=e+(\eta-\zeta)b\E l^2g_0/\Lambda,\qquad
+ e=\E T_0W/\Lambda .
+\]
+Using $g_0\le.86-a$, \eqref{cp-odd-tilt} implies
+\[
+ \frac{\tr\mathcal R}{\Lambda}
+ \ge A_0^2-1-.0007-(2\mu_0 e+.027v_0),
+\]
+since $P_0+\mu_0(\eta-\zeta)P(.86-.125)-A_0\mu_0\zeta/32<.027$.
+With $d_W=\mathcal J(T_0,W)/\Lambda$, $q_W=\mathcal J(W,W)/\Lambda$,
+Cauchy in $\mathcal Q$ and $2\E$ gives for $m_1=.027$
+\begin{equation}\label{cp-reflection}
+ 2\mu_0 e+m_1 v_0\le
+ \tfrac12[\mu_0 d_W+m_1+
+ \sqrt{\mu_0^2 q_W+2\mu_0m_1 d_W+m_1^2}].
+\end{equation}
+Indeed add $\mathcal J$ and $2\E-\mathcal Q$ on $T_0,\mu_0W+m_1T_0$,
+using $\mathcal J(T_0,T_0)=\Lambda$.
+
+We detail the estimates $d_W<.161$, $q_W<.168$.
+Write
+\[
+ \begin{aligned}
+ \Gamma&=b^2\E|C_0\nu|^2/\Lambda,& X_1&=b^2\E g^2/\Lambda,\\
+ Y_1&=b^2\tr C_0ZC_0^\top/\Lambda,& Z_0&=b^2\E qg_0^2/\Lambda,\\
+ V_1&=b^2\E|C_0^\top Y|^2/\Lambda,& d_g&=-b\E qg/\Lambda .
+ \end{aligned}
+\]
+Then $0\le X_1\le\Gamma\le\tau D_0$, $Y_1\le\tau(D_0-\Gamma)$,
+$V_1\le1.018(D_0-\Gamma)/.47$ by the two operator bounds and
+$\Sigma\preceq[1+b^2/(4(1-b^2))]I$, the latter by $S\succeq M^2$
+from the Gram inequality. Since $\E g_0=\Lambda D_0/b$, substitution
+of $Z=S-bCS+\mathcal R$ gives
+\[
+ d_g=\Gamma+B(D_0-1)-\Lambda D_0-b\tr(C\mathcal R)/\Lambda
+ \le \Gamma+(.041-.47/16)(.40)<.27 .
+\]
+For centered $\psi$, $\mathcal J(T_0,\psi)=-\E q\psi$.
+Consequently $2d_W=d_g+BD_0$, as required.
+
+To bound the gradient let $c_0=\E g_0$, $v_g=\E qg^2$,
+$U=\E|\nabla g|^2-v_g$, $Y'=Y_1\Lambda/b^2$.
+The skew difference $A(C_0-C_0^\top)\nu$ has zero weighted divergence.
+Thus $\E|\nabla g|^2\le4\E|AC_0\nu|^2$ and the same bound holds
+with $C_0^\top$. As $A^2\preceq q\Pi$,
+\[
+ U+v_g\le4Y'-4v_g-8c_0\E qg-4c_0^2Q .
+\]
+Also $\mathscr Dg=2(C_0:A^2-qg_0)$ and
+$|C_0:A^2|\le\sqrt q|\Pi C_0 A|$ give
+$U\le2v_g+2c_0\E qg+Y'-(U+v_g)/4$.
+Multiply the two inequalities by 7 and 20 and add, as in
+S98zzf~(F.1). This gives $b^2 U/\Lambda\le1.5Y_1$ and
+$b^2\E|\nabla g|^2/\Lambda\le1.5Y_1+Z_0$, using
+$2.5d_g\le1.875D_0 Q$.
+
+For $h_0=Y^\top C_0\nu$, the affine drift and the divergence
+of $\Pi C_0\nu$ give, on centered $\psi$,
+\[
+ \mathcal J(\psi,h_0)=2\E\nabla\psi\cdot\Pi C_0\nu+b\E\psi g .
+\]
+Indeed $(\mathscr D+1+q)h_0=2A:C_0+bg_0$ and
+$\operatorname{div}_\gamma(\Pi C_0\nu)=A:C_0+bg_0-h_0$.
+Since $\nabla h_0=\Pi C_0\nu+A C_0^\top Y$, Cauchy yields
+\[
+\begin{aligned}
+ \mathcal J(G,G)/\Lambda&\le1.5Y_1+X_1,\\
+ \mathcal J(G,H)/\Lambda&\le BX_1+2a\sqrt{(1.5Y_1+Z_0)(\Gamma-X_1)},\\
+ \mathcal J(H,H)/\Lambda&\le a^2[2(\Gamma-X_1)+\sqrt{V_1(4Y_1-4Z_0+b^2 X_1)}].
+\end{aligned}
+\]
+In the last line pair $C_0^\top Y$ with $2AC_0\nu+bg\nu$.
+Combining the radicals by Cauchy eliminates $Z_0$ and gives
+\[
+\begin{aligned}
+ q_W&\le (1.5Y_1+X_1)/4+BX_1/2+a^2(\Gamma-X_1)/2+\sqrt{U_1U_2},\\
+ U_1&=a^2(\Gamma-X_1)+a^4V_1/4,\qquad U_2=2.5Y_1+b^2X_1/4.
+\end{aligned}
+\]
+Use $(U_1/.051+.051U_2)/2$ for the root. After inserting upper
+bounds the expression increases with $D_0$ and is affine in
+$(\Gamma,X_1)$. At $D_0=1.40$ the three vertices
+$(0,0),(\tau D_0,0),(\tau D_0,\tau D_0)$ give $q_W<.168$.
+The right side of \eqref{cp-reflection} is below $.131$.
+Thus $\tr\mathcal R/\Lambda>.40$, a contradiction.
+All the scalar tests in this proof are in \texttt{rank16}.
+Finally \eqref{cp-paid} gives
+$L/T<[(1-\tau)(1+.40(1-.041)^2(1+.47/16)^2)]^{-1}<.89$.
+\end{proof}
+
+\subsection{Two bounds on the exterior integral}\label{cp-kernel}
+
+Put $p_c(t)=t/(1+ct)$ and
+\[
+ I_c(t)=\int_0^t p_c(r)\,\diff r,\qquad
+ g_c(q)=\int_0^\infty e^{-bt-t^2/2-qI_c(t)}\,\diff t,\qquad
+ F_c(q)=\partial_c g_c(q),\qquad D(c)=g_c(1-bc).
+\]
+Primes on $g_c,F_c$ denote derivatives in $q$. All differentiations
+below admit Gaussian bounds times polynomials. Set $f_1=F_a(1)$,
+$\sigma=F_a'(1)/f_1$, $\delta=x/b-y$, $h=\E(s-1)^2(s+1)/b^2$.
+
+\begin{lemma}\label{cp-exterior}
+In the rows of \eqref{cp-inputs}, $0\le\sigma\le.275$,
+$\delta_0<\delta<1/2$, $f_1>f_*$ and
+\begin{align}
+ \delta[(1-b^2)f_1+b(\beta-\rho\delta)]
+ &\le [D(x)-D(a)]/b \label{cp-lower-kernel}\\
+ &\le f_1\Psi_\sigma+b(.1738 L+.1325 h)-.046B^2/b.\label{cp-upper-kernel}
+\end{align}
+Here the constants are
+\[
+ \begin{array}{c|rrrr}
+ k&\delta_0&f_*&\beta&\rho\\\hline
+ 16&.322&.102&.166&.094\\
+ 15&.361&.101&.165&.095\\
+ 13,14&.392&.098&.161&.097
+ \end{array}
+\]
+\end{lemma}
+\begin{proof}
+We give the scalar details because the linear term in
+\eqref{cp-upper-kernel} changes sign. The function \texttt{kernel}
+verifies the following rational bounds using the degree-eleven lower
+Taylor polynomial for the exponential at negative arguments and
+$1.77245385<\sqrt\pi<1.77245386$.
+
+\emph{The lower bound.}
+Write $A_t=\int_0^t p_c^2$, $B_t=\int_0^t p_c^3$.
+Jensen gives
+\[
+ I_c\ge\frac{t^2}{2(1+2ct/3)},\qquad
+ t^2/2-I_c\ge\frac{ct^3}{3(1+.75ct)},\qquad
+ A_t\ge\frac{t^3}{3(1+.75ct)^2}.
+\]
+For the moving argument $1-bc$ in \eqref{cp-lower-kernel},
+integrate the first bound against $e^{-bt-t^2/2-(1-bc)I_c}$.
+Bound the mean of the factor multiplying $t^2e^{-t^2}/2$ from below
+by the exponential of its mean logarithm. Use the second bound with
+weights proportional to $t^5e^{-t^2}$.
+As the moments of orders $1,2,3,4$ under $t^2e^{-t^2}$ after
+normalization are $2/\sqrt\pi,3/2,4/\sqrt\pi,15/4$, this yields
+\[
+ -g_c'(1-bc)\ge
+ \frac{\sqrt\pi}{8(1+2c(1.129)/3)}
+ \exp\left[-1.129P+.75b_0c+
+       \frac{(1-Pc)c(2.256)}{3(1+.75c(3.75)/2.256)}\right]>\beta .
+\]
+For the last sign split $[b_0/2,P]$ into 128 equal intervals,
+taking each factor at its adverse endpoint.
+Similarly, using $t^3e^{-t^2}$ for $f_1$ gives
+\[
+ f_1\ge\frac{\exp[-1.33P+3.323A_+/(3(1+.75 A_+\cdot6/3.323))]}
+                  {6(1+.75 A_+\cdot1.33)^2}>f_* .
+\]
+Here the bound decreases with $a$, so $a$ has been replaced by $A_+$.
+
+For $b/2\le c\le b$ put $w=\sqrt{2I_c}$, $J=\diff t/\diff w=w/t+cw$.
+Comparison in this differential equation gives $t\ge w+cw^2/3$
+and $J\le e^{2cw/3}$. Thus
+$Je^{-bt-t^2/2}\le e^{-.675w^2}$, since
+$2\sqrt{(b-2c/3)c/3}+bc/3>.175$ at both endpoints and hence between.
+Also $B_t\le w^4/4$ by $p_c\le w$.
+The integrand of $\partial_{cc}g_c(1)$ has multiplier $A_t^2-2B_t$.
+Use Jensen under $t^6e^{-t^2}$ for the positive term and the
+preceding Gaussian bound for the negative one, as in S98zza~(A.6).
+This gives
+\[
+ \partial_{cc}g_c(1)\ge
+ \frac{15\sqrt\pi}{144}\frac{e^{-1.806P}}{(1+.75\cdot1.806P)^4}
+ -\frac{3\sqrt\pi}{16(1.175)^{5/2}}>-2\rho .
+\]
+Integrate $D'(c)=F_c(1-bc)-bg_c'(1-bc)$ from $a$ to $x$, using
+$F_c(1-bc)\ge(1-b^2)F_c(1)$, to obtain \eqref{cp-lower-kernel}.
+The $\delta$ bounds follow from Lemma~\ref{cp-strips}.
+
+\emph{The two tangents.}
+The exterior formula and Jensen for the concave function $-I_c$
+with weights $\kappa_i^2/q$ give $D(x)\le\E g_\theta(q)$.
+At fixed $q\le9$, $g_c(q)$ is concave in $c$ by
+RANK-R156 (\emph{Concavity in the reciprocal radius and a reverse exterior gain}),
+\S1. Indeed integration by parts gives
+$(1+q)\int A_t^2e^{-V}\le\int (A_t^2/p_c)'_t e^{-V}$
+for $V=bt+t^2/2+qI_c$. In
+$[(20/9)B_t-(A_t^2/p_c)'_t]/p_c^4$ the coefficient of $(cp_c)^j$ is
+\[
+ \frac{2(j+1)(j-6)}{9(j+3)(j+4)}
+ +\sum_{i=0}^j\frac{4}{(i+2)(i+3)(j-i+2)(j-i+3)} .
+\]
+The first two vanish and the others are positive by checking
+$j=2,\ldots,5$. This proves the sign since $20q\le18(1+q)$.
+For $s>3$, the tangent error at $a$ is at most
+$.018(s-1)^2(s+1)$. Indeed
+$g_\theta(q)\le g_s(q)\le2/s-b/s^2$ by integrating
+$(1+st)e^{-(b+s)t}$, while
+$g_a(q)\ge g_0(q)\ge1.188/s-b/s^2$ by $e^{-bt}\ge1-bt$.
+Also $F_a(q)\le2q/[3(1+q)^2]$ from $A_t\le w^3/3$.
+Use $.812/3+.164(2/27)<.288$.
+
+For the second tangent write, as in S98zy~\S1,
+\[
+ F_a(q)=q\int_0^\infty u e^{-(1+q)u}W(u)\,\diff u,\qquad
+ W=e^{-bt-t^2/2+u} A_t/(p_a u),\qquad u=I_a(t).
+\]
+The last ratio is the mean of $z$ under weights
+$z/(1-vz)^2$ on $[0,1]$, $v=ap_a(t)$.
+Its derivative in $v$ is the covariance of $z$ with $2z/(1-vz)$,
+between zero and $2(1-\E z)/(1-v)$. Thus the logarithmic derivative
+of the ratio in $t$ is at most $a/(1+at)$ since $\E z\ge2/3$.
+Consequently $W$ decreases and
+\[
+ 0\le\gamma=-u W'/W\le b(\sqrt{u/2}+au)+a(\sqrt2 u^{3/2}+au^2),
+\]
+using $\sqrt{2u}\le t\le\sqrt{2u}+au$.
+For expectation $E_j$ under weights $u^je^{-(1+q)u}W(u)$,
+integration by parts gives $(1+q)E_j u=j+1-E_j\gamma$.
+Increasing moments are at most the corresponding gamma moments
+without $W$. At $(a,b)=(.164,.283)$ these give upper bounds
+$.55,.37$ for $E_1\gamma$ at $q=1,q\ge2$, respectively.
+Thus $\sigma=E_1\gamma/2$ at $q=1$ is in $[0,.275]$.
+Furthermore $F_a''$ has the sign of $qE_2 u-2$ and $F_a'$
+that of $1-qE_1u$. Hence $F_a$ is concave until 2 and decreasing
+thereafter. Its tangent at 1 is a global upper bound.
+
+\emph{Combining the tangents.}
+Apply this last bound only to $\theta F_a(q)$, since $\theta\ge0$.
+For the rest use R187~\S\S2--3 in
+\nolinkurl{replays/angular/original/R187.md}. We give a shorter
+estimate on the present pressure range. At $w=\sqrt{2I_a(t)}$,
+$r=aw$, $T_0=t/w$ and $J=1/T_0+r$, differentiating at fixed $w$
+shows that $g_a-aF_a$ is the Laplace transform in $q$ with factor
+$e^{-qw^2/2}$ and density
+\[
+ e^{-bt-t^2/2}J[T_0^{-2}+w(b+t)(J-T_0)] .
+\]
+Indeed $rT_0'=J-T_0\ge0$ by the increasing solution $t/w$
+(or $2I_a\ge t^2/(1+at)$), and $J-rJ'=J/T_0^2$.
+This density is at most $e^{-.204w-w^2/2}$. To see this remove
+$e^{-bw-w^2/2}$ and bound the remaining factor by
+\[
+ e^{-X}(Y_0+K_0 X),\qquad X=(T_0-1)w[b+(T_0+1)w/2],
+ \quad Y_0=J/T_0^2,\quad K_0=\frac{2T_0J(J-T_0)}{T_0^2-1}.
+\]
+The differential equation gives $T_0\ge1+r/3+r^2/(36+6r)$
+by substitution, with residual $2r^3/[(r+6)^2(r^2+6r+12)]$.
+Both $Y_0,K_0$ decrease with $T_0$ at fixed $r$ when $J\ge T_0>1$.
+Substitution and clearing denominators give $Y_0\le1$ and
+$K_0\le1+1.05r$ through $.58$, $K_0\le1+2r$ everywhere.
+For $r\le.58$, maximizing in $X$ bounds the log by
+$(1.05r)^2/[2(1+1.05r)]\le.046w$ using
+$(1+z)\log(1+z)-z\le z^2/2$. Above $.58$,
+$X\ge rw(.25+w)/3>4r$, and $1+X+X^2/2$ suffices.
+
+The $q$-tangent remainder of $e^{-qw^2/2}$ is nonnegative.
+Use the degree-four upper Taylor polynomial of $e^{-.204w}$.
+With $v=\sqrt{1+q}$ and $c=.204$ the integrated majorant is
+\[
+ \sqrt{\pi/2}\,(v^{-1}+c^2v^{-3}/2+c^4v^{-5}/8)
+ -cv^{-2}-c^3v^{-4}/3 .
+\]
+Its tangent remainder at 1 divided by $(s-1)^2(s+1)$ is below
+$.1325$, and below $.1145$ for $s\ge3$, absorbing the preceding tail.
+For explicit verification, the remainder of $v^{-j}$ divided by
+$(q-1)^2$ equals
+\[
+ \frac{\sum_{i=0}^j \phi_i R^{j-i}v^i}{2R^{j+2}v^j(R+v)^2},
+ \qquad R=\sqrt2,\quad
+ \phi_i=2(i+1)\ (i<j),\quad\phi_j=j .
+\]
+Keep even $j$ exact and decrease $R$ to $1.4142$ for odd $j$.
+With $v=(1+u^2)/(1-u^2)$, $s=2u/(1-u^2)$, the cleared differences
+have positive Bernstein coefficients on the intervals cut at
+$0,.25,.5,.72,1$, using the smaller bound on the last interval.
+
+Finally $-g_a'(1)\le-g_0'(1)<.1738$ by $F_c'(1)\ge0$ for
+$0\le c\le a$ and integration of the degree-six exponential bound
+at $b=.22$. Also, using $M=8/(3\sqrt\pi)$ and Jensen with
+$t^4e^{-t^2}$ as in R187~\S1,
+\[
+ \tfrac12 g_a''(1)\ge\frac{3\sqrt\pi}{64}
+ \frac{\exp[-bM+aM^3/(3(1+.75aM))]}{(1+2aM/3)^2}>.046 .
+\]
+Since $g_a''$ decreases, retain this quadratic term when bounding
+$D(a)=g_a(1-B)$ below. The linear term from $g_a$ then costs
+at most $.1738\Lambda$. This proves \eqref{cp-upper-kernel}.
+\end{proof}
+
+\subsection{The three quadratic contradictions}\label{cp-contradictions}
+
+\begin{proof}[Proof of Proposition~\ref{cp-proposition}]
+Use the rows of \eqref{cp-inputs}. Take $r=\sqrt{r_J/T}$ for
+$T>0$, and $r=0$ for $T=0$, when $L=r_J=0$.
+For either angular pair with $\omega=3.2,9$ write
+\[
+ \begin{aligned}
+ H&=\ell+\lambda r,\quad
+ K_0=1-(1-B_+/2)r^2+B_+\lambda r-b_0^2\ell/4,\quad
+ Z_\omega=c_\omega K_0+.766P H,\\
+ A_{\eta,t}^\omega&=\tfrac12t_\omega Z_\omega
+  +\frac{\eta^2P^2\ell}{t_\omega(2-1.25P)}
+  +\eta P\mu_+\lambda r,\qquad t_\omega=3.2t/\omega .
+ \end{aligned}
+\]
+Then
+\[
+ \sqrt{V_Az}+\eta b\sqrt{Lj}\le V/(6.4t)+A_{\eta,t}^\omega T .
+\]
+Indeed pay $V/(2\omega t_\omega)+\omega t_\omega z/2$ for the first
+root and cancel the $z$ term by Young's inequality in
+\eqref{cp-angular-budget}. Use \eqref{cp-retained} and collect
+the terms before increasing $L$ to $\ell T$, since only the
+combined coefficient is positive, by $.766P>5.59b_0^2/4$.
+
+Use $(\tau,t)=(.43,.43),(.41,.39),(.40,.37)$ in row order.
+By \eqref{cp-projection},
+$CT\le V$ for $C=6.4\tau(1-B_+\ell-A_{1,\tau}^{3.2})$.
+The check below gives $C>0$, so $u_0=CT/V\in[0,1]$.
+As in R189~\S2, use the other angular pair separately in
+\eqref{cp-diamond-price}. Put
+\begin{align*}
+ E_0&=\frac{4V}{3(1-B_+)}
+       \left[\frac C{6.4t}+u_0A_{1/4,t}^{9}\right]
+       -\frac{u_0V(1-B_+\ell)}{3(1-b_0^2/2)},\\
+ H_0&=u_0VH+Y_+\left[
+       \frac{B_+C+u_0P^2(\ell+(\lambda+r)^2/2)V}{1+m_-}
+       +\frac{u_0P^2\ell V}{1.979}\right],\\
+ D_0&=\delta_0(1-P^2)C-\sigma u_0V-(1-\sigma)E_0.
+\end{align*}
+For the negative term use $T-BL\ge(1-B_+\ell)T\ge0$ and
+$B\ge b_0^2/2$. Also
+$h=H_*+y[1-m+b^2L/(1+t_*)]$, whence $Ch\le H_0$ by
+Lemma~\ref{cp-radial}. The last term in \eqref{cp-diamond-price}
+saves at least $.012 bL$ after multiplication by $f_1$,
+since $f_*b_0/2>.012$. The lower bound
+\eqref{cp-lower-kernel} increases with $\delta\le1/2$.
+Together the two exterior estimates require
+\begin{equation}\label{cp-terminal}
+ f_1D_0+[\delta_0b_0(\beta-\rho\delta_0)+.046b_0^3/4]C
+           -P(.1618\ell u_0 V+.1325H_0)\le0 .
+\end{equation}
+
+At each corner $u_0=0,1$, $\sigma=0,.275$, the function
+\texttt{terminal} checks the minima of $C$, $D_0$ and the left
+side of \eqref{cp-terminal} at $f_1=f_*$. It recovers each
+quadratic from its values at $0,1,-1$, checks its positive
+leading coefficient and completes the square over all real $r$.
+The respective strict lower bounds are
+\[
+ \begin{array}{c|rrr}
+ k&C&D_0&\text{left side at } f_*\\\hline
+ 16&1.068&.0887&.000666\\
+ 15&.856&.1371&.003421\\
+ 13,14&.790&.1923&.014781
+ \end{array}
+\]
+Separate affinity gives these signs throughout the rectangle.
+Since $D_0>0$, increasing $f_1$ only strengthens the contradiction.
+This eliminates every $49\le n\le62$ on the same minimizing factor.
+\end{proof}

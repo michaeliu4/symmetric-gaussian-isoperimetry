@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "replays/outer1/independent_radial.py", line 107, in <module>
+    for tag in sys.argv[1:] or ['66','78','76']:globals()['run'+tag]()
+                                                ^^^^^^^^^^^^^^^^^^^^^^
+  File "replays/outer1/independent_radial.py", line 103, in run76
+    else:mins[3]=min(mins[3],lower(4*a*c-t*z*z,76,0,'S76 disc'))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "replays/outer1/independent_radial.py", line 18, in lower
+    v=min(bern(p,N)); assert v>q(bnd),(label,float(v),bnd);return float(v)
+          ^^^^^^^^^
+  File "replays/outer1/independent_radial.py", line 16, in bern
+    return [sum(p.get((j,),0)*QQ(comb(i,j),comb(N,j)) for j in range(i+1)) for i in range(N+1)]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "replays/outer1/independent_radial.py", line 16, in <genexpr>
+    return [sum(p.get((j,),0)*QQ(comb(i,j),comb(N,j)) for j in range(i+1)) for i in range(N+1)]
+                ~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+KeyboardInterrupt

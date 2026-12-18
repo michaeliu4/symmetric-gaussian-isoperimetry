@@ -1,0 +1,13 @@
+Aperture, coefficient powers, remainders, cap and pressure margins passed.
+Root-domain bounds passed.
+Reconstructed roots: [('B201-seam', 8), ('B203-seam', 14), ('R196', 104), ('R197', 52), ('R198', 216), ('R199', 162), ('R200', 504), ('R201', 363), ('R202', 99), ('T192', 3), ('T193', 2), ('T194', 1), ('T195', 6), ('T197', 8), ('T198', 4), ('T199', 23), ('T199b', 1), ('T200', 42), ('T201c', 104), ('T204', 26), ('T206', 112)]
+All 1,854 affine root boxes contain the required exact domains. One duplicate pilot and two Q32 jobs accounted for.
+T203 historical forest parity checked: 30 rows and 210 roots
+T205 historical forest parity checked: 78 rows and 910 roots
+04b794b46b4452e9a960ea951963ea835c050f212fc0b1dca0513826a592979f directed.hpp
+a59fefd192da46fe6b9fbba9b3f4cf215022c70beb872119ffd51b879559d495 monitor.hpp
+e0861f4f0a4139037e3f4db7e8e5cc7c074069ad710241f597c17f75e03d0bdd psd.hpp
+eb2341a2e8865900eb03157e19d9d8b66c675a3369d5dcb422119c1c1d7bc3ca prepare.py
+0a7267d4db57cf93b574c6f145f77f6011d7f31d1cf830ea758efca5670a8530 method.tex
+c0916338e025de510d4c92a28ed1b062bf0151f11368547f0534c97f54a3879a inputs/jobs.json
+Current generated inputs, ordered by C++ filename f179d7c13bf96bafeca61c0e08c1737b68d1d8533c155f0885cb2239b0660652

@@ -1,0 +1,112 @@
+[
+  {
+    "name": "R119-chi7-hazard-caps-replay.py",
+    "git_blob_sha": "be9b887539cb476d2d4094cc0b7c7803cb7bc634",
+    "sha256": "c2ed52507782c94dcc24d4e0eae250055fbf805b9ca017ecaea7f7c0ff4e15c2"
+  },
+  {
+    "name": "V074-CHI7-RANK-EIGHT-AND-EXACT-KNOT.md",
+    "git_blob_sha": "2e753bee57659161a2e067351d67bb814bf5eebe",
+    "sha256": "362dee9be27839ae5205a7552badb773113d2b07d6ce47f3b7f3cee536110a9e"
+  },
+  {
+    "name": "G104-chi7-input-check.py",
+    "git_blob_sha": "423977e4db72220d1a0894ebe27772bab8c055d7",
+    "sha256": "3cd3b3987d03b7334ace509a2866d3a2621ab4b396d4f72833389233981046ab"
+  },
+  {
+    "name": "S094-chi7-ranks-11-13-independent.js",
+    "git_blob_sha": "79ce4fb0879d04170af08c805de06ce8f6241eeb",
+    "sha256": "b6400fa3266d997dfabe8ab39ff150e51e861e661ecb8e163c7af5b9a4807a2a"
+  },
+  {
+    "name": "V074-chi7-rank-8-replay.py",
+    "git_blob_sha": "8f63bfd092754eb143a0cd6fc336c6ba6200043c",
+    "sha256": "4fc15cec859697e14b3b26dfb29a4d2153d87a5a04a7f9de06fbd45ee184c7bc"
+  },
+  {
+    "name": "V076-CHI7-RANK-TEN-SHIFTED-SPECTRAL-VARIANCE.md",
+    "git_blob_sha": "ab24a65d18cf43b023fb49c800a23911e30be4fd",
+    "sha256": "d95ce51443f89c81f7403bdfddf9c742393fcb80003f5657acefffb63528e471"
+  },
+  {
+    "name": "R117-118-chi7-support-replay.js",
+    "git_blob_sha": "c6ff145f9c23123dce137a63f3962ff34ddb2ce3",
+    "sha256": "84e72168d53468255848cdf04fadccf608c9c1c7fa65657b69c326b94a3fff0c"
+  },
+  {
+    "name": "V074-chi78-independent-knot.py",
+    "git_blob_sha": "4e8c903246715f482974c22d4d659b62e63ef8e9",
+    "sha256": "016752c2786e1aa4f2384c0321e32b4d3187aa97c559a40c52de45a3523954a6"
+  },
+  {
+    "name": "G101-chi7-aperture-replay.py",
+    "git_blob_sha": "c265a78b6d5d2c012fd7df3179f78e0c01f0961f",
+    "sha256": "3058008b2deb7a64952183c5045a4e5fe25d2409d9b9bb331c75d7a2ed81cdc5"
+  },
+  {
+    "name": "G104-chi7-ranks-29-35-replay.py",
+    "git_blob_sha": "02839c3df38a422a3785d99e9e3f136adb65b50f",
+    "sha256": "0403da54fdb03a4b744dd73cc5b90d8962b5d5206682cb9417e401e54c766607"
+  },
+  {
+    "name": "R117-119-CHI7-SUPPORT-AND-CURVATURE-APERTURE.md",
+    "git_blob_sha": "732e37c726d5816f8f97baa9dd01a49acae47f25",
+    "sha256": "b7592341ab92219a4dfef8ec090eef8699cc72f5c1d333b5a126e6b94fb8445e"
+  },
+  {
+    "name": "S094-chi7-ranks-11-13-replay.py",
+    "git_blob_sha": "0691a96257b3d5a1b5def06b20abe152586dc217",
+    "sha256": "a86a4115e0908073e5888917afe00f589154ea70e71d0a37ea5c896f9e3bc169"
+  },
+  {
+    "name": "V076-chi7-rank-10-replay.py",
+    "git_blob_sha": "8849ce4dd900c30f45e40b8d9d99efd32c944e00",
+    "sha256": "00d15bb7ca74a53df6ebfd61b4cd6f7f03eccd1724dd33ab5485a87187c2ddf7"
+  },
+  {
+    "name": "G106A-chi7-replay.py",
+    "git_blob_sha": "1ce04b00f923697aa55d9d1e7065f0363b5606e8",
+    "sha256": "348599445c0d8602eb0a4de75dcd5b1b3b482e9cb39d9372bc1b643fbbf2013f"
+  },
+  {
+    "name": "G103-chi7-ranks-36-40-replay.py",
+    "git_blob_sha": "c43f1561109dce21282786b14d0b6edbb841ab60",
+    "sha256": "c9c3cccd18cc7b5d97128d99eb265de1d877ff63879e7b717aba9f9818db763d"
+  },
+  {
+    "name": "G106C-chi7-replay.py",
+    "git_blob_sha": "f5a55c2915d9d8fd6745102ea476593ed814eeb6",
+    "sha256": "2a34254e4d1186a107f51b9df4039ff6c513c4b0f5a6880bfa389259cde1e4d7"
+  },
+  {
+    "name": "G105-chi7-ranks-14-16-replay.py",
+    "git_blob_sha": "6125e13f6de786d789d7240f98c25d754c87a378",
+    "sha256": "5a5d3bef848a24cf4ccd25519d49b43f6c3827f0576a7afca3a7a35d1eab3019"
+  },
+  {
+    "name": "R119a-chi7-lower-pressure-replay.py",
+    "git_blob_sha": "a1b9611adea4f86acae0f7988e8bdb3310f3c0b3",
+    "sha256": "f48a0cfcb333587093fa2c5311cd29bbf4e7903d77e8307647625db7096239dd"
+  },
+  {
+    "name": "V075-chi7-rank-9-independent.js",
+    "git_blob_sha": "3d4a3ff5d7dcfe4e0d6e91cfe371d54e4a69b096",
+    "sha256": "ed75299a08d14471f226603923ff0e8777edf238803542b10c72c29bc66d0541"
+  },
+  {
+    "name": "V075-CHI7-RANK-NINE-SIGNED-TRACE-CREDIT.md",
+    "git_blob_sha": "5e3c6096a5384ca5a61f8c150c111ceec971c4a7",
+    "sha256": "8fd699758d9dc0f4043b249cc6ef04c923d564e93bcfe154ffc442c455e0548c"
+  },
+  {
+    "name": "G106-chi7-exact-aperture-preflight.py",
+    "git_blob_sha": "74654758adadd20f725c2bf991b5224e7bb10cf0",
+    "sha256": "eed06afc190cdccda134306e02c7b5122a36b2d6df983146442b80b70ed0c9a8"
+  },
+  {
+    "name": "G106B-chi7-replay.py",
+    "git_blob_sha": "13c4b61488965f630e192bf6e70b539d6cc01083",
+    "sha256": "a731210f61f49cd97c4d4516ef4ae68a04b0b895a9434cf7eecf8c559531221e"
+  }
+]

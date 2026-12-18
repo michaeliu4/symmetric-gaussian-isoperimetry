@@ -1,0 +1,18 @@
+R229 row 1 k=13: K=1.873313014083, normalized loss<0.071291244941, slack>1.802021769142, coefficient>8.718016929523, trace_relative<0.000163515634739
+R229 row 2 k=13: K=1.919364590632, normalized loss<0.077657473033, slack>1.841707117599, coefficient>8.910011025059, trace_relative<0.000157084024453
+R229 row 3 k=13: K=2.049851922760, normalized loss<0.086775330062, slack>1.963076592698, coefficient>9.497185473649, trace_relative<0.000137962751311
+R230 row 1 k=13: K=2.246060133426, normalized loss<0.092883837913, slack>2.153176295513, coefficient>10.233582450124, trace_relative<0
+R230 row 2 k=13: K=2.129642410127, normalized loss<0.094006728879, slack>2.035635681249, coefficient>9.097329071339, trace_relative<0
+R232 row 1 k=12: K=2.177134054446, normalized loss<0.091762285828, slack>2.085371768618, coefficient>9.596074439850, trace_relative<0
+R232 row 2 k=11: K=2.101781492885, normalized loss<0.095636521923, slack>2.006144970962, coefficient>8.825967266736, trace_relative<0
+R232 row 3 k=12: K=2.103303311734, normalized loss<0.097254741022, slack>2.006048570712, coefficient>8.684843204608, trace_relative<0
+R232 row 4 k=11: K=2.069023250193, normalized loss<0.103756743487, slack>1.965266506706, coefficient>8.134518878428, trace_relative<0
+R232 row 5 k=12: K=2.389704502186, normalized loss<0.128589572334, slack>2.261114929852, coefficient>9.789109256906, trace_relative<0
+R232 row 6 k=11: K=2.099915711334, normalized loss<0.110722733557, slack>1.989192977777, coefficient>8.233553960928, trace_relative<0
+R233 row 1 k=12: K=2.336884173752, normalized loss<0.100711101461, slack>2.236173072291, coefficient>10.552581480314, trace_relative<0
+R233 row 2 k=12: K=2.400836186906, normalized loss<0.103750510721, slack>2.297085676185, coefficient>10.840030257751, trace_relative<0
+R233 row 3 k=11: K=2.190100814460, normalized loss<0.100321029052, slack>2.089779785407, coefficient>9.438724226825, trace_relative<0
+R233 row 4 k=11: K=2.231125679846, normalized loss<0.102287279592, slack>2.128838400254, coefficient>9.615136831058, trace_relative<0
+MIN normalized slack 1.802021769142033
+MIN actual coefficient 8.134518878427752
+ALL 15 CLOSED PARAMETER RECTANGLES PASS EXACTLY

@@ -1,0 +1,5 @@
+284 distinct pairs, 32 removed by trace, 252 assigned, 36 corrected. Scalar and initial trace checks OK.
+Outer phase completion records OK. All 201 last-phase high-rank strips join.
+15/16 and 16/17 recorded trees and row counts OK. Both 370-row split trees decoded.
+R202 lists 167+99, R292K, 36 spatial jobs, dual repairs, original 104 and continuation 1465 logs OK.
+Selected records and index checked. This does not regenerate all signs or prove analytic hypotheses.

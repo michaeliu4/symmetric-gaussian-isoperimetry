@@ -1,0 +1,87 @@
+{
+  "independent_apertures.py": {
+    "origin": "replays/outer34/independent_apertures.py",
+    "sha256": "6c8fba248b3bc9dd869cc6bb132c7faa626e3a6167e30c984c06f2f074f7659f"
+  },
+  "support-all-strict.js": {
+    "origin": "replays/outer34/support-all-strict.js",
+    "sha256": "2def405ce6b9c1abfccc0ae716a0cd62bc06207e089af08fe11b52e60cd35a73"
+  },
+  "support-all-locators.json": {
+    "origin": "replays/outer34/support-all-locators.json",
+    "sha256": "c8863b6fe7862b1c3dffb90050510efa2dcf4cf086d0705174200ce995f84e97"
+  },
+  "G076-independent.py": {
+    "origin": "replays/outer34/G076-independent.py",
+    "sha256": "011e31bbc0382385fad517095f5372df733bb4c6f1ba1e6c08884c1c3998004a",
+    "exact_backend": "Bootstrap selects validated local gmpy2 backend for unchanged SymPy QQ operations; frozen copy retained."
+  },
+  "S081-independent.py": {
+    "origin": "replays/outer34/S081-independent.py",
+    "sha256": "ba23af4ae42ee02964b54028c454e680793b1180ad08c567a0f322cd0ecc045a",
+    "exact_backend": "Bootstrap selects validated local gmpy2 backend for unchanged SymPy QQ operations; frozen copy retained."
+  },
+  "S081-S082-S084-independent.py": {
+    "origin": "replays/outer34/S081-S082-S084-independent.py",
+    "sha256": "c1bd38a776b7029948de2b323e8cc9f3553e66c3ba085b31585e0a418ab2d690",
+    "local_change": "Only relative shared src locator adjusted for deeper owned directory.",
+    "exact_backend": "Bootstrap selects validated local gmpy2 backend for unchanged SymPy QQ operations; frozen copy retained."
+  },
+  "independent_radial.py": {
+    "origin": "replays/outer34/independent_radial.py",
+    "sha256": "ab20c4f2728497ae9ad4c16df6bbb443e00621bc6d369bf15a0f022aaef38284",
+    "local_change": "Only relative shared src locator adjusted for deeper owned directory."
+  },
+  "g070_engine.py": {
+    "origin": "replays/outer34/g070_engine.py",
+    "sha256": "c03f89ce4b5f0eea39f894a9ce7a32d9a854a17b24c3a3213d1f5adbcd76f6b5"
+  },
+  "T093-rational-sign-replay.py": {
+    "origin": "replays/outer34/T093-rational-sign-replay.py",
+    "sha256": "e0dd6910894f4cc28c4fa1d5bfb0f834d69f474c19e4ebdabaadb65196093507"
+  },
+  "T094-rational-sign-replay.py": {
+    "origin": "replays/outer34/T094-rational-sign-replay.py",
+    "sha256": "8e2ec1b3826482186cfdea706dc5698353a93bad86c2d8bc835460b22379dc5e"
+  },
+  "T095-rational-sign-replay.py": {
+    "origin": "replays/outer34/T095-rational-sign-replay.py",
+    "sha256": "8c171ea77855df17df9d4be429c75314904b3d7bc29eca25c62f7c1e2868af95"
+  },
+  "R089-SHORT-POLES-ON-THE-BALL-ARC-SHOULDER.md": {
+    "origin": "replays/outer34/R089-SHORT-POLES-ON-THE-BALL-ARC-SHOULDER.md",
+    "sha256": "95fe49cf9c1762015bd947d5fc38204d045e828bd7a5bc0970a2170a83c311cb"
+  },
+  "_final_local_sha256": {
+    "G076-independent.py": "78571dd295e6d13cce2cc8ab63a6d8d6129856c3b3fb9669b02bb3adc806bd02",
+    "G076-independent.py.frozen": "011e31bbc0382385fad517095f5372df733bb4c6f1ba1e6c08884c1c3998004a",
+    "G076-independent.py.out": "d4b9eea591ab4c6c96ea8f2299885b16e4efdccb640b6009fbe24ef8504d6b33",
+    "R089-SHORT-POLES-ON-THE-BALL-ARC-SHOULDER.md": "95fe49cf9c1762015bd947d5fc38204d045e828bd7a5bc0970a2170a83c311cb",
+    "S081-S082-S084-independent.py": "fde9fccf6e2da27694fa910314d95ab488cc2745464ea7e9dee6b517d25317df",
+    "S081-S082-S084-independent.py.frozen": "f9f310d801df61d7f1fbdea9b2c9581012253cfaed99f70c3c13887f5aad9cac",
+    "S081-S082-S084-independent.py.out": "985fe78321ee1e95e2f809f34bc3304264ea6a8dd7047375ef0244548f9350f8",
+    "S081-independent.py": "484c999e36beb1c7f14b1e23951dd56d78b854928f530f228702e75d90021b6d",
+    "S081-independent.py.frozen": "ba23af4ae42ee02964b54028c454e680793b1180ad08c567a0f322cd0ecc045a",
+    "S081-independent.py.out": "26851d67dafbced9c1ae35337bb84bab663715ac628574b516a405829166583c",
+    "T093-rational-sign-replay.py": "e0dd6910894f4cc28c4fa1d5bfb0f834d69f474c19e4ebdabaadb65196093507",
+    "T094-rational-sign-replay.py": "8e2ec1b3826482186cfdea706dc5698353a93bad86c2d8bc835460b22379dc5e",
+    "T095-rational-sign-replay.py": "8c171ea77855df17df9d4be429c75314904b3d7bc29eca25c62f7c1e2868af95",
+    "aperture-supplement.py": "bb67b55ac07a7d20678e5f302937368fcaedd824d57cae6f0ef73a0bee910cbb",
+    "aperture-supplement.py.out": "33b47dd4ef55ccb01a74c6a9c6e9d12ba2dbba97173c7109382bfed9de0c2fce",
+    "g070_engine.py": "c03f89ce4b5f0eea39f894a9ce7a32d9a854a17b24c3a3213d1f5adbcd76f6b5",
+    "independent-apertures-tail-v2.py": "8a21687c4e0528cef0ec14c49fe60efacfe6b943443de0632dd7520fd9e42ce8",
+    "independent-apertures-tail-v2.py.out": "c208195ff33fca4ef9a74a3aa7004456b132e0a637b3fa8fe5715dd0d5a368c5",
+    "independent-apertures-tail.py": "bb11b4f276c76f35ce07120b9579b054106ebb848edb8c2d7a923a98f7b98bbc",
+    "independent-apertures-tail.py.out": "34cda688dd5dd6bc6a0a5cf6ec1971684b5644adcc39a72e5f6ffc9e4be61a56",
+    "independent_apertures.py": "6c8fba248b3bc9dd869cc6bb132c7faa626e3a6167e30c984c06f2f074f7659f",
+    "independent_apertures.py.out": "e3d62ad767559d978aa35a7b5522e01e2d20d01c9468779b9c8c2211f31c3526",
+    "independent_radial.py": "ab8780ecd0b3dfc18fdc6ae5c502513a6cc4366b5afa000bc0417cdc61a4bff7",
+    "run-owned.py": "168ae2ca6a37169456d557ad1e6c3ae67a9a725d30b2baedfa8ccf3f16bd2867",
+    "run-tail.py": "4cf134de2fcb1322d28a23f2214c9704339984b77f416fa9996e54833b0c6c15",
+    "status.json": "bd4552743c7e554892e4e534fe9cab9b0748243616efda46f21005679728ca45",
+    "support-all-locators.json": "c8863b6fe7862b1c3dffb90050510efa2dcf4cf086d0705174200ce995f84e97",
+    "support-all-strict.js": "2def405ce6b9c1abfccc0ae716a0cd62bc06207e089af08fe11b52e60cd35a73",
+    "support-all-strict.js.out": "5c795c3c72aabb75ffbf9f283d8021c57b38c455c10a8a32300e34ad706b2c11",
+    "tail-status.json": "dc1a4ec5f24a9ebd472151c0808323069ab38acd335ffc6b4bbc5d94e272f77b"
+  }
+}

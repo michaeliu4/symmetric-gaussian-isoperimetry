@@ -1,0 +1,31 @@
+{
+  "V248.py": {
+    "base_rows": 18,
+    "leaves": 7105,
+    "minimum_integer": 16603831
+  },
+  "S99ya-warm.py": {
+    "base_rows": 38,
+    "leaves": 20809,
+    "minimum_A": 0.004244855250166161,
+    "minimum_final": 1.0138409818998424e-05
+  },
+  "V247-warm.py": {
+    "base_rows": 50,
+    "leaves": 26088,
+    "minimum_A": 0.25805193817687827,
+    "minimum_final": 1.2484898459679469e-05
+  },
+  "T239-flint.py": {
+    "base_rows": 4,
+    "leaves": 1193
+  },
+  "T239a-flint.py": {
+    "base_rows": 5,
+    "leaves": 6185
+  },
+  "S99y.py": {
+    "central_leaves": 939,
+    "tail_rectangles": 25
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "R291.py": {
+    "rows": 12,
+    "least_final_margin_units_1e7": 13334
+  },
+  "R293.py": {
+    "rows": 11,
+    "least_final_margin_units_1e7": 7851
+  },
+  "R293b.py": {
+    "rows": 6,
+    "least_final_margin_units_1e7": 15622
+  },
+  "R293c.py": {
+    "rows": 8,
+    "least_final_margin_units_1e7": 973
+  },
+  "R293d.py": {
+    "rows": 4,
+    "least_final_margin_units_1e7": 2601
+  },
+  "R292K.py": {
+    "rows": 32,
+    "least_final_margin_units_1e7": 2128
+  }
+}

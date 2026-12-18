@@ -1,0 +1,36 @@
+price 1.919463154952911e-06 delta margin 1.0000000930892452e-08
+26 0.34 0.35 2.3 [-0.07380067733948174, 1.9583917202976284e-05, -0.09080296851395503] 12 [(15, 2, 11, [-0.0005146143129507405, 0.14728630616004978, 0.753574407582588, 2.4166127536676343, 5.45363422757475, 9.422701579985238, 12.63907811610321, 11.686109021582585, 0.9206133273799889])]
+seconds 3.696071
+         1185340 function calls (1172633 primitive calls) in 55.089 seconds
+
+   Ordered by: internal time
+   List reduced from 109 to 12 due to restriction <12>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+     1964   14.671    0.007   15.206    0.008 replays/chi8/tailfast.py:40(Bv)
+     1512    9.478    0.006   24.011    0.016 ../outer/G115-chi8-26-32-upper-replay.py:135(build)
+        1    5.945    5.945   52.462   52.462 ../outer/G115-chi8-26-32-upper-replay.py:84(verify)
+    69184    4.240    0.000    4.240    0.000 {built-in method math.gcd}
+    16277    3.314    0.000    4.201    0.000 replays/chi8/tailfast.py:22(__add__)
+    19998    2.832    0.000    3.408    0.000 replays/chi8/tailfast.py:27(__mul__)
+45290/32592    1.619    0.000    2.105    0.000 ../outer/G115-chi8-26-32-upper-replay.py:156(pos)
+    36834    1.403    0.000    3.070    0.000 python3.12/fractions.py:186(__new__)
+       14    1.217    0.087   10.443    0.746 ../outer/G115-chi8-26-32-upper-replay.py:21(intervals)
+     6732    1.178    0.000    1.256    0.000 ../outer/G115-chi8-26-32-upper-replay.py:7(row)
+     4588    1.086    0.000    1.099    0.000 replays/chi8/tailfast.py:29(__pow__)
+    15238    0.987    0.000    4.075    0.000 python3.12/fractions.py:710(_add)
+
+
+Traceback (most recent call last):
+  File "replays/chi8/test-tail.py", line 7, in <module>
+    try:pr.runcall(g['run'],[g['ROWS'][0]])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "python3.12/cProfile.py", line 111, in runcall
+    return func(*args, **kw)
+           ^^^^^^^^^^^^^^^^^
+  File "../outer/G115-chi8-26-32-upper-replay.py", line 194, in run
+    
+  File "../outer/G115-chi8-26-32-upper-replay.py", line 153, in verify
+    vel=G*t*(cost*Pi**2/(4*(n+2))+2*n*C*((Y0r+hx*Si+dm*Sir-u*Zg)**2+cost*Si**2)/mu)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

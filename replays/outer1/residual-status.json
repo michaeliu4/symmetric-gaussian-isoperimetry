@@ -1,0 +1,12 @@
+[
+  {
+    "tag": "kernel_residuals",
+    "exit": 0,
+    "seconds": 3.49
+  },
+  {
+    "tag": "final_support_edges",
+    "exit": 0,
+    "seconds": 1.52
+  }
+]

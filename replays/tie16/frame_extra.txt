@@ -1,0 +1,55 @@
+# Remaining normal aperture contradiction and direct/centered frame thresholds.
+lt('V190 raw centered numerator',mx(q('1.911')-q('1.277')*q('.852'),q('1.277')-(1-q('1.277')*q('.0602')*q('1.081'))*q('.493')),'.826')
+gt('V192 M upper root',q('1.961')**2-q('1.112')*q('.225')*q('1.961')-q('.225')*q('.775')/q('.052'),0)
+lt('V192 centered numerator',mx(q('1.961')-q('1.285')*(q('.775')+q('.052')*q('1.02')*q('1.961')),q('1.285')-(1-q('.06584')*q('1.285'))*q('.495')),'.8319')
+lt('V194 direct norm',(q('.241')/(q('.04965')*q('.841'))).root()+q('.128')*q('2.204')/q('.841'),'2.74')
+lt('V194 centered norm',(mx(q('2.067')-q('1.353')*(q('.759')+q('.04965')*q('1.043')*q('2.067')),q('1.353')-(1-q('.066')*q('1.353'))*q('.503'))+q('.128')*q('2.204'))/q('.841'),'1.401')
+for tag,X,s,c,qzero,k in [('V196','2.222','.847','.1244',q('1.125')*q('.05636')**2,'2.70'),('V198','2.165','.837','.1368',q('1.39')*q('.05509')**2,'2.68'),('V200','2.225','.829','.14',q('.00425'),'2.78')]:
+ X,s,c,k=map(q,(X,s,c,k))
+ first=(q('.233')/(q('.0472')*s)).root() if tag=='V196' else X/s.root()
+ lt(tag+' correlated norm',first+((c*X)**2-qzero*(k*s)**2).root()/s,k)
+lt('V196 centered norm',(mx(q('2.086')-q('1.365')*(q('.767')+q('.0472')*q('1.056')*q('2.086')),q('1.365')-(1-q('.0602')*q('1.365'))*q('.511'))+q('.1244')*q('2.222'))/q('.847'),'1.39')
+lt('V198 centered norm',(mx(q('2.054')-q('1.38')*(q('.753')+q('.04505')*q('1.068')*q('2.054')),q('1.38')*q('.98816')-(1-q('.0595')*q('1.38'))*q('.5292'))+q('.1368')*q('2.165'))/q('.837'),'1.41')
+def mu(a,X):return X*((1-(1-q('.254')**2/4)*X*X*a*a).root()-q('.127')*X*a)
+# n22's earlier one-pass normal contradiction.
+X=q('2.165');aa=q('.21226');AA=q('.22956')
+gt('V198 mu lower',mu(AA,X),'1.7469');gt('V198 c/a lower',mu(aa,X)/(1-X*X*aa*aa),'2.2827')
+gt('V198 heavy-normal lower',q('1.7469')*q('1.2827')**2/(q('.254')*(1-aa*aa*q('1.7469'))),'12.28')
+lt('V198 curvature upper',q('.88')*(21*AA*AA+q('.254')*AA-1)/AA**3,'12')
+lt('V198 M cap',mu(aa,X)+q('.254')*X*X*aa,'2.054')
+for row in rows:
+ tag=row[0];a,n,m,ss,q0,w,p,tm,tp,X,M,c,loss,inv,cN0=map(q,row[1:])
+ if tag=='V208n27':continue # inherits the n27 X and M caps; stronger inputs only.
+ cuts={'V200':['.21367','.224','.22917'],'V202n24':['.20984','.2181','.22635'],'V202n25':['.20620','.215','.2237'],'V206n26':['.20276','.210','.21635'],'V206n27':['.19948','.207','.21415']}[tag]
+ dimension={'V200':22,'V202n24':23,'V202n25':24,'V206n26':25,'V206n27':26}[tag]
+ for l,u in zip(map(q,cuts),map(q,cuts[1:])):
+  low=mu(u,X)/(q('.254')*(1-l*l*mu(u,X)))*(mu(l,X)/(1-X*X*l*l)-1)**2
+  up=(q('.612')*(dimension*u*u+q('.25342')*u-1)+q('.332')*2*q0/q('.25083')**2)/u**3
+  gt(tag+' heavy-normal contradiction',low,up)
+  gt(tag+' curvature-ratio monotonicity',-q('.612')*dimension*u*u-2*q('.612')*q('.25342')*u-3*(-q('.612')+q('.332')*2*q0/q('.25083')**2),0)
+ lt(tag+' M cap',mu(a,X)+q('.254')*X*X*a,M)
+for row in rows:
+ tag=row[0];a,n,m,ss,q0,w,p,tm,tp,X,M,c,loss,inv,cN0=map(q,row[1:])
+ hm=m/(1+tp*m);hp=X/((1-n+q('.25083')**2*n/4).root()+q('.25083')*n.root()/2)
+ if tag in ['V200','V202n24','V202n25']:
+  center,hh,cap={'V200':('1.454','.950','1.37'),'V202n24':('1.5075','.9885','1.45'),'V202n25':('1.554','1.030','1.54')}[tag]
+  center,hh,cap=map(q,(center,hh,cap));lt(tag+' pencil lower',center-hh,hm);lt(tag+' pencil upper',hp,center+hh)
+  value=hh*((1+tp*M-a*a*X*X)/ss).root()+c*X/ss
+  gt(tag+' center bound monotone',c/ss-hh*a*a*X/(ss.root()*(1+tp*M-a*a*X*X).root()),0)
+  lt(tag+' centered pencil norm',value,cap)
+  if tag!='V200':
+   k=q('2.91') if tag=='V202n24' else q('3.04')
+   lt(tag+' norm via correlation',X/ss.root()+((c*X)**2-q0*(k*ss)**2).root()/ss,k)
+ else:
+  center,hh=('1.552','1.020') if tag=='V206n26' else ('1.595','1.060');center,hh=map(q,(center,hh))
+  lt(tag+' pencil lower',center-hh,hm);lt(tag+' pencil upper',hp,center+hh)
+  zeta,normcap={'V206n26':('.0963','2.94'),'V206n27':('.0997','3.05'),'V208n27':('.0982','3')}[tag];zeta=q(zeta)
+  gt(tag+' reciprocal-normal root',zeta*zeta-q0*(3-(1+zeta)**2),0)
+  lt(tag+' reciprocal normal norm',(((1+2*zeta)*X*X+w/(a*a))/ss).root(),normcap)
+  shifts={'V206n26':[('.071','1.468',False),('.074','1.455',True)],'V206n27':[('.078','1.544',False),('.081','1.530',True)],'V208n27':[('.078','1.505',False),('.081','1.490',True)]}[tag]
+  for ds,cap,projected in shifts:
+   ds=q(ds);A=hh*hh+2*center*ds+ds*ds;D=A*a*a+(2*ds-A*tp)*a/cN0
+   gt(tag+' shift positivity',2*ds-A*tp,0)
+   V=A/ss*(1+c*c/(ss*D))
+   if projected:V=V/(1+q0*(1+ss*D/(c*c)))
+   lt(tag+(' projected' if projected else ' full')+' shifted norm',V.root(),cap)

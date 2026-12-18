@@ -1,0 +1,279 @@
+{
+  "checks": 51,
+  "records": [
+    {
+      "name": "lambda denominator",
+      "exact_margin": "3862897867/5215750000",
+      "decimal": 0.740621745098979
+    },
+    {
+      "name": "rank coefficient 16/25",
+      "exact_margin": "293956761034030463265140411719/306094513469183891851440411719",
+      "decimal": 0.9603463900819791
+    },
+    {
+      "name": "rank coefficient 69/100",
+      "exact_margin": "5567025995808740469727992860999/5810613347535933847985624860999",
+      "decimal": 0.958078891649108
+    },
+    {
+      "name": "rank coefficient 71/100",
+      "exact_margin": "5536111552267655103933293899337/5805430939157373750793881899337",
+      "decimal": 0.9536090619779539
+    },
+    {
+      "name": "rank coefficient 73/100",
+      "exact_margin": "220149623137374053068329557507/232009941231152546144085557507",
+      "decimal": 0.9488801297442595
+    },
+    {
+      "name": "rank coefficient 3/4",
+      "exact_margin": "5472964852063953428668811976013/5795066122400253556410395976013",
+      "decimal": 0.9444180163723672
+    },
+    {
+      "name": "rank coefficient 77/100",
+      "exact_margin": "776494477559316192071241859193/827126244860241922745521859193",
+      "decimal": 0.9387859258298824
+    },
+    {
+      "name": "rank coefficient 79/100",
+      "exact_margin": "10812760061010363881107217586209/11571993815475546772649691586209",
+      "decimal": 0.9343904113178977
+    },
+    {
+      "name": "rank coefficient 161/200",
+      "exact_margin": "1332022736917413840146832652549/1444231923268823304059823902549",
+      "decimal": 0.9223052859145786
+    },
+    {
+      "name": "a>.14 from defect and d<=47",
+      "exact_margin": "108303/2500000",
+      "decimal": 0.0433212
+    },
+    {
+      "name": "x>.14 from d<=47",
+      "exact_margin": "197/2500",
+      "decimal": 0.0788
+    },
+    {
+      "name": "a<.22039 directly for d>=27",
+      "exact_margin": "94373067/10000000000",
+      "decimal": 0.0094373067
+    },
+    {
+      "name": "first R292 y transition",
+      "exact_margin": "3991/5000000",
+      "decimal": 0.0007982
+    },
+    {
+      "name": "second R292 y transition",
+      "exact_margin": "9969/10000000",
+      "decimal": 0.0009969
+    },
+    {
+      "name": "integer descent 29",
+      "exact_margin": "29869/625000000",
+      "decimal": 4.77904e-05
+    },
+    {
+      "name": "integer descent 28",
+      "exact_margin": "139287/2500000000",
+      "decimal": 5.57148e-05
+    },
+    {
+      "name": "integer descent 27",
+      "exact_margin": "388283/10000000000",
+      "decimal": 3.88283e-05
+    },
+    {
+      "name": "integer descent 26",
+      "exact_margin": "127773/5000000000",
+      "decimal": 2.55546e-05
+    },
+    {
+      "name": "rank threshold above .84 28",
+      "exact_margin": "6599526783/10937500000000",
+      "decimal": 0.0006033853058742858
+    },
+    {
+      "name": "affine roof contradiction 28",
+      "exact_margin": "95295365119433/157937500000000000000",
+      "decimal": 6.033738986588556e-07
+    },
+    {
+      "name": "rank threshold above .84 27",
+      "exact_margin": "79733777413/42187500000000",
+      "decimal": 0.0018899858349748148
+    },
+    {
+      "name": "affine roof contradiction 27",
+      "exact_margin": "102709839922837/609187500000000000000",
+      "decimal": 1.686013582400115e-07
+    },
+    {
+      "name": "rank threshold above .84 26",
+      "exact_margin": "66136286347/20312500000000",
+      "decimal": 0.0032559402509292307
+    },
+    {
+      "name": "affine roof contradiction 26",
+      "exact_margin": "6197216263443/4583007812500000000",
+      "decimal": 1.3522159500885643e-06
+    },
+    {
+      "name": "T203 relaxed roof 21/25",
+      "exact_margin": "47/1250",
+      "decimal": 0.0376,
+      "nonnegative_suffices": true
+    },
+    {
+      "name": "T203 relaxed roof 87/100",
+      "exact_margin": "191/20000",
+      "decimal": 0.00955,
+      "nonnegative_suffices": true
+    },
+    {
+      "name": "T203 relaxed roof 87/100",
+      "exact_margin": "321/20000",
+      "decimal": 0.01605,
+      "nonnegative_suffices": true
+    },
+    {
+      "name": "T203 relaxed roof 9/10",
+      "exact_margin": "0",
+      "decimal": 0.0,
+      "nonnegative_suffices": true
+    },
+    {
+      "name": "T203 relaxed roof 9/10",
+      "exact_margin": "17/2000",
+      "decimal": 0.0085,
+      "nonnegative_suffices": true
+    },
+    {
+      "name": "T203 relaxed roof 49307/50000",
+      "exact_margin": "11781/10000000",
+      "decimal": 0.0011781,
+      "nonnegative_suffices": true
+    },
+    {
+      "name": "T203 roof below .84 is redundant",
+      "exact_margin": "133/5000",
+      "decimal": 0.0266
+    },
+    {
+      "name": "printed .729 bound is false",
+      "exact_margin": "597388163852887890266531874223/130200000000000000000000000000000000",
+      "decimal": 4.588234745413885e-06
+    },
+    {
+      "name": "corrected .72901 bound",
+      "exact_margin": "6291177108456358122620251123/1162500000000000000000000000000000",
+      "decimal": 5.4117652545861146e-06
+    },
+    {
+      "name": "mixed .73 bound",
+      "exact_margin": "1157166177108456358122620251123/1162500000000000000000000000000000",
+      "decimal": 0.0009954117652545861
+    },
+    {
+      "name": "pure .691 bound",
+      "exact_margin": "49516283120242821152638630433/145312500000000000000000000000000",
+      "decimal": 0.0003407572171715635
+    },
+    {
+      "name": "v<.85 from z>=.83",
+      "exact_margin": "7469/200000",
+      "decimal": 0.037345
+    },
+    {
+      "name": "decreasing a-dependent support bound",
+      "exact_margin": "215696854302895839/64221696400000000",
+      "decimal": 3.3586290365088494
+    },
+    {
+      "name": "angular cap 37/40",
+      "exact_margin": "20064370440798435951780208024055855503/3853920000000000000000000000000000000000",
+      "decimal": 0.005206223907293985
+    },
+    {
+      "name": "angular cap 24/25",
+      "exact_margin": "120288503510538578192727139702118883/108500000000000000000000000000000000000",
+      "decimal": 0.0011086498019404478
+    },
+    {
+      "name": "z<1.142",
+      "exact_margin": "541/250000",
+      "decimal": 0.002164
+    },
+    {
+      "name": "pure hinge .099",
+      "exact_margin": "1257747584873/15125000000000000",
+      "decimal": 8.315686511557025e-05
+    },
+    {
+      "name": "hinge derivative below .88",
+      "exact_margin": "9781/2500000",
+      "decimal": 0.0039124
+    },
+    {
+      "name": "pstar endpoint slope",
+      "exact_margin": "2995061559/62500000000",
+      "decimal": 0.047920984944
+    },
+    {
+      "name": "hinge price within support reserve",
+      "exact_margin": "3423/3125",
+      "decimal": 1.09536
+    },
+    {
+      "name": "pure R>.103",
+      "exact_margin": "2521/23000000",
+      "decimal": 0.00010960869565217391
+    },
+    {
+      "name": "pure p>45*.075^2",
+      "exact_margin": "32831507/4096000000",
+      "decimal": 0.008015504638671875
+    },
+    {
+      "name": "mixed p>45*.069^2",
+      "exact_margin": "571/200000",
+      "decimal": 0.002855
+    },
+    {
+      "name": "pure h<.28",
+      "exact_margin": "139/2500",
+      "decimal": 0.0556
+    },
+    {
+      "name": "mixed h<.29",
+      "exact_margin": "2079/40000",
+      "decimal": 0.051975
+    },
+    {
+      "name": "mixed low cubature weight >1",
+      "exact_margin": "133/1000",
+      "decimal": 0.133
+    },
+    {
+      "name": "pure low cubature weight >1",
+      "exact_margin": "6989/40000",
+      "decimal": 0.174725
+    }
+  ],
+  "pstar_925": [
+    "94916397388163852887890266531874223/130200000000000000000000000000000000",
+    "847467833822891543641877379748877/1162500000000000000000000000000000"
+  ],
+  "pstar_960": [
+    "89923833410324262432247235787132031/130200000000000000000000000000000000",
+    "100361421216879757178847361369567/145312500000000000000000000000000"
+  ],
+  "identities": [
+    "T coefficient cancellation",
+    "z coefficient cancellation",
+    "R>=.34 polynomial factorization"
+  ]
+}

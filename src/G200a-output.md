@@ -1,0 +1,31 @@
+coefficient tail: 6.732210242337492e-05
+start 1
+result 1 4 50010 11 109
+result 1 5 51099 8 77
+result 1 6 50106 6 57
+result 1 7 70494 2 41
+result 1 8 53779 2 39
+result 1 9 57911 1 35
+result 1 10 50602 1 35
+result 1 11 54270 1 35
+result 1 12 54728 1 35
+start 2
+result 2 4 50015 13 111
+result 2 5 50103 11 69
+result 2 6 50010 8 55
+result 2 7 51386 7 51
+result 2 8 52606 6 35
+result 2 9 51027 4 25
+result 2 10 52372 1 15
+result 2 11 50898 1 15
+result 2 12 56396 1 15
+start 3
+result 3 4 50002 13 402
+result 3 5 50008 13 308
+result 3 6 50012 11 284
+result 3 7 50148 11 268
+result 3 8 50082 10 236
+result 3 9 50362 9 194
+result 3 10 50053 8 120
+result 3 11 50154 7 82
+result 3 12 50156 6 66

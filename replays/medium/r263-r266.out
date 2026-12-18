@@ -1,0 +1,33 @@
+R263 size numerator margin 0.0030048970176 depth 0
+R263 translation numerator margin 0.0011501252266666667 depth 0
+R263 K numerator margin 0.0049056 depth 0
+R263 top 27/40 numerator margin 0.00017590041216 depth 0
+R263 top 1 numerator margin 0.000540144704 depth 0
+R263 L1 numerator margin 1.728e-05 depth 0
+R263 L2 numerator margin 2.05e-05 depth 0
+R263 norm low numerator margin 0.02466108200116 depth 0
+R263 norm low2 numerator margin 0.02794633327486 depth 0
+R263 norm high numerator margin 0.0019028055380658822 depth 0
+R263 normal numerator margin 0.000869189728 depth 0
+R263 B1 chord numerator margin 3121755.0 depth 0
+R263 C1 chord numerator margin 8.6448e-05 depth 0
+R263 constant chord numerator margin 9.189728e-06 depth 0
+R263 gamma face numerator margin 0.00248745 depth 0
+R265 size numerator margin 0.0001702189879705 depth 1
+R265 translation numerator margin 0.0012129855166666667 depth 1
+R265 K numerator margin 0.0020492768 depth 0
+R265 top 27/40 numerator margin 0.0002923843731763 depth 0
+R265 top 1 numerator margin 0.00034315466666666667 depth 0
+R265 L1 numerator margin 1.26368e-05 depth 0
+R265 L2 numerator margin 3.77768e-05 depth 0
+R265 norm low numerator margin 0.02871723237228866 depth 0
+R265 norm low2 numerator margin 0.020124326016795382 depth 0
+R265 norm high numerator margin 0.002194110531439495 depth 0
+R265 normal numerator margin 0.00046190076432 depth 0
+R265 A chord numerator margin 4.128449692928e-06 depth 0
+R265 P chord numerator margin 6214812224672.0 depth 0
+R265 C chord numerator margin 1.67019304e-05 depth 0
+R265 gamma face numerator margin 0.00565445 depth 0
+R265 P at lower gamma numerator margin 1.6155524903978619e+19 depth 0
+R265 kappa face numerator margin 0.013167331759177291 depth 0
+R263/R265 continuous physical-entry rays passed exact arithmetic.

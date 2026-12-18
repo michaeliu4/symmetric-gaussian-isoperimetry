@@ -1,0 +1,31 @@
+k,n,assembly,local proofs,local checks,further checks
+14,15-17,src/B235.md,src/V241.md src/V242.md src/S99r.md src/G273.md src/S98zzzp.md src/S98zzzq.md,replays/tie14/S99r.py replays/tie14/V242-exact.py replays/tie14/independent_checks.py,
+14,18,src/B232.md,src/R221.md src/G277.md src/G277-radial.md src/T234.md src/R226.md src/T231.md src/V238.md src/V239.md,replays/tie14/G277-radial.py replays/tie14/G277-compat.py replays/tie14/T234-compat.py,reports/V238-fourteen.md
+14,19,src/B229.md,src/R221.md src/G276.md src/G276-radial.md src/V239.md src/T231.md src/V238.md,replays/tie14/G276-radial.py replays/tie14/G276.py replays/tie14/V239-compat.py,reports/V238-fourteen.md
+14,20,src/B227.md,src/R221.md src/G275.md src/T232.md,replays/tie14/G275.py replays/tie14/T232.py replays/tie14/independent_checks.py,
+14,21,src/B226.md,src/R221.md src/G274.md src/T230.md,replays/tie14/G274.py replays/tie14/T230.py replays/tie14/independent_checks.py,
+14,22,src/B224.md,src/R221.md src/G272.md src/R224.md src/G273.md,replays/tie14/R224.py replays/tie14/G273.py replays/tie14/independent_checks.py,
+14,23,src/B222.md,src/R221.md src/G272.md src/V236.md,replays/tie14/V236.py replays/tie14/independent_checks.py,
+14,24,src/B221.md,src/R221.md src/G271.md src/R223.md,replays/tie14/R223.py replays/tie14/independent_checks.py,
+14,25,src/B219.md,src/R221.md src/G268.md src/G269.md,replays/tie14/G269-independent-endpoints.js replays/tie14/independent_checks.py,
+14,26,src/B216.md,src/S99f.md src/S99g.md src/R220.md src/G265.md,replays/tie14/independent_checks.py,
+14,27,src/B215.md,src/S99e.md src/V230.md,replays/tie14/independent_checks.py,replays/midhigh/exterior_foundations.py
+14,28-48,src/B214.md,src/S99c.md src/S99d.md src/V229.md src/R306.md,replays/tie14/S99d-independent-endpoints.js replays/tie14/independent_checks.py,replays/midhigh/exterior_foundations.py
+15,16-20,src/B206.md,src/V217.md src/V218.md src/S98zzzp.md src/S98zzzq.md src/V219.md,replays/tie15/S98zzzq.py replays/tie15/portable/V219.py replays/tie15/interface_constants.py,
+15,21-25,src/B207.md,src/R296.md src/R297.md src/V220-REVISED.md src/V221.md src/S98zzzr.md src/S98zzzs.md src/V222a.md replays/tie15/V222b.md,replays/tie15/S98zzzs.py replays/tie15/portable/V222a.py replays/tie15/portable/V222b.py replays/tie15/interface_constants.py,
+15,26-29,src/B208.md,src/R298.md src/R299.md src/V223.md src/V224.md src/S98zzzt.md src/S98zzzu.md src/S98zzzv.md src/S98zzzw.md replays/tie15/V225a.md replays/tie15/V225b.md,replays/tie15/S98zzzu.py replays/tie15/S98zzzw.py replays/tie15/portable/V225a.py replays/tie15/portable/V225b.py replays/tie15/interface_constants.py,
+15,30-33,src/B213.md,src/R302.md src/R303.md src/S98zzzx.md src/V226.md replays/tie15/V226a.md src/R215.md src/S99b.md src/V228.md,replays/tie15/independent_cubic.py replays/tie15/independent_high.py replays/tie15/R215.js replays/tie15/S99b-independent-endpoints.js,
+15,34,src/B212.md,src/R302.md src/R303.md src/S98zzzx.md src/V226.md replays/tie15/V226a.md src/S99a.md src/V227.md,replays/tie15/independent_cubic.py replays/tie15/independent_high.py,
+15,35,src/B211.md,src/R302.md src/R303.md src/S98zzzx.md src/V226.md replays/tie15/V226a.md src/S98zzzz.md src/V226b.md,replays/tie15/independent_cubic.py replays/tie15/independent_high.py,
+15,36-48,src/B210.md,src/R302.md src/R303.md src/S98zzzx.md src/V226.md replays/tie15/V226a.md src/S98zzzy.md,replays/tie15/independent_cubic.py replays/tie15/independent_high.py replays/tie15/S98zzzy-independent-endpoints.js,
+16,17,src/B183-EXCLUDE-BOTTOM-K16-CONTACT.md,src/S98zzzb-WORKING-CENTERED-FRAME-SCALAR-REDUCTION.md src/S98zzza-ODD-GAP-CENTERED-FRAME-K16.md src/R273-RECIPROCAL-LIFT-SPECTRAL-TANGENT.md src/V188-N17-EXCEPTIONAL-DISPLACEMENT.md src/V189-N17-LOW-SUPPORT.md,replays/tie16/S98zzzb-exact.py replays/tie16/V188-exact.py replays/tie16/V189-exact.py,
+16,18,src/B184-EXCLUDE-N18-K16-CONTACT.md,src/S98zzzc-SIGNED-CENTERING-N18.md src/R275-DISCOUNTED-LIFT-N18-48.md replays/tie16/V190-NONCOMMUTING-POSITION-FRAME.md replays/tie16/V191-N18-EXCEPTIONAL-AND-LOW-SUPPORT.md,replays/tie16/S98zzzc-exact.py replays/tie16/V191-exact.py,
+16,19,src/B186-EXCLUDE-N19-K16-CONTACT.md,src/S98zzzd-OPPOSING-SIGNED-MEANS-N19.md src/B185-N19-HEAVY-NORMAL-APERTURE.md src/R275-DISCOUNTED-LIFT-N18-48.md replays/tie16/V192-N19-INVERSE-NORM.md replays/tie16/V193-N19-PRESSURE-COUPLED-TAPER.md,replays/tie16/S98zzzd-exact.py replays/tie16/V193-exact.py,
+16,20,src/B187-EXCLUDE-N20-K16-CONTACT.md,src/S98zzze-N20-TWO-DISPLACEMENT-PASSES.md src/R278-CURVATURE-AVERAGED-RECIPROCAL-LIFT.md src/V194-N20-RECIPROCAL-GRADIENT-FRAME.md src/V195-N20-SHOULDER-YOUNG-SPLIT.md,replays/tie16/S98zzze-exact.py replays/tie16/V195-exact.py,
+16,21,src/B188-EXCLUDE-N21-K16-CONTACT.md,src/S98zzzf-N21-DELAYED-RADIAL-PRIMITIVE.md src/R279-WEIGHTED-NORMAL-WIDTH-ODE.md src/R280-COUPLED-RECIPROCAL-APERTURE-N21.md src/R281-NORMAL-DEFECT-POSITION-COMPRESSION.md src/V196-N21-TWO-CENTERINGS.md src/V197-N21-POLAR-SCHUR.md,replays/tie16/S98zzzf-exact.py replays/tie16/V197-exact.py,
+16,22,src/B191.md,src/S98zzzg.md src/R279-WEIGHTED-NORMAL-WIDTH-ODE.md src/R280-COUPLED-RECIPROCAL-APERTURE-N21.md src/R281-NORMAL-DEFECT-POSITION-COMPRESSION.md src/R282.md src/V198.md src/V199.md,replays/tie16/S98zzzg-exact.py replays/tie16/V199-exact.py,reports/16-odd.md replays/low/16/R282-correction.md
+16,23,src/B192.md,src/S98zzzh.md src/R283.md src/R284.md src/V200.md src/V201.md,replays/tie16/S98zzzh-exact.py replays/tie16/V201-exact.py,
+16,24,src/B195.md,src/S98zzzi.md src/R283.md src/R285.md src/V202.md src/V203.md,replays/tie16/S98zzzi-exact.py replays/tie16/V203-exact.py,
+16,25,src/B198.md,src/S98zzzj.md src/R283.md src/R285.md src/R286.md src/V202.md src/V204.md src/V205.md,replays/tie16/S98zzzj-exact.py replays/tie16/V205-exact.py,
+16,26,src/B202.md,src/S98zzzk.md src/R287.md src/R288.md src/R289.md src/V206.md src/V207.md,replays/tie16/S98zzzk-exact.py replays/tie16/V207-exact.py replays/tie16/partition_replay.py,
+16,27,src/B205.md,src/S98zzzl.md src/R287.md src/R288.md src/R289.md src/V208.md src/V209.md,replays/tie16/S98zzzl-exact.py replays/tie16/V209-exact.py replays/tie16/partition_replay.py,

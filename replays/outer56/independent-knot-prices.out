@@ -1,0 +1,3 @@
+6 spectral ceiling 6.0843888063817415 endpoint price uppers 0.056760889400984345 0.05593233683088425 strict cap 0.057
+7 spectral ceiling 6.602679559671785 endpoint price uppers 0.05286830415150724 0.052363609101270796 strict cap 0.053
+Both vanishing covariance prices certified with the true-radius enclosures.

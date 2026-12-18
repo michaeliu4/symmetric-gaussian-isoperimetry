@@ -1,0 +1,107 @@
+[
+  {
+    "file": "V066-rational-sign-replay-1.py",
+    "exit": 0,
+    "seconds": 4.735506296157837
+  },
+  {
+    "file": "V063-rational-sign-replay-1.py",
+    "exit": 0,
+    "seconds": 2.1582489013671875
+  },
+  {
+    "file": "V064-rational-sign-replay-1.py",
+    "exit": 0,
+    "seconds": 2.3131730556488037
+  },
+  {
+    "file": "G085-rational-sign-replay.py",
+    "exit": 0,
+    "seconds": 142.21437001228333
+  },
+  {
+    "file": "G087-rational-sign-replay.py",
+    "exit": 0,
+    "seconds": 392.8238821029663
+  },
+  {
+    "file": "G088-rational-sign-replay.py",
+    "exit": 0,
+    "seconds": 970.8923771381378
+  },
+  {
+    "file": "G089-rational-sign-replay.py",
+    "exit": 0,
+    "seconds": 584.367641210556
+  },
+  {
+    "file": "G090-rational-sign-replay.py",
+    "exit": 0,
+    "seconds": 210.86958980560303
+  },
+  {
+    "file": "V067-rational-sign-replay.py",
+    "exit": 0,
+    "seconds": 303.6526050567627
+  },
+  {
+    "file": "V069-rational-sign-replay.py",
+    "exit": 0,
+    "seconds": 305.6977553367615
+  },
+  {
+    "file": "V066-rational-sign-replay-2.py",
+    "exit": 0,
+    "seconds": 1024.7662727832794
+  },
+  {
+    "file": "V062-rational-sign-replay-1.py",
+    "exit": 0,
+    "seconds": 9.22062611579895
+  },
+  {
+    "file": "V063-rational-sign-replay-2.py",
+    "exit": 0,
+    "seconds": 29.759707927703857
+  },
+  {
+    "file": "V064-rational-sign-replay-2.py",
+    "exit": 0,
+    "seconds": 85.95900416374207
+  },
+  {
+    "file": "T095-rational-sign-replay.py",
+    "exit": 0,
+    "seconds": 340.81560015678406
+  },
+  {
+    "file": "S097-chi4-ranks-seven-nine-replay.py",
+    "exit": 0,
+    "seconds": 72.41763997077942
+  },
+  {
+    "file": "S083-rational-sign-replay-1.js",
+    "exit": 0,
+    "seconds": 6.427816867828369
+  },
+  {
+    "file": "G077-rational-sign-replay-1.js",
+    "exit": 0,
+    "seconds": 6.310903072357178
+  },
+  {
+    "file": "S089-rational-sign-replay-1.js",
+    "exit": 0,
+    "seconds": 3.061439037322998
+  },
+  {
+    "file": "R094-rational-adverse-support-replay.js",
+    "exit": 0,
+    "seconds": 1.411318063735962
+  },
+  {
+    "file": "S095-rational-support-replay.js",
+    "exit": 0,
+    "seconds": 1.0774610042572021
+  }
+]

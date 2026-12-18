@@ -1,0 +1,5 @@
+All 9409 Bernstein basis/ordinate identities verified exactly
+gmp-V074-chi7-rank-8-replay.py.current.out complete strips 2 groups 61920
+gmp-V076-chi7-rank-10-replay.py.current.out complete strips 4 groups 140352
+gmp-S094-chi7-ranks-11-13-replay.py.current.out complete strips 7 groups 306240
+All 113 exclusion strips reconciled with sources and completed outputs

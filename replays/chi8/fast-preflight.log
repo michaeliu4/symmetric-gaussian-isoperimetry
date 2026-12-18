@@ -1,0 +1,21 @@
+G107-chi8-ranks-44-47-replay.py 4 init 0.008120000000000016
+price 2.8242519754647836e-07 delta margin 9.998887722057174e-09
+Traceback (most recent call last):
+  File "replays/chi8/fast.py", line 67, in <module>
+    g['run']([row])
+  File "../outer/G107-chi8-ranks-44-47-replay.py", line 181, in run
+    z=r; J0=1+z*z-b1*z
+     ^^^^^^^^^^^^^^^^^
+  File "../outer/G107-chi8-ranks-44-47-replay.py", line 80, in verify
+    assert abs(b-da)<2
+             ^^^^^^^^^^
+  File "../outer/G107-chi8-ranks-44-47-replay.py", line 73, in fields
+    M=13;assert len(p)==54;w,w1,_=field(p[32:43]);theta=p[-5]
+                 ^^^^^^^^^
+  File "../outer/G107-chi8-ranks-44-47-replay.py", line 51, in trans
+    return o
+             
+  File "../outer/G107-chi8-ranks-44-47-replay.py", line 51, in <genexpr>
+    return o
+             
+IndexError: list index out of range

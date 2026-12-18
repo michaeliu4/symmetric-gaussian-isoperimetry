@@ -1,0 +1,31 @@
+# S087. Exact rank-three ball-cylinder branch through smaller-side mass 0.362
+
+Use Gaussian probability perimeter. Let \(m\) be the larger side of a centrally symmetric partition, \(j_3(m)\) the perimeter of the rank-three centered ball cylinder \(\{|x_1,x_2,x_3|<F_{\chi_3}^{-1}(m)\}\), and \(c=\tau_{23}\) the exact disk/ball knot fixed in [S080](S080-ENTIRE-DISK-ARC-AND-BALL-ONSET.md). Here \(|x_1,x_2,x_3|\) denotes the Euclidean length of the three-coordinate projection.
+
+**Theorem.** For every prescribed finite dimension \(N\ge3\) and every \(m\in[.638,c)\), the symmetric Gaussian perimeter minimum is \(j_3(m)\), with the indicated rank-three ball cylinders as the only minimizers (up to orthogonal maps and null sets, orienting toward the larger side). At \(m=c\) exactly the rank-two disk and rank-three ball cylinders minimize. Thus the smaller-side mass interval is from \(1-c\simeq.3537862733280106\) to \(.362\), with the two-rank tie at the left endpoint. The theorem does not assert a rank-three competitor in dimension two, nor does it assert exactness for smaller-side masses above .362.
+
+## Proof
+
+For the dimension-free infimum \(I_\infty\), [S080](S080-ENTIRE-DISK-ARC-AND-BALL-ONSET.md) proves equality to \(j_3\) in a left neighborhood of \(c\), including the endpoint. Suppose there is a strict deficit for some \(m\in[.638,c)\), and let \(m_*\) be the supremum of the deficit set on that interval. Continuity gives \(.638<m_*<c\), equality at \(m_*\), and equality immediately to its right. Strictness at the left endpoint alone would persist to its right, so it does not allow \(m_* =.638\).
+
+As in [G074](G074-RANK-THREE-BALL-ARC-CONTACT-APERTURE.md), take minimizing factors from the strict-deficit sequence. [G029](G029-OFF-HALF-FINITE-ATTAINMENT.md) gives convex effective factors and a locally uniform finite rank bound, so after padding them into one common dimension BV compactness gives a dimension-free minimizing limit. The larger-side limit separates as a compact convex smooth stationary ordinarily even-volume-stable factor (or slab). At any equality candidate at \(m_*\), varying the volume into the exact right-hand side gives \(0<b\le b_3(m_*)\), where \(b_3=r_3-2/r_3\) is the positive pressure. Padding a dimension-free winner by an additional free line retains its winning value; no such padding assertion is needed for arbitrary fixed-ambient minimizers.
+
+The [strict exterior hazard comparison](S059-REAL-EFFECTIVE-RANK-RADIAL-TRANSFER.md) from G074 rules out ranks 1 and 2, and forces rank three to be round. For the rest the following exhaustive table applies to the **same** contact conditions \(P=j_3(m),\, .638\le m<c,\,0<b\le b_3(m)\):
+
+| Effective rank | Reason the contact is impossible |
+| --- | --- |
+| 4 | [V059](V059-RANK-FOUR-BALL-CONTACTS-AT-0628.md) holds already from \(m=.628\); [V061](V061-RANK-FOUR-LOWER-BALL-ARC-SIGN-CERTIFICATE.md) separately extends rank four to the next comparison knot without excluding its genuine round tie there. |
+| 5–7 | [T093](T093-BALL-ARC-CONTACTS-RANKS-FIVE-TO-SEVEN-AT-0638.md) combines the actual degree-two shape tensor with the even degree-four spectral gap, then applies exact mixed radial-normal inequalities. |
+| 8–9 | [S085](S085-BALL-ARC-CONTACTS-RANKS-EIGHT-NINE-AT-0638.md) compares the mixed radial-normal inequality on the enlarged, independently verified support apertures. |
+| 10 | The increasing exterior hazard forces \(A_{10}(b)\ge H_3(m)\). Here \(A_{10}(.56)<1.416823<1.42436<H_3(.638)\). Thus \(b>.56\), excluded by [S083](S083-BALL-ARC-RANKS-11-14-AND-RANK-10-OUTER-STRIPS.md). |
+| 11–14 | [S083](S083-BALL-ARC-RANKS-11-14-AND-RANK-10-OUTER-STRIPS.md) throughout the prospective ball arc. |
+| 15–16 | [G076](G076-BALL-ARC-CONTACT-EXCLUSION-RANKS-15-16.md) (or the exterior cap at these larger masses). |
+| \(\ge17\) | [G074](G074-RANK-THREE-BALL-ARC-CONTACT-APERTURE.md) gives the rank cap on the whole prospective arc. |
+
+For the rank-ten comparison, \(r_3(.638)\in(1.78847620124,1.78847620125)\); the chi hazard is increasing, so for the upper bound on \(A_{10}(.56)\) use \(R_{10}(.56)<3.293039\), which follows by squaring or substituting \(R-9/R\). The chi-ten tail is the finite gamma sum \(\exp(-R^2/2)\sum_{j=0}^4 (R^2/2)^j/j!\); the exponential cancels from its hazard. The corresponding explicit \(H_3(.638)\) lower bound follows by the exponential and integrated series at the quantile bracket. These bounds were recomputed with outward rational arithmetic.
+
+Thus the compactness limit is the rank-three ball cylinder. Its squared radius is strictly in \((2,4)\), so the local lower bound [S051](S051-QUADRATIC-LOCAL-STABILITY-OF-CYLINDERS.md) in that fixed padded dimension forbids the approaching strict deficits. It follows that \(I_\infty=j_3\) on the asserted interval. The shape attains this lower bound in every prescribed dimension \(N\ge3\). Conversely, any equality case in such a dimension is now a dimension-free winner; repeat the pressure comparison into the exact interval on the right and the rank table to get uniqueness for \(.638\le m<c\), including the closed endpoint .638. Equality cases at \(c\) come from S080.
+
+## Verification and boundary
+
+This is a direct partial result assembled from geometric stationarity, compactness, angular variation, and finite rational polynomial signs. It is not shape enumeration or a short arithmetic-free proof; the replay tables are part of the evidence. The geometric exclusions and exact signs received internal independent checks, not external formalization or refereeing. The [posted dimension-free envelope](https://hexagonmath.org/2611.00518v1) already predicts these ranks where they fit using a different route; no priority claim is made for the winning profile. Neither that preprint nor a projective or diffuse-width classification is used in this proof. To finish this rank-three branch, the contact range \([\tau_{34},.638)\) still needs exclusions among ranks 5–9; [S089](S089-BALL-ARC-CONTACTS-RANKS-EIGHT-NINE-AT-0630.md) separately reduces these to ranks 5–7 on `[.630,.638)`; the separately checked [G077](G077-RANK-TEN-MIDDLE-PRESSURE-BALL-ARC-EXCLUSION.md) and S083 together exclude rank ten even there. Below the next knot, higher-rank arcs and the near-half prescribed-dimensional regime remain outside the argument.

@@ -1,0 +1,7 @@
+T253 determinant identity and four global nonnegative-r signs: PASS
+R254 size face, translated cubic and operator endpoint signs: PASS
+R254 shell square-root majorants and gamma/lambda/t faces: PASS
+R253 c-face upper/lower bounds: PASS
+G303 lambda>.13, weak moments, and HS debit coefficient: PASS
+R139 inverse-branch polynomial minimum: 122593/7940625
+Gauss .62 price, and exact k>=45 / k>=70 thresholds: PASS

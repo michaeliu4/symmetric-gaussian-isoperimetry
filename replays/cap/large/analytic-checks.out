@@ -1,0 +1,10 @@
+hinge upper .38 0.09952395646265257
+hinge upper .25820 0.03511294055375579
+terminal lower 0.07371040796748114
+terminal lower 0.038197244320454404
+terminal lower 0.1339375866712711
+All analytic interface checks passed.
+Amended low-arm lift, unchanged high arm, wedge floor and tilted metric bound verified.
+G244 .042 price bound verified with the true longitudinal denominator.
+R190 diagonal polynomial and persistent primitive .006375 cost verified.
+R293 base/center/wide monotonic cap substitutions and R292K increment verified.

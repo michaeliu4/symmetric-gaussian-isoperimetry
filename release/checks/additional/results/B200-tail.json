@@ -1,0 +1,20 @@
+{
+  "records": 8,
+  "visits": 1440,
+  "max_depth": 3,
+  "different_from_historical": 0,
+  "positive_signs": 3716,
+  "smallest_positive_q32": 340768,
+  "program": "B200-tail",
+  "args": [],
+  "power_tests": 30,
+  "guard": "positive=3716 min=340768\nAFFINE_GUARD {\"environment_ok\":true,\"invalid\":false,\"division_by_zero\":false,\"overflow\":false,\"certificate_exit\":0}",
+  "faults_rejected": 5,
+  "source_sha256": "98e9b97104f21bf4fe752d98c216d35b9786cb862464df2bdf838436970e5c4c",
+  "instrumented_sha256": "c19c78eb44f8ba9f10ddf2fba41117c332c232ddc06fa7296ca422d792f3cd04",
+  "executable_sha256": "23c5238e08b5af9908052747734b0c5da2dcea6ec38c9a58746b6744d7eb10fe",
+  "output_sha256": "8bc4de518205a04806ff7d606e73141eabafc57ec7708793551224bfb0218e57",
+  "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "power_sha256": "a185737d2d09f78ef49eefe9f24e08e313450676b169804b715b9360b605a484",
+  "seconds": 72.492
+}

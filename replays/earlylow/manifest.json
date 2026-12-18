@@ -1,0 +1,205 @@
+[
+  {
+    "file": "S99u.py",
+    "source": "src/S99u.py",
+    "sha256": "376f531a9727fb056c3a10e077afcc15775971da55c4554b5a39236a1e6d51d4"
+  },
+  {
+    "file": "S99w.py",
+    "source": "src/S99w.py",
+    "sha256": "0255140c870a904bd51e8dfc2708ba79f44a7d670b6823d742f5b85cc1cf9dcd"
+  },
+  {
+    "file": "S99w.js",
+    "source": "src/S99w.js",
+    "sha256": "3c96a8f46f0fc01eb09777e20f8cceaae44dab924d7aef3a2b54b6f1066fc75b"
+  },
+  {
+    "file": "R329.py",
+    "source": "src/R329.py",
+    "sha256": "e812e0094f62d35258c42d9b81dfdf0b1d687c28840ecbeb351f62dc0127d391"
+  },
+  {
+    "file": "R331.py",
+    "source": "src/R331.py",
+    "sha256": "027f63191e7d9b80d724f89f42a8990850f794a6f24300827e466cb5c651f293"
+  },
+  {
+    "file": "R332.py",
+    "source": "src/R332.py",
+    "sha256": "6b56af9567f6d7076485248f4287c56a761ff15937e9da0d7c04ff6eb61632ed"
+  },
+  {
+    "file": "G286.py",
+    "source": "src/G286.py",
+    "sha256": "448e3983696fee77a2787a0ac105cf2c2136a38e36a24c3f4272884752668f1a"
+  },
+  {
+    "file": "G286-moments.py",
+    "source": "src/G286-moments.py",
+    "sha256": "e0c25df058106cae5e782490c2126b272e3828afecdcc905af46f73d82c94124"
+  },
+  {
+    "file": "G287.py",
+    "source": "src/G287.py",
+    "sha256": "7a35726e4d278c0f7c380f6173067acdc6ab6171b37d92a53a188983527d6abf"
+  },
+  {
+    "file": "G287-moments.py",
+    "source": "src/G287-moments.py",
+    "sha256": "a459d200326ee2c226bb059c0334bf706bf849c3aad44767b89ae372056b87d3"
+  },
+  {
+    "file": "G287-radial.py",
+    "source": "src/G287-radial.py",
+    "sha256": "000c0aab26da250154a7a137bcd71b2b47e14281fc1613e0dd4d7600b747083a"
+  },
+  {
+    "file": "R236.py",
+    "source": "src/R236.py",
+    "sha256": "19139320884ecfcef881e1c461ac5852f429ac448b85b2382716cf0934de6c21"
+  },
+  {
+    "file": "R235.js",
+    "source": "src/R235.js",
+    "sha256": "fb5c21c951e31351d171681886a08907e7500d0f21b061f5e0215ecee4e88665"
+  },
+  {
+    "file": "G288.py",
+    "source": "src/G288.py",
+    "sha256": "f71def268735bf74f9bf36c20566e707750386ad3964343697794718c59301cb"
+  },
+  {
+    "file": "S99y.py",
+    "source": "src/S99y.py",
+    "sha256": "13d1dc968231a9968c4bccdf76309b0b925be0f14109b20099a216c609fa0071"
+  },
+  {
+    "file": "S99ya.py",
+    "source": "src/S99ya.py",
+    "sha256": "b4d48205e6e273127197df54cc8232c322cb053b731c281c5c5d3dba5411b287"
+  },
+  {
+    "file": "R333.py",
+    "source": "src/R333.py",
+    "sha256": "8db6223e94032e84773321d4df11dc6e08e2e6fa0bc93124f1f8db164d8acde4"
+  },
+  {
+    "file": "R334.py",
+    "source": "src/R334.py",
+    "sha256": "00554eb5a152ce4d2af547946395fa453e955ca57cff1cae4211757f5d2e01b8"
+  },
+  {
+    "file": "R335.py",
+    "source": "src/R335.py",
+    "sha256": "55a68826dc0981b3e16cbe4af382336e4119319837d42de5a6a60fce1daf5aef"
+  },
+  {
+    "file": "R336.py",
+    "source": "src/R336.py",
+    "sha256": "969bff32a5b9a07a709e67e2a2ce5a00251ce397da2d02a4d2d365ecb10eb11b"
+  },
+  {
+    "file": "T237.py",
+    "source": "src/T237.py",
+    "sha256": "c5869cb6fd68ef5845c4a602bea92aad306b758e6e41d46a9bc80ff268382910"
+  },
+  {
+    "file": "T239.py",
+    "source": "src/T239.py",
+    "sha256": "6b45e856dd3fe944727d475c8d269587958c589c5a35c9744792a5c38a9d7ccf"
+  },
+  {
+    "file": "V247.py",
+    "source": "src/V247.py",
+    "sha256": "87a93d8e4c8b6d7ca199ee74e0d5724da1b2cb8d9dd1a3118a8a9ffefaf562c6"
+  },
+  {
+    "file": "V248.py",
+    "source": "src/V248.py",
+    "sha256": "c0a79ae94cce9e9576fec359622e9e07555e29a2c177ca7ef9e17d35f5d339d5"
+  },
+  {
+    "file": "V246.md",
+    "ref": "base-edition",
+    "git_blob_sha": "66386136126876ef0bef461c5b311c8dbcccbbfd",
+    "sha256": "4dc8ee4b59ba23b586b465acc9ca6c468fdfe48c78a6dbd09324ecc07ece1b8f"
+  },
+  {
+    "file": "V246a.md",
+    "ref": "base-edition",
+    "git_blob_sha": "9a136e87e5a1a7d6f36cffaf1412a3e6157efabc",
+    "sha256": "7f1049f3672d03795ba1703e813d637eeb70b5222b8d86e7fb47b40477bc4a3f"
+  },
+  {
+    "file": "T239a.py",
+    "ref": "base-edition",
+    "git_blob_sha": "70e50589d26429c2e0b022e156edfac3272e075c",
+    "sha256": "4a6c51bea1c0d21d52aa91603841bdb33ecb72931acd92a0f3c1c6c9c0677190"
+  },
+  {
+    "file": "S98zr.md",
+    "ref": "base-edition",
+    "git_blob_sha": "704f8afb7f1e6f5ded8eb513723a4703d0a67487",
+    "sha256": "559645b647bed80036fa47c6233546144673a6a01078cf9c8b79c81190bd486a"
+  },
+  {
+    "file": "S98zzzp.md",
+    "ref": "base-edition",
+    "git_blob_sha": "ec64f2f0151e0ecde123471535ca4e5baae4985d",
+    "sha256": "ca8cc70850fb3f48badf1f6db05ac31c527c7fbce2aee659b9f038a46d764947"
+  },
+  {
+    "file": "S99p.md",
+    "ref": "base-edition",
+    "git_blob_sha": "254765e9a49b80d5ede28efcd2b4a63d5df18f9d",
+    "sha256": "1b99ab3f37ce136ab27dc3b0441383b682fa067076646cf9061666f2978bad67"
+  },
+  {
+    "file": "S99n.md",
+    "ref": "base-edition",
+    "git_blob_sha": "08039ffc8dccafcafd7d475f7a2aee56d65bbff0",
+    "sha256": "6fd0d29e9d948a01ca0bc987fa553489fb967ced9823ae2a04d770a13daeaecb"
+  },
+  {
+    "file": "S99s.md",
+    "ref": "base-edition",
+    "git_blob_sha": "d516742772aa61b9b07abbbc20c527610bcedb71",
+    "sha256": "651e48afeb002f9a53aa1b84b4010ffb281ceb2b47383d1e6f52f3f07f79c617"
+  },
+  {
+    "file": "S98zzzb-WORKING-CENTERED-FRAME-SCALAR-REDUCTION.md",
+    "ref": "base-edition",
+    "git_blob_sha": "def9826e220a33c0c13f45d3dd3cd88dfb519979",
+    "sha256": "fc60370090b84ab42096b37df0620a0f29bb6e54a6867d97fca5cb2f510f3c09"
+  },
+  {
+    "file": "S98zzzc-SIGNED-CENTERING-N18.md",
+    "ref": "base-edition",
+    "git_blob_sha": "df408e1e2f53c907dc7ec5ed5e5ecfbfd0e37c3c",
+    "sha256": "565290990d42e78c14cd36b6b1d0564854853e39da051026d26a9a63d0e576ff"
+  },
+  {
+    "file": "S98zzzm.md",
+    "ref": "base-edition",
+    "git_blob_sha": "bfe5b14d25c3ad88651655f239a2808e98f95e9d",
+    "sha256": "fde909936d39ff40100fbdbe6d9fa697dcd086bcbda660b0fe5577452c46a449"
+  },
+  {
+    "file": "S98zo-CUBIC-ODD-GRADIENT-CANCELLATION.md",
+    "ref": "base-edition",
+    "git_blob_sha": "794b18ebb873dae0ea53e4b57f52b2c03510bf29",
+    "sha256": "b9b8dda5ebf13c8a5e9ca78be6c05713c53708a00339a09905f1691becb905c6"
+  },
+  {
+    "file": "V197-N21-POLAR-SCHUR.md",
+    "ref": "base-edition",
+    "git_blob_sha": "17aa70078344da6c6a489a4eee89ddb5ac9fa085",
+    "sha256": "ad4e790473134603954377254d2ec1df9f7ea4208608b17a5e2889007b3b68dc"
+  },
+  {
+    "file": "S99o0.py",
+    "source": "src/S99o0.py",
+    "sha256": "fc46c4b47a39b761229b7b7c2afcdabfbbeac3617f58a1781d8c138f71952479"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "records": 55,
+  "visits": 17319,
+  "max_depth": 19,
+  "different_from_historical": 0,
+  "program": "B201-pure",
+  "args": [
+    "-1",
+    "3000000",
+    "35"
+  ],
+  "power_tests": 0,
+  "guard": "AFFINE_GUARD {\"environment_ok\":true,\"invalid\":false,\"division_by_zero\":false,\"overflow\":false,\"certificate_exit\":0}",
+  "faults_rejected": 5,
+  "source_sha256": "2bdb7fe2952e388f6245420de379b3390be7eb935a9e8fa9ed239e867a071fde",
+  "instrumented_sha256": "55b4c85b7ca218cddd790fe9e645d68382963eba893fdd9b767c19d12cd70a44",
+  "executable_sha256": "d0f7350d978d0e4dacb39c7471ab65126b863828542af2823c94d69170f78253",
+  "output_sha256": "8836d2841d9e278a83207eac12f8bbac2c7c4eacf76e4316faa9165ceb7b67df",
+  "stdin_sha256": "e871a6be73b4c8bbbeb19bb71f562ecef66740038063a72992a18b0aef2bca9f",
+  "power_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "seconds": 124.372
+}

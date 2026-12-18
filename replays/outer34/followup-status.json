@@ -1,0 +1,42 @@
+[
+  {
+    "file": "R099-rational-shifted-price-replay.py",
+    "exit": 0,
+    "seconds": 0.7368919849395752
+  },
+  {
+    "file": "R096-rational-covariance-price-replay.py",
+    "exit": 0,
+    "seconds": 0.5027499198913574
+  },
+  {
+    "file": "R094-strict.js",
+    "exit": 0,
+    "seconds": 1.3121371269226074
+  },
+  {
+    "file": "V065-replay-1.py",
+    "exit": 0,
+    "seconds": 2.109097957611084
+  },
+  {
+    "file": "V059-adapted.py",
+    "exit": 0,
+    "seconds": 0.7513649463653564
+  },
+  {
+    "file": "V061-independent.py",
+    "exit": 0,
+    "seconds": 34.952919244766235
+  },
+  {
+    "file": "T093-rational-sign-replay.py",
+    "exit": 0,
+    "seconds": 12.080062866210938
+  },
+  {
+    "file": "T094-rational-sign-replay.py",
+    "exit": 0,
+    "seconds": 29.97325110435486
+  }
+]

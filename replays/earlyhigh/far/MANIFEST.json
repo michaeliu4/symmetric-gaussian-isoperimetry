@@ -1,0 +1,90 @@
+{
+  "ref": "base-edition",
+  "files": [
+    {
+      "file": "R294.md",
+      "sha256": "2554efceae5b7f6f1bd307b92a09d51228c528d3c041cfc238fe8178422a76e6",
+      "blob_sha1": "1b86fb8670946603db5086e1da990938cff5108a"
+    },
+    {
+      "file": "B199.md",
+      "sha256": "bf1edc34b8afd0685b746810fd41794befe5e565d0a9d6489306db3b0213ac6d",
+      "blob_sha1": "89a62bd0045d05aaf2f029af668073b245328d67"
+    },
+    {
+      "file": "B197.md",
+      "sha256": "a8f01269c9a12276b48cacf35b2e52c3af3b944d29ebfc6189d923a87e7a00a8",
+      "blob_sha1": "78eec902abcd0a412e781a7ec4a27a81fc254d06"
+    },
+    {
+      "file": "B194.md",
+      "sha256": "543bca3f998dd613ca1dfafdf4dc090b3a6f764529b41c41016305ce20410d77",
+      "blob_sha1": "522fe62a9ba59b2d977ac6ca6607f4e6e18edcfd"
+    },
+    {
+      "file": "B193.md",
+      "sha256": "fd89a4e58121edb8eac105fd86a8fb1a274fb564dcd7207576b61312e2bc7e88",
+      "blob_sha1": "13355811d9c94495c0e93725f533a0f4a7119846"
+    },
+    {
+      "file": "B190.md",
+      "sha256": "746db1efbfc6003e2d580c0aa5109bbe51e827ac8ac05a1e9ed16bfd77d63bd7",
+      "blob_sha1": "9bdeb8ecfbd744f50cb189efc54bfe3c2a03d390"
+    },
+    {
+      "file": "B199-low50.py",
+      "sha256": "c4fe6d18605c0fdae69730f2d5f7f5fc0b15ade31f67165f9da9bd6d156773f7",
+      "blob_sha1": "9ffdebec7cbf583f39be8c1ba7876eb3d61e85d8"
+    },
+    {
+      "file": "B199-dual.py",
+      "sha256": "322b1ebf3e880cce9861a32e96db59fbf8d6850b9ee185664862fb8d1642f28b",
+      "blob_sha1": "d63ff2509efa4c8f5dcadfa21e13610927eec48a"
+    },
+    {
+      "file": "B197.py",
+      "sha256": "9cb805f3c62aad72430e1ac74044374d944a9b8c75bb921d5d0ef4bd77f9a1be",
+      "blob_sha1": "698e68e22aabcd6451995cb24118c5d0e9230d1e"
+    },
+    {
+      "file": "B197-dual.py",
+      "sha256": "b558442c8cb7bfb9dbd0fd7656cb6bc0bdbd4e4a1d0d6073c18e7227e4077c09",
+      "blob_sha1": "41c1b1a1a7366c3ab9727571eb8c9d656dfee199"
+    },
+    {
+      "file": "B197-carrier.py",
+      "sha256": "b308e2400aba0dd197790e42f4e25ccc1bba1d5595228d5348b5a653963c00bc",
+      "blob_sha1": "de9e83b0404434ca5e877cf9d052f91d0e07e7df"
+    },
+    {
+      "file": "B197-uplift-24.py",
+      "sha256": "954bf1f9a61923cb43ac710171416fac67cb7f89bf2455a64917d7515cf50a29",
+      "blob_sha1": "7a42f855ac63149d5c7c8899be09cebe174a8fd3"
+    },
+    {
+      "file": "B197-uplift-25.py",
+      "sha256": "68cb77a3cb12271034ea907f68233d394615b95a3101a24039c27b96541eb0d6",
+      "blob_sha1": "8b57027b35dacda2c879667fb64fe9de20f96561"
+    },
+    {
+      "file": "B197-uplift-40.py",
+      "sha256": "d0aa2f21197586f9906d3a4cb606d31a62c9c072736b4c4c8234550430b0eeab",
+      "blob_sha1": "289e20f3039c009e3c6481fb7c4069dc4baa670f"
+    },
+    {
+      "file": "B194-shoulder.py",
+      "sha256": "f3f58c3e699f5adc6dc2e6cbc712a9c370bda89ee7f2a511e9071853553288e1",
+      "blob_sha1": "534e94771c71bda5c727a84eb9cb7cd599d93296"
+    },
+    {
+      "file": "B193-shoulder.py",
+      "sha256": "89489b4c3cd6bddbb3453852feb0f03196cb7d2fff2c622ef9b17116a748e56c",
+      "blob_sha1": "36922e5f36cbaf8be8d180bec98baa2c3a81e351"
+    },
+    {
+      "file": "B190-tail.py",
+      "sha256": "9853f7b936e859de43dadfdde9ca610cc953bc06d9961c75c37d700f22e200d6",
+      "blob_sha1": "ca8424ac58a2fa12e306e95a90f80f0f8f29b930"
+    }
+  ]
+}

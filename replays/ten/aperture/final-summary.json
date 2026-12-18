@@ -1,0 +1,20 @@
+{
+  "scope": "outer34 aperture/support reconstruction second review",
+  "result": "PASS after reconstruction-only repairs",
+  "original_failures_preserved": [
+    "independent_apertures.py.out",
+    "independent-apertures-tail.py.out"
+  ],
+  "completed_tail": {
+    "file": "independent-apertures-tail-v2.py",
+    "exit": 0,
+    "spectral_rows": [
+      10,
+      14,
+      18
+    ]
+  },
+  "supplement_exit": 0,
+  "all_original_math_sources_unchanged": true,
+  "remaining_scope": "Shared geometric foundations and complete S094/S098 contact union remain with their assigned auditors."
+}

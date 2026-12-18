@@ -1,0 +1,334 @@
+\section{Ordering the adjacent crossings}\label{sec:ranks-app}
+\subsection{The Gamma distribution at its mean}\label{sub:8.2}
+Single crossing alone does not exclude a rank from being skipped by the
+lower envelope. To rule this out, we will find a mass at which each real
+rank $k\geq4$ is the unique minimizer among real ranks at least four. We
+start at radius $\sqrt{k}$, where half the squared radius is the mean
+$x=k/2$ of a unit-rate Gamma variable. Write $G_x,f_x$ for that variable's
+distribution function and density. Then
+$F_k(\sqrt{k})=G_x(x)$. The following integral representation controls this
+reference mass and its derivatives as the rank varies. These will supply
+the starting signs for the rank derivatives in Section~\ref{sub:8.3}.
+
+Terminating decimals below denote rational numbers. We use the inverse
+branches of Berg and Pedersen~\cite{ref6}. For $r>0$, let $t_-<0<t_+$ solve
+$e^t-1-t=r$, and put
+\[
+ \xi(r)=\frac{1}{1-e^{t_-}}-\frac{1}{e^{t_+}-1},
+ \qquad c_0=\frac{8}{135}.
+\]
+Bounds on $\xi'$ will control derivatives of the normalized offset
+$(G_x(x)-1/2)/f_x(x)$ with respect to the Gamma shape parameter $x$.
+
+\begin{lemma}\label{lem:8.2}
+The continuous extension of $\xi$ satisfies $\xi(0)=2/3$. For $r>0$,
+\[
+ 0<\xi'(r)\leq c_0,
+ \qquad \xi'(r)\geq c_0(1-r/3).
+\]
+\end{lemma}
+
+\begin{proof}
+Set
+\[
+ w=\frac{t_+-t_-}{2},\qquad h=w\coth w-1,
+ \qquad v=\frac{w^2-h^2}{h}=3-g.
+\]
+Then $e^{t_\pm}=w(\coth w\pm1)$,
+$r=h+\log(\sinh w/w)$, and $\xi=2/v$. We have $2<v<3$. The lower bound
+follows from $\sinh w>w$. For the upper bound, the power series of
+$w^2+w\sinh w\cosh w-2\sinh^2w$ has positive coefficients from degree six
+onward in the even powers. Differentiation gives
+$wh'=h(v-1)$ and $wr'=hv$, and therefore $r\geq3h/2$. At zero,
+\[
+ h=\frac{w^2}{3}-\frac{w^4}{45}+O(w^6),\qquad
+ v=3-\frac{2w^2}{15}+O(w^4),\qquad
+ r=\frac{w^2}{2}+O(w^4).
+\]
+In particular, $Y=\diff\xi/\diff r$ starts at $c_0$.
+
+Using dots for derivatives in $h$, we obtain
+\begin{align*}
+ h(v-1)\dot g&=2h(1-g)-gv,\\
+ Y&=\frac{2(v-1)\dot g}{v^3}
+   =\frac{4(1-g)}{v^3}-\frac{2g}{hv^2},\\
+ (2-g)h\dot Y&=\frac{4(2-g)(1-g)}{v^3}-(5+4gh/v)Y.
+\end{align*}
+The first term on the right of the last identity lies in $(0,5c_0]$, since
+$(1-g)/(3-g)^3$ decreases for $0<g<1$. Comparison gives $0<Y\leq c_0$.
+It follows that $\dot g\leq27c_0/4=2/5$, so $g\leq2h/5$.
+
+For $0\leq h\leq2$, compare $Y$ with $c_0(1-h/2)$. This is a subsolution
+provided that
+\[
+ \frac{4(2-g)(1-g)}{v^3}
+ \geq c_0\left(5-\frac{(7-g)h}{2}
+                    +\frac{4gh(1-h/2)}{v}\right).
+\]
+The left side decreases in $g$, and the right side increases. At $g=2h/5$,
+the difference multiplied by $v^3$ is
+\begin{align*}
+ 4h-\frac{16}{5}h^2+\frac{3712}{3375}h^3
+       -\frac{896}{5625}h^4+\frac{704}{84375}h^5
+ &\geq h(4-3.2h+0.77h^2)\\
+ &\geq0.
+\end{align*}
+Comparison also applies at the singular initial point by continuity. On any
+interval of violation, the difference from the subsolution has positive
+derivative. Now use $r\geq3h/2$, and positivity when $h>2$.
+\end{proof}
+
+Dividing a unit-rate Gamma variable of shape $x$ by $x$ and taking
+logarithms gives the density $xf_x(x)\exp[-x(e^t-1-t)]$. Subtracting its
+integrals on the two half-lines yields
+\begin{equation}\label{eq:8.1}
+ W=\frac{G_x(x)-1/2}{f_x(x)}
+  =\frac12\int_0^\infty e^{-s}\xi(s/x)\,\diff s,
+ \qquad \frac13<W\leq\frac13+\frac{4}{135x}.
+\end{equation}
+
+\begin{proof}[Proof of Lemma~\ref{lem:8.3}]
+The lower bound is due to Chen and Rubin~\cite{ref9}, and the upper bound
+to Berg and Pedersen~\cite{ref6}. For a direct proof, put
+$x=n/2$. For $0<s<x$,
+\[
+ \frac{G_x(x)-G_x(x-s)}{f_x(x)}
+ =\int_0^s e^y(1-y/x)^{x-1}\,\diff y.
+\]
+At $s=x(1-e^{-1/(3x)})$, the integral is at most $x(e^{s/x}-1)\leq1/3$.
+Here we used $\log(1-u)\leq-u$ and $1-e^{-u}\leq\log(1+u)$ in their
+respective domains. At $s=1/3$, the logarithm of the integrand is at least
+$(y-y^2/2)/x$, by
+\[
+ \log(1-u)\geq-u-\frac{u^2}{2(1-u)}
+ \quad\text{and}\quad x-1\leq x-y.
+\]
+Thus the integral is at least $1/3+4/(81x)>W$. The two comparisons with
+\eqref{eq:8.1} bracket the unit-rate Gamma median $t_n/2$.
+\end{proof}
+
+\subsection{Moving the rank}\label{sub:8.3}
+Throughout this subsection the rank is real and $k\geq4$. We use the
+coordinates and functions
+\begin{align*}
+ u&=k^{-1/2},&\quad&\text{inverse square-root rank},\\
+ t&=\sqrt\pi(m-1/2),&&\text{rescaled mass},\\
+ D(u,t)&=\sqrt\pi\,j_k(m),&&\text{rescaled perimeter},\\
+ Z(u,t)&=R_k(m)-\sqrt{k},&&\text{radial displacement}.
+\end{align*}
+Also put $z=u^2$ and $x=k/2$, so $0<u\leq1/2$ and $0<z\leq1/4$.
+Subscripts $u,t$ on $D$ and $Z$ denote partial derivatives with the other
+coordinate fixed. Set
+\[
+ b(u)=\sqrt\pi\bigl(F_k(\sqrt{k})-1/2\bigr).
+\]
+The reference radius is therefore the curve $t=b(u)$, along which
+$Z(u,b(u))=0$.
+
+Our aim is to find a mass at which a prescribed real rank $k\geq4$ is the
+unique minimizer. In these variables, we seek a zero $t=\theta(u)$ of $D_u$
+just to the right of $b(u)$. The two signs needed there are
+\begin{equation}\label{eq:8.target}
+ D_{ut}(u,\theta(u))<-\frac13,
+ \qquad D_{uu}(u,\theta(u))>0.
+\end{equation}
+They give $\theta'(u)=-D_{uu}/D_{ut}>0$. Single crossing will then turn the
+local minimum in $u$ into a unique global minimum. We prove the signs on the
+whole interval from $b(u)$ to the first zero, and locate that zero before
+$b(u)+0.31u^3$.
+
+At fixed $u$, differentiation of the quantile and its density gives
+\begin{equation}\label{eq:8.flow}
+ Z_t=1/D,\qquad
+ D_t=Q(u,Z)=-2Z+\frac{u(Z^2-1)}{1+uZ}.
+\end{equation}
+In particular, $D_t(u,b(u))=-u$. To control the starting values, put
+\[
+ A=D(u,b(u)),\qquad L=-\frac{(\log A)'}{u},\qquad
+ \beta=\frac{b'}{A},\qquad \eps=\beta-L.
+\]
+Here primes denote total derivatives in $u$ along the reference curve.
+For these functions, a subscript $z$ will denote differentiation with respect
+to $z=u^2$. The chain rule distinguishes the fixed-mass derivative from
+the derivative along that curve,
+\[
+ D_u(u,b(u))=A'+ub'=Au(\beta-L)=Au\eps.
+\]
+Thus $\eps$ measures the initial rank derivative. The estimates for
+$\beta$ and $\beta_z$ will also control $D_{ut}$ and $D_{uu}$ there.
+Equation~\eqref{eq:8.1} gives $b=AuW$ and $A=\sqrt\pi f_x(x)/u$.
+Binet's integral for the Stirling remainder $-\log A$ gives
+\[
+ L=4\int_0^\infty se^{-s}\frac{B(2zs)}{2zs}\,\diff s,
+ \qquad B(y)=\frac{1}{e^y-1}-\frac1y+\frac12.
+\]
+Indeed, $-\log A=\int_0^\infty e^{-xy}B(y)\,\diff y/y$. The partial fractions
+of $\coth$ give
+\[
+ \frac{B(y)}{y}=2\sum_{j\geq1}(y^2+4\pi^2j^2)^{-1}.
+\]
+This decreases and lies between $1/12-y^2/720$ and $1/12$, by the first two
+terms at zero and convexity in $y^2$. Consequently
+\[
+ 0.325\leq\frac13-\frac{2}{15}z^2\leq L\leq\frac13,
+ \qquad L_z\leq0,\qquad 0.95<A\leq1,
+\]
+where the bounds on $A$ follow by integration from $u=0$.
+
+Set $h_i=\int_0^\infty s^ie^{-s}\xi'(2zs)\,\diff s$. Lemma~\ref{lem:8.2}
+gives
+\[
+ i!c_0\bigl[1-\tfrac23(i+1)z\bigr]\leq h_i\leq i!c_0.
+\]
+Integration by parts and differentiation in \eqref{eq:8.1} yield
+$W=1/3+zh_0$, $W_z=h_1$, and $z(h_1)_z=h_2-2h_1$. The last identity also
+follows by the substitution $s\mapsto zs$ in the integral. Hence
+\begin{align*}
+ \beta&=(1-zL)W+2zh_1,\\
+ \beta_z&=2h_2-(1+zL)h_1-(L+zL_z)W.
+\end{align*}
+In particular,
+\begin{equation}\label{eq:8.2}
+ \frac13<\beta\leq\frac13+0.0695z,
+ \qquad 0<\eps<0.103z,
+ \qquad \beta_z>-0.086.
+\end{equation}
+Indeed, $(\beta-1/3)/z$ lies between
+\[
+ c_0\left[\frac56\frac{11}{12}+\frac43\right]-\frac19
+ \quad\text{and}\quad 3c_0-\frac{0.325}{3}.
+\]
+Also $\eps/z\leq0.0695+(2/15)z$ and
+$\beta_z\geq2c_0-(13/12)c_0-(1/3+c_0/4)/3=-5/81$.
+We use the weaker bound in \eqref{eq:8.2} to leave room in the estimates.
+
+Along $t=b(u)$ the total derivative is
+$\partial_u+A\beta\partial_t$, since $b'=A\beta$. Differentiating
+\eqref{eq:8.flow} along $t=b(u)$, where $Z=0$ and $D_t=-u$, gives
+\begin{align*}
+ Z_u&=-\beta,& D_u&=Au\eps,& D_{ut}&=-\Omega,\\
+ Z_{uu}&=-2u\beta_z+u\eps\beta,
+ &&\Omega=1-(2-z)\beta>\frac13.
+\end{align*}
+Moreover,
+\[
+ D_{uu}=A\bigl[(1-zL)\eps+2z(\beta_z-L_z)+\Omega\beta\bigr]
+ >0.95(1/9-0.043)>0.064.
+\]
+Thus $D_u>0$ initially, and both signs in \eqref{eq:8.target} already hold.
+
+We next show that those signs persist until $D_u$ reaches zero. On
+$b\leq t\leq b+0.31u^3$, we have $D>0.92$ and $0\leq Z\leq0.34u^3$.
+Indeed, until a first contact with $0.92$, \eqref{eq:8.flow} gives
+$Z\leq(0.31/0.92)u^3$ and $D_t\geq-u-2Z$. Integrating the latter inequality
+excludes such a contact.
+
+Continue until the first zero of $D_u$, the right endpoint, or the first
+failure of either inequality $D_{ut}<-1/3$ and $D_{uu}>0$. On this interval,
+$0\leq D_u\leq0.103u^3$. Integrating the first and second $u$ derivatives
+of $Z_t=1/D$ gives
+\begin{align*}
+ \beta\leq-Z_u
+ &\leq\beta+\frac{0.31\cdot0.103u^6}{0.92^2}
+ <\frac13+0.072z<0.352,\\
+ Z_{uu}
+ &\leq-2u\beta_z+u\eps\beta
+       +\frac{0.31\cdot2\cdot0.103^2u^9}{0.92^3}
+ <0.183u.
+\end{align*}
+Now
+\[
+ Q_u=-\frac{1-Z^2}{(1+uZ)^2},\qquad
+ Q_Z=-1-\frac{1-z}{(1+uZ)^2},
+\]
+so
+\[
+ D_{ut}\leq-1+Z^2+2uZ+(2-z)(1/3+0.072z)<-1/3,
+\]
+using $Z^2+2uZ\leq(0.34^2/16+0.68/4)z$. Moreover,
+$Q_{uu},Q_{ZZ}\geq0$ and $Q_{uZ}=2(Z+u)/(1+uZ)^3$. It follows that
+\begin{align*}
+ D_{uut}
+ &=Q_{uu}+2Q_{uZ}Z_u+Q_{ZZ}Z_u^2+Q_ZZ_{uu}\\
+ &\geq-4(Z+u)\cdot0.352-2\cdot0.183u>-1.9u.
+\end{align*}
+Therefore $D_{uu}>0.064-1.9\cdot0.31u^4>0$. Neither derivative inequality
+can fail. Since $0.103<0.31/3$, the first zero occurs before the right
+endpoint. The implicit function theorem gives a smooth function $\theta$
+with
+\[
+ b(u)<\theta(u)<b(u)+0.31u^3,
+ \qquad \theta'(u)=-\frac{D_{uu}(u,\theta(u))}{D_{ut}(u,\theta(u))}>0.
+\]
+
+It remains to pass from this local information to the comparison of all
+ranks. For fixed $u<1/2$ and small $\delta>0$, single crossing says that
+$D(u+\delta,t)-D(u,t)$ changes sign once, from positive to negative. Since
+$D_{ut}(u,\theta(u))<0$, the difference has opposite signs at points
+arbitrarily close to either side of $\theta(u)$ for all sufficiently small
+$\delta$. Letting $\delta$ decrease to zero gives
+\[
+ D_u(u,t)\geq0\quad(t<\theta(u)),\qquad
+ D_u(u,t)\leq0\quad(t>\theta(u)).
+\]
+These signs extend to $u=1/2$ by continuity. Since $\theta$ is strictly
+increasing, for $t=\theta(u)$ the function $D(\,\cdot\,,t)$ is nonincreasing
+up to $u$ and nondecreasing thereafter on $(0,1/2]$. The strict inequality
+$D_{uu}(u,\theta(u))>0$ makes the minimum strict locally. Any other point
+lies beyond a nearby point with a strictly larger value, so monotonicity
+makes the global minimum unique. This also holds when $u=1/2$.
+
+\subsection{The first crossings}\label{sub:8.4}
+Write $m_k=1/2+\theta(k^{-1/2})/\sqrt\pi$ for $k\geq4$. In particular,
+\[
+ m_4<1-3e^{-2}+\frac{0.31}{8\sqrt\pi}<0.616.
+\]
+Three finite comparisons complete the ordering. At mass $0.670$, rank two
+beats ranks one and three. At mass $0.630$, rank three beats ranks two and
+four. At mass $0.616$, rank four beats rank three. Table~\ref{tab:8.brackets}
+certifies these comparisons using rational bounds.
+\begin{table}[!hbp]
+\centering
+\caption{Rational brackets for the first ranks. In every row,
+$r<R_k(m)<r+0.00002$. The last column encloses $j_k(m)$.}
+\label{tab:8.brackets}
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+$m$ & $k$ & $r$ & interval for $j_k(m)$\\
+\midrule
+$0.670$ & $1$ & $0.97410$ & $(0.49645,0.49649)$\\
+$0.670$ & $2$ & $1.48906$ & $(0.49137,0.49141)$\\
+$0.670$ & $3$ & $1.85192$ & $(0.49253,0.49257)$\\
+$0.630$ & $2$ & $1.41013$ & $(0.52174,0.52177)$\\
+$0.630$ & $3$ & $1.77303$ & $(0.52086,0.52090)$\\
+$0.630$ & $4$ & $2.06772$ & $(0.52122,0.52126)$\\
+$0.616$ & $3$ & $1.74638$ & $(0.52959,0.52962)$\\
+$0.616$ & $4$ & $2.04108$ & $(0.52954,0.52957)$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For verification, let $c_k=\sqrt{2/\pi},1,\sqrt{2/\pi},1/2$ for
+$k=1,2,3,4$, respectively, and use
+$0.79788455<\sqrt{2/\pi}<0.79788457$. Lower and upper bounds for $F_k(y)$
+are
+\[
+ c_ky^k\sum_{i=0}^d\frac{(-y^2/2)^i}{i!(k+2i)},
+ \qquad d=17,18,
+\]
+obtained by integrating the Taylor bounds for the exponential. At the two
+endpoints they give $F_k(r)<m-0.000002$ and
+$F_k(r+0.00002)>m+0.000002$. To bound the density at the same radii, replace
+$y^k$ by $y^{k-1}$ and omit the divisor $k+2i$. Each radius interval lies
+above the density mode $\sqrt{k-1}$, so the density decreases throughout it.
+This proves the last column.
+
+The table and single crossing give
+\[
+ \tau_1>0.670>\tau_2>0.630>\tau_3>0.616>m_4>\tau_4.
+\]
+For $k\geq5$, the unique minimum at $m_k$ among ranks at least four gives
+$\tau_{k-1}>m_k>\tau_k$. The bounds $b=AuW$ and
+$0<\theta(u)-b(u)<0.31u^3$ give $m_k\to1/2$. Hence the integer crossings
+decrease to $1/2$. Chaining the adjacent comparisons proves
+Proposition~\ref{prop:8.1}.

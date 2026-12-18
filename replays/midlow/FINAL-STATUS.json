@@ -1,0 +1,52 @@
+{
+  "verdict": "CONDITIONAL PASS",
+  "coverage": {
+    "k11_effective_n": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "k12_effective_n": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ]
+  },
+  "required_replays": [
+    "S99v",
+    "T238",
+    "G285",
+    "independent_checks",
+    "v244_symbolic",
+    "V245a-exact",
+    "V245-exact",
+    "R232-portable",
+    "R233-portable"
+  ],
+  "all_required_exit_zero": true,
+  "source_copies_unchanged": true,
+  "repairs": [
+    "V245/V245a exact zero branch and type assertions",
+    "R232/R233 exact decimal parsing"
+  ],
+  "scope_limit": "Inherited geometric, spectral, angular-shape and displacement foundations remain conditional"
+}

@@ -1,0 +1,4 @@
+Repaired V066 Taylor bounds PASS using exp(3)<20.1
+spectral prices T093-rational-sign-replay.py 10 PASS minimum 2.0383635461377753e-07
+spectral prices T094-rational-sign-replay.py 14 PASS minimum 2.0552723551023826e-07
+spectral prices T095-rational-sign-replay.py 18 PASS minimum 2.023233369852861e-07

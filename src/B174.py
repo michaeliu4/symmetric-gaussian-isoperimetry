@@ -1,0 +1,135 @@
+"""Exact rational checks for B174 at 53 <= n <= 55.
+Only scalar comparison of already derived geometric bounds is checked.
+Five actual pressure chords, 48 contiguous L/T ranges, two slope endpoints.
+From B167 §1; no need for R185 or the superseded B167 higher-chord proof.
+"""
+from fractions import Fraction as Q
+from math import isqrt,factorial
+C=10**18
+N=53
+aCap=Q(".160")
+def lo(x):return Q(isqrt(x.numerator*C*C//x.denominator),C)
+def hi(x):return lo(x)+Q(1,C)
+def expl(x):
+    assert 0<=x<=Q('.5')
+    return sum((-x)**j/factorial(j) for j in range(12))
+def ps(s):return tuple(map(Q,s.split()))
+def pp(x,y=0,z=0):return (Q(x),Q(y),Q(z))
+def add(a,b):return tuple(x+y for x,y in zip(a,b))
+def times(a,b):return tuple(x*b for x in a)
+def val(a,r):return a[0]+r*(a[1]+r*a[2])
+def mn(a):return min(a[0],sum(a),val(a,-a[1]/(2*a[2])) if a[2]>0 and 0<-a[1]<2*a[2] else a[0])
+def mx(a):return -mn(times(a,-1))
+pi0,pi1=ps('3.14159265 3.14159266')
+# B167 extends the R238 tangent to a <= .160 with logarithmic loss <= .025w.
+v=Q('1.05')*aCap
+assert v*v*Q('2.5')/(2*(1+v*Q('2.5')))<Q('.025')
+def nuUpper(c,a):
+ K=c*(2*a/3+Q('1.57')*a*a/9)+a*(Q('1.57')+Q('2.674')*a/3+Q('4.9')*a*a/36)
+ return (Q('1.256')*c+2*K)/(4+2*K)
+assert nuUpper(Q('.238'),aCap)<Q('.197')
+# b0,p,c_op,x_over_b,mu,j+
+rows=[
+ '.22 .22054 .744 .9834 .352 2.400',
+ '.22423 .22610 .744 .9724 .361 2.410',
+ '.23008 .23210 .744 .971 .371 2.420',
+ '.23641 .23860 .744 .9694 .382 2.434',
+ '.24330 .24568 .744 .9677 .394 2.490',
+]
+def test(i,row,ll,lh):
+ b,p,c_op,xx,mu,j=ps(row)
+ c,t0,t=ps('2.80 .40 .39')
+ l=lh; la=hi(l/(1-p*p))
+ Lcap=min(Q('.332676'),Q('.36')*l); ycap=Q('1')
+ for iteration in range(6):
+  B=min((2+p*p*Lcap)/(N+1),p*p*ycap)
+  a=min((2/b+b*Lcap)/(N+1),p*ycap)
+  m=lo(max(Q('.9339'),1-B-p*p*Lcap)-p*p*Q('.527'))
+  
+  assert mu*mu*max(Q('.9339'),1-B-p*p*Lcap)>p*p*Q('2.4')
+  assert la**2>=l/(1-p*p)
+  X=mu/lo(1-p*p);J=lo(j)
+  assert J>X
+  assert mn(add(pp(J*J,-2*J*X,X*X),times(pp(Q('1.611')+p*l,p*la,-Q('1.611')),-2/(2-Q('1.25')*p))))>0
+  cA2=1+Q('1.9')*p*p
+  cAo=hi(cA2-(1-p*p/(4*m*m))**2/min(N*((2/b+b*Lcap)/(N+1))**2,Q('1.33')+a*a,a*((2+p*p*Lcap)/b-a)))
+  cAt=(hi((1-b*b/2)*(N-1))+p*hi(Q('2.4')))/N
+  V=Q('3.75')
+  JB=1+j+B*V
+  assert JB+cA2*l+2*cAo*hi(l*JB)+2*cAt*(p*l+hi(j*l))<2*V
+  assert B*(1+cAo*hi(l/JB))<2
+
+  H=pp(l,la)
+  Z=pp(Q('2.198')+p*l,p*la,-Q('2.198'))
+  Cx=times(add(pp(1-B*l-p*p*l/(t0*(2-Q('1.25')*p)),-p*mu*la),times(Z,-t0/2)),Q('6.4')*t0)
+  Cx=add(Cx,pp(b*b*l)); f=mn(Cx)
+  assert f>0
+  assert -Q('6.4')*t0*(B+t0*p/2)-Q('6.4')*p*p/(2-Q('1.25')*p)+b*b<0
+  g=(1+Q('.07')*b*b)/(2+B+p*p*Lcap)
+  Veff=min(V,(1+1/Q('.18'))*(1/(1-p*c_op)-(1-B*B)*ll)/((1-B)**2*(1+Q('.471')*b*b)**2))
+  assert Veff>=l
+  K=1+B*((2*c-2)*l+2*c*Veff)-b*b*g*(Veff-l)
+  g1=c*c*g-K/f
+  assert g1>0
+  J0=(c-1)**2/g1
+  e=(N-1)*b*b+J0*b*b
+  hlin=b*b-J0*(1+b*b*g)
+  w0=J0*g-1
+  assert e>0 and 1+b*b*g-2*b*b>0
+  y=min(ycap,(-hlin+hi(hlin*hlin-4*e*w0))/(2*e)+Q("0.00000001"))
+  assert g<y<=1
+  D=J0*(1-b*b*y)*(y-g)+Q("0.00000001")
+  A=y*p
+
+  if f>0: Lcap=min(Lcap,Q(-((-l*D/f*10**10)//1),10**10))
+  ycap=min(ycap,Q(-((-y*10**10)//1),10**10))
+ assert A<aCap,('a',i,float(A))
+ delta=xx-y
+ h= y*((B+p*p*(l+(hi(l)+1/lo(1-p*p))**2/2)*(D/f))/(1+m)+p*p*l*(D/f)/(1+lo(1-B)))
+ # Reverse pressure constants. In the last two rows the original Jensen comparison suffices.
+ fs=expl(Q('1.33')*p-Q('3.323')*A/(3*(1+Q('.75')*A*6/Q('3.323'))))/(6*(1+Q('.75')*A*Q('1.33'))**2)
+ f1=Q((fs*10**6)//1,10**6)
+ if i<=3:
+  nu0,nu1,reverse,_,half,price=ps('.108 .185 .28 .162 .061 .137')
+  nu1,beta=ps(['.191 .1662','.193 .1651','.194 .1639'][i-1])
+  assert nuUpper(p,aCap)<nu1
+  ma,mb=ps('1.12837 1.12838')
+  zz=p*mb-p*ma**3/(3*(1+Q('.75')*p*mb))-p*p*ma*ma/(2*(1+2*p*mb/3))
+  assert lo(pi0)/8*expl(zz)/(1+2*p*mb/3)>beta
+ else:
+  nu0,nu1,reverse,half,price=ps('0 .247 1 .104 .177')
+  beta=lo(pi0)/8*expl(2*p/lo(pi0))/(1+4*p/(3*lo(pi0)))
+  cp=15*lo(pi0)/144*expl(Q('1.806')*p)/(1+Q('.75')*Q('1.806')*p)**4
+  cn=3*hi(pi1)/(16*Q('1.14')**2*lo(Q('1.14')))
+  assert (cn-cp)/2<half
+  def gamma(a,R):
+   r=Q(R);return p*(hi(pi1)/(4*lo(2*r))*3+a*2/r)+a*(15*hi(2*pi1)/(8*r*lo(r))+a*6/(r*r))
+  assert gamma(A,2)/2<nu1 and gamma(A,3)<Q('.5')
+  assert Q('.138')+Q('.252')*A<price
+ Phat=add(times(Z,t/2),pp(p*p*l/(4*t*(2-Q('1.25')*p))-b*b*l/(Q('6.4')*t),p*mu*la/2))
+ vmax=mx(Phat); Tmax=D/f
+ assert delta*(1-reverse*p*p)>max(D/((1-B)*Q('6.4')*t)+vmax*Tmax/(1-B),
+   nu1*Tmax+(1-nu1)*(D/(Q('6.4')*t)+vmax*Tmax)/(1-B))
+ assert beta>half and p*Q('.183')>f1*b*b/2
+ assert t*p/2+p*p/(4*t*(2-Q('1.25')*p))-b*b/(Q('6.4')*t)>0
+ outs=[]
+ for v in [nu0,nu1]:
+  cons=delta*((1-reverse*p*p)*f1+b*(beta-half*delta))-f1*(1-v)*D/((1-B)*Q('6.4')*t)-p*price*h
+  trap=add(times(Phat,f1*(1-v)/(1-B)),add(times(H,p*price),pp(f1*v+(p*Q('.183')-f1*b*b/2)*l)))
+  out=add(times(Cx,cons),times(trap,-D))
+  outs.append(mn(out))
+ return min(outs),y,D,Veff
+
+
+
+bs=tuple(sorted(set([Q(i,100) for i in range(0,93,2)]+[Q('.91'),Q('.9241')])))
+mins=[]
+for i,row in enumerate(rows,1):
+ vals=[]
+ for ll,lh in zip(bs,bs[1:]):
+  v,y,D,Ve=test(i,row,ll,lh)
+  assert v>Q('.00010730'),(i,ll,lh,float(v))
+  vals.append(v)
+ mins.append(min(vals)); print(i,len(vals),float(min(vals)))
+print('overall',float(min(mins)))
+assert len(bs)==49

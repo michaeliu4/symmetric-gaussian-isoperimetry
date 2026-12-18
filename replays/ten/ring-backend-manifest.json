@@ -1,0 +1,24 @@
+{
+  "flint_ring.py": {
+    "source": "replays/outer34/flint_ring.py",
+    "sha256": "562ab9e0be029221765ae61ad9dab0fe8d4ace1b01823defcbeeb5430bbe8c11"
+  },
+  "ring_backend_validation.py": {
+    "source": "replays/outer34/ring_backend_validation.py",
+    "sha256": "202f9ee7c878dfd24102c7381791b285ba9471c223fd46727f731a136df56088"
+  },
+  "validation": {
+    "supplied_validator_exit": 0,
+    "comparison_ground_type": "python",
+    "python_flint": "0.9.0",
+    "independent_oracle_exit": 0,
+    "polynomial_comparisons": 90,
+    "exact_coefficients": 1352
+  },
+  "evidence_sha256": {
+    "ring_backend_validation.py.fresh.out": "d695dab8c63e074eb601a391d9e2985619c65040f2eb0d6bc5ec13b870db5a95",
+    "ring-backend-independent.py": "f63d158ae04ca8fcfad0453b34027e2810c48870a8e3736354352c2c0a8548c2",
+    "ring-backend-independent.py.out": "49db5e04a33df486e7f8a3bf727b6cee67f0f16c01112691dae9518f8e7c7b21",
+    "ring-backend-validation.md": "4ae93f5b4f97b5640b3ceda6c4f86fe90ec77889101079b9de6a105b5bdda885"
+  }
+}

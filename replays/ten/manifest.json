@@ -1,0 +1,36 @@
+{
+  "repository": "the archived sources",
+  "source_ref": "base-edition",
+  "source_prefix": "src/",
+  "note": "Hashes pin the original replay copies. No original source file modified.",
+  "local_sha256": {
+    "B058-PRESCRIBED-AMBIENT-REDUCTION-TO-FINITE-KNOTS.md": "cdb2c6d392abddcc840906a44c5650a7eddaa5a0ae121703149484e70ab5a274",
+    "B062-DIMENSION-TEN-RESIDUAL-IS-FULL-RANK-CONVEX.md": "7eed21c58b967be86ecd5a64c37ddfd35b4338658c1b6f56e235ca02f4e99db1",
+    "B063-NARROW-PRESSURE-APERTURE-AT-THE-RANK-TEN-TIE.md": "54814b36520f1024899a86cc38dde44211e46dcf6cc2054cc53561d0ea383f81",
+    "B067-INDEPENDENT-TEN-DIMENSIONAL-ANGULAR-PRICE.md": "b360c2f70ecb7da7e7ce4917445d483600c97fc47e40272cad99e18509ebc5b4",
+    "B067-angle-endpoint-directed-check.js": "c07b822e5f163165934d717c55445f46b3722f29e2094ffb4ae4821fc7663d85",
+    "B067-support-and-Mills-directed-check.js": "214c7df3553d3da051da7821d244a854c3112ef37322cd89c825cd4868fe84e7",
+    "R105-CHI5-SHIFTED-COVARIANCE-PRICES-AND-GAUGE-OPTIONS.md": "d56af881a6004809cfa10f6061f7ad7adb012de9e02ffb94d279d819e5f046b5",
+    "R114-115-CHI6-SHARP-SUPPORT-AND-HAZARD-PRICES.md": "a796bbf65b66b1acb7eaddfbae4e0522887f8cc955eee0d173aad977d747628d",
+    "R140-DILATION-ASCENT-AND-DIMENSION-TEN-ORIGIN-SUBCASE.md": "3dd92322c1ed131edb0b25c91ab0856b41b79889d666c03cb623f591869652c7",
+    "R141-MIXED-DILATION-NORMAL-AT-RANK-TEN-KNOT.md": "c8b38908b71acb14e9cbb71c9cc270223ab3ecb2524f693b5e594bcf6dfe2dc7",
+    "R141-directed-knot-and-slope-replay.js": "60cf3e40f8a7faf8a90c7fb4003e3c159871c5862db7cb62e13a29e0007daf73",
+    "R143-CONVEX-RANK-TEN-COMPARE-AT-THE-NINE-TEN-KNOT.md": "e2767e96b56036deab90429de2f195a42ce679d1e4b18d11b0fa8727d0a23cd7",
+    "R143-exact-knot-interval-check.js": "ac7f9c7d1eb9c5a8ba806f38cfa1b0cc8a5a55a3f4fd139d220be5cce0d1f9dc",
+    "R143-rank-ten-knot-directed-replay.py": "3f43ce4eb8a404fd82dd7a6cd5b8d5dac8762f6f4b735908db18ab7d51e6061b",
+    "S098T-PRESCRIBED-TEN-SUPPORT-AND-CURVATURE-GATES.md": "f382e59c70b4ffd02f644f290f0a09e3e3ff2df5273f70119f70248b4b0c814b",
+    "V071-SUPPORT-DEPENDENT-ANGULAR-TESTS.md": "ef4149cbfccabb240de3ceca47fb66e7ab4533b8c71c728e8c044ef7fef33f49",
+    "V072-CHI6-RANK-SEVEN-AND-EXACT-KNOT.md": "cf90c1fc05997dff98da7d539d7ba3a4c6f728a9a9710ac206d9700930d9af3c",
+    "V077-CHI8-RANK-NINE-AND-EXACT-KNOT.md": "a4b04ada6be82105bfa8d98e89bef1345f740a971485849afe60ce6302522e3e"
+  },
+  "independent_audit_sha256": {
+    "B067-angle-endpoint-directed-check.js.fresh.out": "26f16d0ffa029cd17e3ee4774df25f9d89f72ba2140c20dfd0627e66f653ec49",
+    "B067-support-and-Mills-directed-check.js.fresh.out": "44fa58f1d1fd84d0381c488e0af8f04ef71b8876a82770552edc5e41cea9a5c3",
+    "R141-directed-knot-and-slope-replay.js.fresh.out": "391f1bc5fb7b978d335bb2d1e16d4890dce767215472eefa7dc5560cf2fa376d",
+    "R143-exact-knot-interval-check.js.fresh.out": "08176e1048d1ac4da5430d819c19d00fdc2dbe6fdc96284d1645eb15e5e68d19",
+    "R143-rank-ten-knot-directed-replay.py.fresh.out": "776cf3e0278dbd2059cdfdd99f094fb9e7692828ea5e6170d435c5835bd1c14d",
+    "independent-scalar-checks.py": "59e6cca9d4b9a9787f9464a8399503de0ebc0018f14fcfd159f802b35343be2f",
+    "independent-scalar-checks.py.fresh.out": "182dda790c3a8262afc64c01e95657386ed61616eefe51ec7af8d508502badaf"
+  },
+  "replay_status": "All six checks passed; R143 19608 coefficient tests, max angular depth 2, radial depth 0."
+}
