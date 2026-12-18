@@ -1,6 +1,6 @@
 # Symmetric Gaussian isoperimetry in prescribed dimension
 
-Computational data, proofs of the numerical estimates, and verification programs for the paper *Symmetric Gaussian isoperimetry in prescribed dimension*.
+Computational data, proofs of the numerical estimates, and verification programs for the paper [*Symmetric Gaussian isoperimetry in prescribed dimension*](https://doi.org/10.5281/zenodo.25380907).
 
 The [contact table](contact-ledger.csv) lists all 284 rank and dimension pairs that remain after the first reductions. A dimension bound excludes 32. The other 252 divide into three groups. Every check applies to a region of parameters or an explicitly bounded list of cases.
 
